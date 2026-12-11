@@ -1,0 +1,97 @@
+{
+  "about": "Grammar rules in teaching order. The order follows the Shariah Program first-semester course (weeks 1-20, from its video descriptions; `weeks` says where each rule is introduced). A key sentence's level is the highest level among the rules its labels use (tools/tag-rules.mjs). Labels are matched ignoring vowel marks, trailing numbers (صفة 1) and bracketed remarks; other spellings are listed in labels.json.",
+  "passMark": 0.8,
+  "passMin": 10,
+  "rules": [
+    {
+      "id": "nominal", "level": 1, "weeks": "2.2, 3.3", "name": "Nominal sentence", "nameAr": "الجملة الاسمية",
+      "explanation": "A sentence that begins with a noun: the subject (مبتدأ) and what is said about it (خبر). The skill is finding where to drop the \"is\".",
+      "labels": ["مبتدأ", "خبر", "جملة اسمية خبرية", "خبر مقدم", "مبتدأ مؤخر"]
+    },
+    {
+      "id": "phrases", "level": 2, "weeks": "2.1, 3.3", "name": "The first two phrases", "nameAr": "المضاف والموصوف",
+      "explanation": "Two words acting as one part of the sentence: possession (مضاف + مضاف إليه) and description (موصوف + صفة). A whole sentence can also stand as a صفة (week 4.2).",
+      "labels": ["مضاف", "مضاف إليه", "موصوف", "صفة", "مركب إضافي", "مركب عددي", "عدد", "معدود"]
+    },
+    {
+      "id": "verbal", "level": 3, "weeks": "2.2, 3.1, 3.3", "name": "Verbal sentence", "nameAr": "الجملة الفعلية",
+      "explanation": "A sentence that begins with a verb: verb (فعل), doer (فاعل: \"pull out a هو\" when it is hidden), object (مفعول به); the passive takes a نائب الفاعل.",
+      "labels": ["فعل", "فاعل", "مفعول به", "جملة فعلية خبرية", "جملة فعلية", "فعل مجهول", "نائب الفاعل", "فعل وفاعل", "فعل وفاعل ومفعول به", "فعل مجهول ونائب الفاعل"]
+    },
+    {
+      "id": "kana", "level": 4, "weeks": "3.3, 5.2; ليس 7.3", "name": "كان and its sisters", "nameAr": "الأفعال الناقصة",
+      "explanation": "An incomplete verb (فعل ناقص) with its noun (اسم كان) and its خبر. ليس is a sister of كان.",
+      "labels": ["فعل ناقص", "اسم كان", "خبر كان", "اسم ليس", "اسم ليس مؤخر", "خبر ليس", "فعل ناقص واسمه", "فعل مقاربة", "اسم كاد", "خبر كاد"]
+    },
+    {
+      "id": "inna", "level": 5, "weeks": "3.4, 4.2, 4.3", "name": "إنّ / أنّ and converting a sentence", "nameAr": "الحروف المشبهة بالفعل",
+      "explanation": "إنّ and its sisters enter a nominal sentence (اسم إنّ, خبر إنّ). أنّ and أنْ reduce a whole sentence to one slot, e.g. so it can be a مفعول به (the converted structure).",
+      "labels": ["حرف مشبه بالفعل", "اسم إن", "خبر إن", "Inna sister", "inna", "لام التوكيد", "ضمير الفصل", "حرف حصر", "أن مصدرية", "ما مصدرية", "converter", "converted structure", "اسم إنَّ مؤخر", "ما الكافة", "لام الابتداء", "اسم لكنَّ", "خبر لكنَّ"]
+    },
+    {
+      "id": "jarr", "level": 6, "weeks": "4.1-4.4", "name": "Prepositional and demonstrative phrases", "nameAr": "الجار والمجرور واسم الإشارة",
+      "explanation": "A preposition (جار) and its noun (مجرور) connect (متعلّق) to a verb, or to an implied word (محذوف) when none fits. The pointing phrase: اسم إشارة + مشار إليه (also inverted).",
+      "labels": ["جار", "مجرور", "متعلق", "محذوف", "prepositional phrase", "اسم إشارة", "مشار إليه"]
+    },
+    {
+      "id": "atf", "level": 7, "weeks": "4.4, 5.2", "name": "Conjunctions", "nameAr": "العطف",
+      "explanation": "A conjunction (حرف العطف) joins a word or sentence (معطوف) to the one before it (معطوف عليه); و and ف can also simply resume the speech, and بل turns away from what came before.",
+      "labels": ["حرف العطف", "معطوف", "معطوف عليه", "حرف استئناف", "فاء فصيحة", "حرف إضراب", "حرف استدراك", "جملة معطوفة"]
+    },
+    {
+      "id": "insha", "level": 8, "weeks": "4.5, 5.2, 6.2; نداء 15.3", "name": "Negation, command, prohibition, question, address", "nameAr": "النفي والأمر والنهي والاستفهام والنداء",
+      "explanation": "Particles before the verb (لم / لن / لا), the command and the prohibition, questions, and calling someone (نداء). These make non-informative (إنشائية) sentences.",
+      "labels": ["حرف نفي", "حرف نهي", "جملة فعلية إنشائية", "جملة اسمية إنشائية", "اسم الاستفهام", "حرف استفهام", "جواب الأمر", "حرف عرض", "حرف جواب", "حرف استقبال", "حرف تحقيق", "حرف نداء", "منادى", "فعل أمر", "فعل نهي", "فعل أمر وفاعل", "فعل نهي وفاعل", "حرف نصب", "حرف جزم"]
+    },
+    {
+      "id": "qawl", "level": 9, "weeks": "from 4.3; 17.1", "name": "Reported speech", "nameAr": "القول ومقوله",
+      "explanation": "قال and what was said: the whole quotation (مقول القول / مقولة) fills the object slot of the verb of saying.",
+      "labels": ["قول", "مقول القول", "مقولة"]
+    },
+    {
+      "id": "mawsul", "level": 10, "weeks": "6.1, 7.2, 7.4, 8.2, 8.4", "name": "Relative clauses", "nameAr": "الموصول والصلة",
+      "explanation": "الذي / ما and the clause after it (صلة); every صلة holds a pronoun that refers back to the موصول.",
+      "labels": ["اسم موصول", "صلة"]
+    },
+    {
+      "id": "istithna", "level": 11, "weeks": "6.3, 13.4, 14.2", "name": "Exception", "nameAr": "الاستثناء",
+      "explanation": "إلا with what comes before it (مستثنى منه) and after it (مستثنى).",
+      "labels": ["مستثنى منه", "حرف الاستثناء", "مستثنى"]
+    },
+    {
+      "id": "badal", "level": 12, "weeks": "7.3; توكيد 15.3", "name": "Substitute and emphasis", "nameAr": "البدل والتوكيد",
+      "explanation": "The \"paving the way\" extension: مبدل منه + بدل. Emphasis: توكيد.",
+      "labels": ["بدل", "مبدل منه", "توكيد"]
+    },
+    {
+      "id": "zarf", "level": 13, "weeks": "8.3, 8.4", "name": "Time, place and the clarifying noun", "nameAr": "المفعول فيه والتمييز",
+      "explanation": "When and where the action happened (مفعول فيه) and the noun that clarifies (تمييز).",
+      "labels": ["مفعول فيه", "اسم الظرف", "تمييز", "مميز"]
+    },
+    {
+      "id": "hal", "level": 14, "weeks": "9.1, 10.2, 12.5; مفعول مطلق 15.5", "name": "State and the absolute object", "nameAr": "الحال والمفعول المطلق",
+      "explanation": "ذو الحال + حال describe the state of the doer or object during the action (a nested structure); the مفعول مطلق repeats the verb's own مصدر.",
+      "labels": ["حال", "ذو الحال", "حرف الحال", "مفعول مطلق"]
+    },
+    {
+      "id": "shibh-fil", "level": 15, "weeks": "9.1, 10.4, 10.5", "name": "Verb-like entities and derived nouns", "nameAr": "شبه الفعل والمشتقات",
+      "explanation": "Words that work like a verb or are derived from one: the active participle (اسم الفاعل), the passive participle (اسم المفعول), the comparative (اسم التفضيل), the noun of instrument (اسم الآلة) and a verbal noun with its doer (مصدر وفاعل).",
+      "labels": ["اسم الفاعل", "اسم المفعول", "اسم التفضيل", "اسم الآلة", "مصدر وفاعل"]
+    },
+    {
+      "id": "shart", "level": 16, "weeks": "12.1, 12.3, 13.3", "name": "Conditional sentences", "nameAr": "الشرط",
+      "explanation": "A conditional word (إنْ, لو, لمّا, مَن, إذا), the condition (فعل الشرط) and its answer (جواب الشرط).",
+      "labels": ["حرف شرط", "اسم شرط", "فعل الشرط", "جواب الشرط", "جملة شرطية", "شرط", "جزاء", "حرف جزاء"]
+    },
+    {
+      "id": "la-jins", "level": 17, "weeks": "not in weeks 1-20 (Zad ut-Talibeen)", "name": "لا that negates the whole class", "nameAr": "لا النافية للجنس",
+      "explanation": "لا with its noun (اسم لا, without tanween) and its خبر.",
+      "labels": ["لا النافية للجنس", "اسم لا", "خبر لا"]
+    },
+    {
+      "id": "other", "level": 18, "weeks": "various", "name": "The rest", "nameAr": "متفرقات",
+      "explanation": "Extra particles (زائدة), sudden إذا, verbal nouns that act as verbs (اسم فعل).",
+      "labels": ["زائدة", "إذا الفجائية", "اسم فعل", "فاء السببية", "فاء التعليل", "معلّل", "تعليل", "باء زائدة", "مخصوص بالذم", "مخصوص بالمدح", "فاء التعقيب", "فاء التقريع", "فاء التفسير", "فاء التفريع","لام التعليل", "جملة تعليلية","مفسر", "تفسير", "حرف تنبيه"]
+    }
+  ]
+}

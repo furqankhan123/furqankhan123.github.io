@@ -1,0 +1,316 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style id="vuetify-theme-stylesheet">:root {
+      --v-theme-background: 255,255,255;
+      --v-theme-background-overlay-multiplier: 1;
+      --v-theme-surface: 255,255,255;
+      --v-theme-surface-overlay-multiplier: 1;
+      --v-theme-surface-variant: 66,66,66;
+      --v-theme-surface-variant-overlay-multiplier: 2;
+      --v-theme-on-surface-variant: 238,238,238;
+      --v-theme-primary: 98,0,238;
+      --v-theme-primary-overlay-multiplier: 2;
+      --v-theme-primary-darken-1: 55,0,179;
+      --v-theme-primary-darken-1-overlay-multiplier: 2;
+      --v-theme-secondary: 3,218,198;
+      --v-theme-secondary-overlay-multiplier: 1;
+      --v-theme-secondary-darken-1: 1,135,134;
+      --v-theme-secondary-darken-1-overlay-multiplier: 1;
+      --v-theme-error: 176,0,32;
+      --v-theme-error-overlay-multiplier: 2;
+      --v-theme-info: 33,150,243;
+      --v-theme-info-overlay-multiplier: 1;
+      --v-theme-success: 76,175,80;
+      --v-theme-success-overlay-multiplier: 1;
+      --v-theme-warning: 251,140,0;
+      --v-theme-warning-overlay-multiplier: 1;
+      --v-theme-on-background: 0,0,0;
+      --v-theme-on-surface: 0,0,0;
+      --v-theme-on-primary: 255,255,255;
+      --v-theme-on-primary-darken-1: 255,255,255;
+      --v-theme-on-secondary: 0,0,0;
+      --v-theme-on-secondary-darken-1: 255,255,255;
+      --v-theme-on-error: 255,255,255;
+      --v-theme-on-info: 255,255,255;
+      --v-theme-on-success: 255,255,255;
+      --v-theme-on-warning: 255,255,255;
+      --v-border-color: 0, 0, 0;
+      --v-border-opacity: 0.12;
+      --v-high-emphasis-opacity: 0.87;
+      --v-medium-emphasis-opacity: 0.6;
+      --v-disabled-opacity: 0.38;
+      --v-idle-opacity: 0.04;
+      --v-hover-opacity: 0.04;
+      --v-focus-opacity: 0.12;
+      --v-selected-opacity: 0.08;
+      --v-activated-opacity: 0.12;
+      --v-pressed-opacity: 0.12;
+      --v-dragged-opacity: 0.08;
+      --v-theme-kbd: 33, 37, 41;
+      --v-theme-on-kbd: 255, 255, 255;
+      --v-theme-code: 245, 245, 245;
+      --v-theme-on-code: 0, 0, 0;
+    }
+    .v-theme--light {
+      color-scheme: normal;
+      --v-theme-background: 255,255,255;
+      --v-theme-background-overlay-multiplier: 1;
+      --v-theme-surface: 255,255,255;
+      --v-theme-surface-overlay-multiplier: 1;
+      --v-theme-surface-variant: 66,66,66;
+      --v-theme-surface-variant-overlay-multiplier: 2;
+      --v-theme-on-surface-variant: 238,238,238;
+      --v-theme-primary: 98,0,238;
+      --v-theme-primary-overlay-multiplier: 2;
+      --v-theme-primary-darken-1: 55,0,179;
+      --v-theme-primary-darken-1-overlay-multiplier: 2;
+      --v-theme-secondary: 3,218,198;
+      --v-theme-secondary-overlay-multiplier: 1;
+      --v-theme-secondary-darken-1: 1,135,134;
+      --v-theme-secondary-darken-1-overlay-multiplier: 1;
+      --v-theme-error: 176,0,32;
+      --v-theme-error-overlay-multiplier: 2;
+      --v-theme-info: 33,150,243;
+      --v-theme-info-overlay-multiplier: 1;
+      --v-theme-success: 76,175,80;
+      --v-theme-success-overlay-multiplier: 1;
+      --v-theme-warning: 251,140,0;
+      --v-theme-warning-overlay-multiplier: 1;
+      --v-theme-on-background: 0,0,0;
+      --v-theme-on-surface: 0,0,0;
+      --v-theme-on-primary: 255,255,255;
+      --v-theme-on-primary-darken-1: 255,255,255;
+      --v-theme-on-secondary: 0,0,0;
+      --v-theme-on-secondary-darken-1: 255,255,255;
+      --v-theme-on-error: 255,255,255;
+      --v-theme-on-info: 255,255,255;
+      --v-theme-on-success: 255,255,255;
+      --v-theme-on-warning: 255,255,255;
+      --v-border-color: 0, 0, 0;
+      --v-border-opacity: 0.12;
+      --v-high-emphasis-opacity: 0.87;
+      --v-medium-emphasis-opacity: 0.6;
+      --v-disabled-opacity: 0.38;
+      --v-idle-opacity: 0.04;
+      --v-hover-opacity: 0.04;
+      --v-focus-opacity: 0.12;
+      --v-selected-opacity: 0.08;
+      --v-activated-opacity: 0.12;
+      --v-pressed-opacity: 0.12;
+      --v-dragged-opacity: 0.08;
+      --v-theme-kbd: 33, 37, 41;
+      --v-theme-on-kbd: 255, 255, 255;
+      --v-theme-code: 245, 245, 245;
+      --v-theme-on-code: 0, 0, 0;
+    }
+    .v-theme--dark {
+      color-scheme: dark;
+      --v-theme-background: 18,18,18;
+      --v-theme-background-overlay-multiplier: 1;
+      --v-theme-surface: 33,33,33;
+      --v-theme-surface-overlay-multiplier: 1;
+      --v-theme-surface-variant: 189,189,189;
+      --v-theme-surface-variant-overlay-multiplier: 2;
+      --v-theme-on-surface-variant: 66,66,66;
+      --v-theme-primary: 187,134,252;
+      --v-theme-primary-overlay-multiplier: 2;
+      --v-theme-primary-darken-1: 55,0,179;
+      --v-theme-primary-darken-1-overlay-multiplier: 1;
+      --v-theme-secondary: 3,218,197;
+      --v-theme-secondary-overlay-multiplier: 2;
+      --v-theme-secondary-darken-1: 3,218,197;
+      --v-theme-secondary-darken-1-overlay-multiplier: 2;
+      --v-theme-error: 207,102,121;
+      --v-theme-error-overlay-multiplier: 2;
+      --v-theme-info: 33,150,243;
+      --v-theme-info-overlay-multiplier: 2;
+      --v-theme-success: 76,175,80;
+      --v-theme-success-overlay-multiplier: 2;
+      --v-theme-warning: 251,140,0;
+      --v-theme-warning-overlay-multiplier: 2;
+      --v-theme-on-background: 255,255,255;
+      --v-theme-on-surface: 255,255,255;
+      --v-theme-on-primary: 255,255,255;
+      --v-theme-on-primary-darken-1: 255,255,255;
+      --v-theme-on-secondary: 0,0,0;
+      --v-theme-on-secondary-darken-1: 0,0,0;
+      --v-theme-on-error: 255,255,255;
+      --v-theme-on-info: 255,255,255;
+      --v-theme-on-success: 255,255,255;
+      --v-theme-on-warning: 255,255,255;
+      --v-border-color: 255, 255, 255;
+      --v-border-opacity: 0.12;
+      --v-high-emphasis-opacity: 0.87;
+      --v-medium-emphasis-opacity: 0.6;
+      --v-disabled-opacity: 0.38;
+      --v-idle-opacity: 0.1;
+      --v-hover-opacity: 0.04;
+      --v-focus-opacity: 0.12;
+      --v-selected-opacity: 0.08;
+      --v-activated-opacity: 0.12;
+      --v-pressed-opacity: 0.16;
+      --v-dragged-opacity: 0.08;
+      --v-theme-kbd: 33, 37, 41;
+      --v-theme-on-kbd: 255, 255, 255;
+      --v-theme-code: 52, 52, 52;
+      --v-theme-on-code: 204, 204, 204;
+    }
+    .bg-background {
+      --v-theme-overlay-multiplier: var(--v-theme-background-overlay-multiplier);
+      background-color: rgb(var(--v-theme-background)) !important;
+      color: rgb(var(--v-theme-on-background)) !important;
+    }
+    .bg-surface {
+      --v-theme-overlay-multiplier: var(--v-theme-surface-overlay-multiplier);
+      background-color: rgb(var(--v-theme-surface)) !important;
+      color: rgb(var(--v-theme-on-surface)) !important;
+    }
+    .bg-surface-variant {
+      --v-theme-overlay-multiplier: var(--v-theme-surface-variant-overlay-multiplier);
+      background-color: rgb(var(--v-theme-surface-variant)) !important;
+      color: rgb(var(--v-theme-on-surface-variant)) !important;
+    }
+    .bg-primary {
+      --v-theme-overlay-multiplier: var(--v-theme-primary-overlay-multiplier);
+      background-color: rgb(var(--v-theme-primary)) !important;
+      color: rgb(var(--v-theme-on-primary)) !important;
+    }
+    .bg-primary-darken-1 {
+      --v-theme-overlay-multiplier: var(--v-theme-primary-darken-1-overlay-multiplier);
+      background-color: rgb(var(--v-theme-primary-darken-1)) !important;
+      color: rgb(var(--v-theme-on-primary-darken-1)) !important;
+    }
+    .bg-secondary {
+      --v-theme-overlay-multiplier: var(--v-theme-secondary-overlay-multiplier);
+      background-color: rgb(var(--v-theme-secondary)) !important;
+      color: rgb(var(--v-theme-on-secondary)) !important;
+    }
+    .bg-secondary-darken-1 {
+      --v-theme-overlay-multiplier: var(--v-theme-secondary-darken-1-overlay-multiplier);
+      background-color: rgb(var(--v-theme-secondary-darken-1)) !important;
+      color: rgb(var(--v-theme-on-secondary-darken-1)) !important;
+    }
+    .bg-error {
+      --v-theme-overlay-multiplier: var(--v-theme-error-overlay-multiplier);
+      background-color: rgb(var(--v-theme-error)) !important;
+      color: rgb(var(--v-theme-on-error)) !important;
+    }
+    .bg-info {
+      --v-theme-overlay-multiplier: var(--v-theme-info-overlay-multiplier);
+      background-color: rgb(var(--v-theme-info)) !important;
+      color: rgb(var(--v-theme-on-info)) !important;
+    }
+    .bg-success {
+      --v-theme-overlay-multiplier: var(--v-theme-success-overlay-multiplier);
+      background-color: rgb(var(--v-theme-success)) !important;
+      color: rgb(var(--v-theme-on-success)) !important;
+    }
+    .bg-warning {
+      --v-theme-overlay-multiplier: var(--v-theme-warning-overlay-multiplier);
+      background-color: rgb(var(--v-theme-warning)) !important;
+      color: rgb(var(--v-theme-on-warning)) !important;
+    }
+    .text-background {
+      color: rgb(var(--v-theme-background)) !important;
+    }
+    .border-background {
+      --v-border-color: var(--v-theme-background);
+    }
+    .text-surface {
+      color: rgb(var(--v-theme-surface)) !important;
+    }
+    .border-surface {
+      --v-border-color: var(--v-theme-surface);
+    }
+    .text-surface-variant {
+      color: rgb(var(--v-theme-surface-variant)) !important;
+    }
+    .border-surface-variant {
+      --v-border-color: var(--v-theme-surface-variant);
+    }
+    .on-surface-variant {
+      color: rgb(var(--v-theme-on-surface-variant)) !important;
+    }
+    .text-primary {
+      color: rgb(var(--v-theme-primary)) !important;
+    }
+    .border-primary {
+      --v-border-color: var(--v-theme-primary);
+    }
+    .text-primary-darken-1 {
+      color: rgb(var(--v-theme-primary-darken-1)) !important;
+    }
+    .border-primary-darken-1 {
+      --v-border-color: var(--v-theme-primary-darken-1);
+    }
+    .text-secondary {
+      color: rgb(var(--v-theme-secondary)) !important;
+    }
+    .border-secondary {
+      --v-border-color: var(--v-theme-secondary);
+    }
+    .text-secondary-darken-1 {
+      color: rgb(var(--v-theme-secondary-darken-1)) !important;
+    }
+    .border-secondary-darken-1 {
+      --v-border-color: var(--v-theme-secondary-darken-1);
+    }
+    .text-error {
+      color: rgb(var(--v-theme-error)) !important;
+    }
+    .border-error {
+      --v-border-color: var(--v-theme-error);
+    }
+    .text-info {
+      color: rgb(var(--v-theme-info)) !important;
+    }
+    .border-info {
+      --v-border-color: var(--v-theme-info);
+    }
+    .text-success {
+      color: rgb(var(--v-theme-success)) !important;
+    }
+    .border-success {
+      --v-border-color: var(--v-theme-success);
+    }
+    .text-warning {
+      color: rgb(var(--v-theme-warning)) !important;
+    }
+    .border-warning {
+      --v-border-color: var(--v-theme-warning);
+    }
+    .on-background {
+      color: rgb(var(--v-theme-on-background)) !important;
+    }
+    .on-surface {
+      color: rgb(var(--v-theme-on-surface)) !important;
+    }
+    .on-primary {
+      color: rgb(var(--v-theme-on-primary)) !important;
+    }
+    .on-primary-darken-1 {
+      color: rgb(var(--v-theme-on-primary-darken-1)) !important;
+    }
+    .on-secondary {
+      color: rgb(var(--v-theme-on-secondary)) !important;
+    }
+    .on-secondary-darken-1 {
+      color: rgb(var(--v-theme-on-secondary-darken-1)) !important;
+    }
+    .on-error {
+      color: rgb(var(--v-theme-on-error)) !important;
+    }
+    .on-info {
+      color: rgb(var(--v-theme-on-info)) !important;
+    }
+    .on-success {
+      color: rgb(var(--v-theme-on-success)) !important;
+    }
+    .on-warning {
+      color: rgb(var(--v-theme-on-warning)) !important;
+    }
+</style><link rel="modulepreload" as="script" crossorigin="" href="/_nuxt/entry.2477ef6b.js"><link rel="preload" as="style" href="/_nuxt/entry.fb12f03b.css"><link rel="modulepreload" as="script" crossorigin="" href="/_nuxt/default.26f00c81.js"><link rel="modulepreload" as="script" crossorigin="" href="/_nuxt/nuxt-link.7af2f238.js"><link rel="modulepreload" as="script" crossorigin="" href="/_nuxt/routes.ac62cba0.js"><link rel="modulepreload" as="script" crossorigin="" href="/_nuxt/15-of-the-22-places-part-2.978cacb3.js"><link rel="modulepreload" as="script" crossorigin="" href="/_nuxt/Base-Page.vue.4a3f1461.js"><link rel="modulepreload" as="script" crossorigin="" href="/_nuxt/conjugation-exercises.fc9d43a6.js"><link rel="preload" as="style" href="/_nuxt/conjugation-exercises.cd054195.css"><link rel="modulepreload" as="script" crossorigin="" href="/_nuxt/service-exporter.57cf5a24.js"><link rel="modulepreload" as="script" crossorigin="" href="/_nuxt/LessonSummary.vue.1345633c.js"><link rel="modulepreload" as="script" crossorigin="" href="/_nuxt/BaseAlert.1953ff45.js"><link rel="preload" as="style" href="/_nuxt/BaseAlert.59b5bd66.css"><link rel="modulepreload" as="script" crossorigin="" href="/_nuxt/Note.vue.f6912688.js"><link rel="prefetch" as="script" crossorigin="" href="/_nuxt/error-component.8d673b16.js"><link rel="stylesheet" href="/_nuxt/entry.fb12f03b.css"><link rel="stylesheet" href="/_nuxt/conjugation-exercises.cd054195.css"><link rel="stylesheet" href="/_nuxt/BaseAlert.59b5bd66.css"><link href=".//www.googletagmanager.com/gtag/js?id=G-S5MM9S6JK9&amp;l=dataLayer/index.html" charset="utf-8"></script><link rel="modulepreload" as="script" crossorigin="" href="/_nuxt/Arabic-Language-Lessons-Overview.ad919b5e.js"><link rel="stylesheet" href="/_nuxt/Arabic-Language-Lessons-Overview.573789ed.css">
+<style id="hamburger-fix">.v-app-bar .v-toolbar__content .v-btn.v-app-bar-nav-icon{display:none!important}.v-app-bar .v-toolbar__content .v-btn.v-app-bar-nav-icon:first-of-type{display:inline-flex!important}</style>
+</head>
+<body><div id="__nuxt"><div><!--[--><div class="v-application v-theme--light v-layout v-layout--full-height v-locale--is-ltr" style="z-index:1000;"><div class="v-application__wrap"><!--[--><!--[--><nav class="v-navigation-drawer v-navigation-drawer--left v-navigation-drawer--temporary v-theme--light" style="z-index: 1006; transform: translateX(-110%); position: fixed; height: calc(100% + 0px); top: 0px; bottom: 0px; width: 256px; left: 0px;"><!----><!----><div class="v-navigation-drawer__content"><!--[--><div class="v-list v-theme--light bg-transparent v-list--density-default v-list--one-line" style="" role="listbox"><!--[--><!--[--><a class="v-list-item v-list-item--link v-theme--light v-list-item--density-default v-list-item--one-line v-list-item--variant-text" style="" href="./arabic-language-lessons-overview/index.html" tabindex="0" router=""><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><!----><!----><!--[--><div class="v-list-item-title text-wrap" style="">Overview</div><!--]--></div><!----></a><a class="v-list-item v-list-item--link v-theme--light v-list-item--density-default v-list-item--one-line v-list-item--variant-text" style="" href="./english-to-arabic/index.html" tabindex="0" router=""><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><!----><!----><!--[--><div class="v-list-item-title text-wrap" style="">Write Arabic</div><!--]--></div><!----></a><a class="v-list-item v-list-item--link v-theme--light v-list-item--density-default v-list-item--one-line v-list-item--variant-text" style="" href="./contact-us/index.html" tabindex="0" router=""><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><!----><!----><!--[--><div class="v-list-item-title text-wrap" style="">Contact Us</div><!--]--></div><!----></a><!--]--><!--]--></div><!--]--></div><!----></nav><!----><!--]--><header class="v-toolbar v-toolbar--density-default v-theme--light v-app-bar" style="top: 0px; z-index: 1004; transform: translateY(0%); position: fixed; left: 0px; width: calc(100% + 0px);"><!----><!--[--><div class="v-toolbar__content" style="height:64px;"><!----><!----><!--[--><div class="v-col order-last" style=""><div class="v-toolbar-title" style=""><div class="v-toolbar-title__placeholder"><!----><!--[--><a href="./arabic-language-lessons-overview/index.html" class="plain-router-link">Arabic Language Mastery</a><!--]--></div></div></div><!----><!--]--><!----></div><!--]--><!--[--><!----><!--]--></header><main class="v-main" style="--v-layout-left: 0px; --v-layout-right: 0px; --v-layout-top: 64px; --v-layout-bottom: 0px;"><!--[--><div class="v-container" style=""><!--[--><!--[--><!--[--><h1 class="text-h3 text-center">15 Of The 22 Places Part 2</h1><!--[--><!--[--><div class="text-center" data-v-52cce6b8=""><h3 class="mt-1 mb-n1" data-v-52cce6b8=""><span class="arabic" data-v-52cce6b8="">صرف</span> Practice</h3><h4 data-v-52cce6b8=""><!--[--><span class="arabic">تَصْرِيْفُ يَفْعَلُ</span><!--]--></h4><span spec-current-question-number="" data-v-52cce6b8="">0 / 36</span><div class="v-progress-linear v-progress-linear--active v-progress-linear--rounded v-progress-linear--rounded v-theme--light time-left-progress-bar mt-2 mb-3" style="top:0;height:12px;--v-progress-linear-height:12px;left:50%;transform:translateX(-50%);" role="progressbar" aria-hidden="false" aria-valuemin="0" aria-valuemax="10000" aria-valuenow="1" spec-progress-bar="" data-v-52cce6b8=""><!----><div class="v-progress-linear__background bg-green" style="width:100%;"></div><div class="v-progress-linear__determinate bg-green" style="width:1%;"></div><!----></div><div class="arabic" spec-verb-conjugation="" data-v-52cce6b8=""></div><!--[--><!--[--><button type="button" class="v-btn v-btn--elevated v-theme--light v-btn--density-default v-btn--size-default v-btn--variant-elevated mx-2 my-1" style="background-color:#ef9a9a;" id="conjugation-button-number-3" data-v-52cce6b8=""><!--[--><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!--]--><!----><span class="v-btn__content" data-no-activator=""><!--[--><!--[-->3<!--]--><!--]--></span><!----><!----></button><!----><!--]--><!--[--><button type="button" class="v-btn v-btn--elevated v-theme--light v-btn--density-default v-btn--size-default v-btn--variant-elevated mx-2 my-1" style="background-color:#ef9a9a;" id="conjugation-button-number-2" data-v-52cce6b8=""><!--[--><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!--]--><!----><span class="v-btn__content" data-no-activator=""><!--[--><!--[-->2<!--]--><!--]--></span><!----><!----></button><!----><!--]--><!--[--><button type="button" class="v-btn v-btn--elevated v-theme--light v-btn--density-default v-btn--size-default v-btn--variant-elevated mx-2 my-1" style="background-color:#ef9a9a;" id="conjugation-button-number-1" data-v-52cce6b8=""><!--[--><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!--]--><!----><span class="v-btn__content" data-no-activator=""><!--[--><!--[-->1<!--]--><!--]--></span><!----><!----></button><br data-v-52cce6b8=""><!--]--><!--[--><button type="button" class="v-btn v-btn--elevated v-theme--light v-btn--density-default v-btn--size-default v-btn--variant-elevated mx-2 my-1" style="background-color:#ffcdd2;" id="conjugation-button-number-6" data-v-52cce6b8=""><!--[--><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!--]--><!----><span class="v-btn__content" data-no-activator=""><!--[--><!--[-->6<!--]--><!--]--></span><!----><!----></button><!----><!--]--><!--[--><button type="button" class="v-btn v-btn--elevated v-theme--light v-btn--density-default v-btn--size-default v-btn--variant-elevated mx-2 my-1" style="background-color:#ffcdd2;" id="conjugation-button-number-5" data-v-52cce6b8=""><!--[--><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!--]--><!----><span class="v-btn__content" data-no-activator=""><!--[--><!--[-->5<!--]--><!--]--></span><!----><!----></button><!----><!--]--><!--[--><button type="button" class="v-btn v-btn--elevated v-theme--light v-btn--density-default v-btn--size-default v-btn--variant-elevated mx-2 my-1" style="background-color:#ffcdd2;" id="conjugation-button-number-4" data-v-52cce6b8=""><!--[--><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!--]--><!----><span class="v-btn__content" data-no-activator=""><!--[--><!--[-->4<!--]--><!--]--></span><!----><!----></button><br data-v-52cce6b8=""><!--]--><!--[--><button type="button" class="v-btn v-btn--elevated v-theme--light v-btn--density-default v-btn--size-default v-btn--variant-elevated mx-2 my-1" style="background-color:#80cbc4;" id="conjugation-button-number-9" data-v-52cce6b8=""><!--[--><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!--]--><!----><span class="v-btn__content" data-no-activator=""><!--[--><!--[-->9<!--]--><!--]--></span><!----><!----></button><!----><!--]--><!--[--><button type="button" class="v-btn v-btn--elevated v-theme--light v-btn--density-default v-btn--size-default v-btn--variant-elevated mx-2 my-1" style="background-color:#80cbc4;" id="conjugation-button-number-8" data-v-52cce6b8=""><!--[--><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!--]--><!----><span class="v-btn__content" data-no-activator=""><!--[--><!--[-->8<!--]--><!--]--></span><!----><!----></button><!----><!--]--><!--[--><button type="button" class="v-btn v-btn--elevated v-theme--light v-btn--density-default v-btn--size-default v-btn--variant-elevated mx-2 my-1" style="background-color:#80cbc4;" id="conjugation-button-number-7" data-v-52cce6b8=""><!--[--><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!--]--><!----><span class="v-btn__content" data-no-activator=""><!--[--><!--[-->7<!--]--><!--]--></span><!----><!----></button><br data-v-52cce6b8=""><!--]--><!--[--><button type="button" class="v-btn v-btn--elevated v-theme--light v-btn--density-default v-btn--size-default v-btn--variant-elevated mx-2 my-1" style="background-color:#b2dfdb;" id="conjugation-button-number-12" data-v-52cce6b8=""><!--[--><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!--]--><!----><span class="v-btn__content" data-no-activator=""><!--[--><!--[-->12<!--]--><!--]--></span><!----><!----></button><!----><!--]--><!--[--><button type="button" class="v-btn v-btn--elevated v-theme--light v-btn--density-default v-btn--size-default v-btn--variant-elevated mx-2 my-1" style="background-color:#b2dfdb;" id="conjugation-button-number-11" data-v-52cce6b8=""><!--[--><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!--]--><!----><span class="v-btn__content" data-no-activator=""><!--[--><!--[-->11<!--]--><!--]--></span><!----><!----></button><!----><!--]--><!--[--><button type="button" class="v-btn v-btn--elevated v-theme--light v-btn--density-default v-btn--size-default v-btn--variant-elevated mx-2 my-1" style="background-color:#b2dfdb;" id="conjugation-button-number-10" data-v-52cce6b8=""><!--[--><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!--]--><!----><span class="v-btn__content" data-no-activator=""><!--[--><!--[-->10<!--]--><!--]--></span><!----><!----></button><br data-v-52cce6b8=""><!--]--><!--[--><button type="button" class="v-btn v-btn--elevated v-theme--light v-btn--density-default v-btn--size-default v-btn--variant-elevated mx-2 my-1" style="background-color:#81d4fa;" id="conjugation-button-number-14" data-v-52cce6b8=""><!--[--><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!--]--><!----><span class="v-btn__content" data-no-activator=""><!--[--><!--[-->14<!--]--><!--]--></span><!----><!----></button><!----><!--]--><!--[--><button type="button" class="v-btn v-btn--elevated v-theme--light v-btn--density-default v-btn--size-default v-btn--variant-elevated mx-2 my-1" style="background-color:#81d4fa;" id="conjugation-button-number-13" data-v-52cce6b8=""><!--[--><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!--]--><!----><span class="v-btn__content" data-no-activator=""><!--[--><!--[-->13<!--]--><!--]--></span><!----><!----></button><!----><!--]--><!--]--><br data-v-52cce6b8=""><!--[--><button type="button" class="v-btn v-btn--elevated v-theme--light bg-primary v-btn--density-default v-btn--size-default v-btn--variant-elevated mt-3 mb-1" style="" spec-next-question-button="" data-v-52cce6b8=""><!--[--><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!--]--><!----><span class="v-btn__content" data-no-activator=""><!--[--><!--[-->Start<!--]--><!--]--></span><!----><!----></button><!--]--></div><!----><!--]--><h3><span class="arabic-sm">مَفْعُوْل بِهِ ، مَفْعُوْل فِيْهِ ، مَفْعُوْل لَهُ ، مَفْعُوْل مُطْلَقٌ</span><br>Verbal object, Adverb of time &amp; space, Adverb of reason and cause, Generic Adverb </h3><p> This group of places is concerned with providing details of the verb. They all answer a question about the verb. The <span class="arabic">مفعول به</span> you have already seen; it is the object of a verb and answers the question, "Who/What was the verb done to?" The <span class="arabic">مفعول فيه</span> is the adverb of time and place. It answers the question, "Where/When did the verb take place?" The <span class="arabic">مفعول له</span> is the adverb of reason and cause. It answers the question, "Why was the verb done?" The <span class="arabic">مفعول مطلق</span> is the generic adverb. If the detail does not fit into any of the other categories, then it is most likely the <span class="arabic">مفعول مطلق</span> (The Generic Adverb). </p><div class="v-alert v-alert--border v-alert--border-start v-alert--prominent v-theme--light bg-teal darken-1 v-alert--density-default v-alert--variant-flat my-5" style="" role="alert" dark="" data-v-efdd348e=""><!--[--><!----><span class="v-alert__underlay"></span><!--]--><div class="v-alert__border" style=""></div><div class="v-alert__prepend"><i class="mdi-information mdi v-icon notranslate v-theme--light" style="font-size:44px;height:44px;width:44px;" aria-hidden="true" density="default"></i></div><div class="v-alert__content"><!----><!----><!--[--><!----><!--[--><!--[--> There is a lot more discussion about the <span class="arabic">مفعول مطلق</span>. We will dedicate a lesson to it in the future where we define it more rigorously. <!--]--><!--]--><!--]--></div><!----><!----></div><ul><li><span class="arabic">فَرِحْتُ أَمْسًا تَحْتَ النُّجُوْمِ</span> - I was happy yesterday under the stars. Here, <span class="arabic">أَمْسًا</span> indicates the time at which feeling happy took place, so it is the <span class="arabic">مفعول فيه</span>. "Under the stars" <span class="arabic">تَحْتَ النُّجُوْمِ</span> provides information about where the happiness took place, and so it is also <span class="arabic">مفعول فيه</span>. </li><li><span class="arabic">عَذَّبَ الرِّجَالَ شَدِيْدًا تَأْدِيْبًا</span> - He punished the men severely for the purpose of discipline. <span class="arabic">الرِّجَالَ</span> is the object of the verb, the <span class="arabic">مفعول به</span>. The word <span class="arabic">تَأْدِيْبًا</span> indicates the reason for the punishment, "in order to discipline the men," so it is the <span class="arabic">مفعول له</span>, and the word <span class="arabic">شَدِيْدًا</span>, which means intensely, does not answer the question of why the verb was done, who it was done to, or where/when it was done. It simply adds an extra detail regarding the severity of the action. It is a generic detail, and therefore it is the <span class="arabic">مفعول مطلق</span>. </li></ul><h3><span class="arabic-sm">حَال</span> - The Circumstantial Adverb</h3><p> The <span class="arabic">الحال</span> is the Circumstantial Adverb. It refers to the state someone/something was in at the time, and the word will be in the state of <span class="arabic">نصب</span>. </p><ul><li><span class="arabic">رَأَيْتُهُ سَاجِدًا</span> - I saw him prostrating. Here, the object of the verb was in the state of prostrating when I happened to see him. Therefore, the word <span class="arabic">سَاجِدًا</span> is <span class="arabic">منصوب</span>. </li><li><span class="arabic">ضَرَبْتُ زَيْدًا مَشْدُوْدًا</span> - I hit Zaid while he was tied up. <span class="arabic">زَيْدًا</span> is <span class="arabic">مفعول به</span>, and his state at the time was being tied up, <span class="arabic">مَشْدُوْدًا</span>, so it is in the state of <span class="arabic">نصب</span> because it is <span class="arabic">الحال</span>. </li></ul><h2>The 2 Places of <span class="arabic-sm">جرّ</span></h2><h3><span class="arabic-sm">مضاف إليه</span></h3><p> You have already studied this in detail. The second half of a <span class="arabic">مضاف - مضاف إليه</span> structure, the <span class="arabic">مضاف إليه</span> is always in the state of <span class="arabic">جرّ</span>. </p><ul><li><span class="arabic">بَيْتُ ﷲِ</span> - the house of Allah. Here, the word "Allah" is the <span class="arabic">مضاف إليه</span> and is <span class="arabic">مجرور</span>. </li><li><span class="arabic">كِتَابُ زَيْدٍ</span> - Zaid's book. Zaid is the <span class="arabic">مضاف إليه</span> and is therefore in the state of <span class="arabic">جرّ</span>. </li></ul><h3><span class="arabic-sm">مجرور</span></h3><p> Normally when we use the word <span class="arabic">مجرور</span>, we mean that a word is in the state of <span class="arabic">جرّ</span>. However, <span class="arabic">مجرور</span> is also the place that an Ism can occupy when it is the second half of a <span class="arabic">جَارّ مَجْرُوْر</span> phrase. You have already studied this extensively. </p><ul><li><span class="arabic">لِلّٰهِ</span> - for Allah. The <span class="arabic">لِ</span> is the <span class="arabic">حرف جرّ</span>, and the word "Allah" is <span class="arabic">مجرور</span>. </li><li><span class="arabic">فِيْ الْمَسْجِدِ</span> - in the masjid. The <span class="arabic">فِيْ</span> is the <span class="arabic">حرف جرّ</span>, and <span class="arabic">الْمَسْجِدِ</span> is <span class="arabic">مجرور</span>. </li><li><span class="arabic">بِالْقَلَمِ</span> - with the pen. The <span class="arabic">بِ</span> is the <span class="arabic">حرف جرّ</span>, and <span class="arabic">السَمَاءِ</span> is <span class="arabic">مجرور</span>. </li></ul><div class="v-alert v-alert--border v-alert--border-start v-alert--prominent v-theme--light bg-blue darken-1 v-alert--density-default v-alert--variant-flat my-5" style="" role="alert" dark="" data-v-efdd348e=""><!--[--><!----><span class="v-alert__underlay"></span><!--]--><div class="v-alert__border" style=""></div><div class="v-alert__prepend"><i class="mdi-note-text mdi v-icon notranslate v-theme--light" style="font-size:44px;height:44px;width:44px;" aria-hidden="true" density="default"></i></div><div class="v-alert__content"><!----><!----><!--[--><h2 class="text-h5 mt-n1 pb-2" data-v-efdd348e=""><!--[-->Summary<!--]--></h2><!--[--><!--[--><h3>The Places learned this lesson</h3><ul><li><span class="arabic">مَفْعُوْل بِهِ ، مَفْعُوْل فِيْهِ ، مَفْعُوْل لَهُ ، مَفْعُوْل مُطْلَقٌ</span> (Verbal object, Adverb of time &amp; space, Adverb of reason and cause, Generic Adverb) - <span class="arabic">عَذَّبَ الرِّجَالَ شَدِيْدًا تَأْدِيْبًا أَمْسًا</span> - He punished the men severely for the purpose of discipline yesterday. <span class="arabic">الرِّجَالَ</span> is <span class="arabic">مفعول به</span>, the word <span class="arabic">شَدِيْدًا</span> is <span class="arabic">مفعول مطلق</span>, the word <span class="arabic">تَأْدِيْبًا</span> is the <span class="arabic">مفعول له</span>, and the word <span class="arabic">أَمْسًا</span> is the <span class="arabic">مفعول فيه</span>. </li><li><span class="arabic">حَال</span> (The Circumstantial Adverb) - <span class="arabic">رَأَيْتُهُ سَاجِدًا</span> - I saw him prostrating. <span class="arabic">سَاجِدًا</span> is the <span class="arabic">حال</span>. </li><li><span class="arabic">مضاف إليه</span> (The possessor in the possessive phrase) - <span class="arabic">كِتَابُ زَيْدٍ</span> - Zaid's book. The <span class="arabic">مضاف</span> is Zaid and <span class="arabic">كِتَابُ</span> is the <span class="arabic">مضاف إليه</span>. </li><li><span class="arabic">مجرور</span> (The object of a preposition) - <span class="arabic">فِيْ الْمَسْجِدِ</span> - in the masjid. <span class="arabic">فِيْ</span> is the <span class="arabic">حرف جرّ</span>, and <span class="arabic">الْمَسْجِدِ</span> is <span class="arabic">مجرور</span>. </li></ul><!--]--><!--]--><!--]--></div><!----><!----></div><!--]--><div class="v-row mx-0 my-3" style="" spec-lesson-navigation-buttons=""><a class="v-btn v-btn--elevated v-theme--light bg-secondary v-btn--density-default v-btn--size-default v-btn--variant-elevated" style="" href="./pre-qasas-module/15-of-the-22-places-part-1/index.html"><!--[--><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!--]--><!----><span class="v-btn__content" data-no-activator=""><!--[--><!--[-->Previous lesson<!--]--><!--]--></span><!----><!----></a><div class="flex-grow-1" style=""></div><a class="v-btn v-btn--elevated v-theme--light bg-primary v-btn--density-default v-btn--size-default v-btn--variant-elevated" style="" href="./pre-qasas-module/faail-pronouns-in-the-verb/index.html"><!--[--><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!--]--><!----><span class="v-btn__content" data-no-activator=""><!--[--><!--[-->Next lesson<!--]--><!--]--></span><!----><!----></a></div><!--]--><!--]--><!--]--></div><!--]--></main><!--]--></div></div><!--]--></div></div><script>window.__NUXT__={data:{},state:{},_errors:{},serverRendered:true,config:{public:{},app:{baseURL:"\u002F",buildAssetsDir:"\u002F_nuxt\u002F",cdnURL:""}}}</script><script type="module" src="/_nuxt/entry.2477ef6b.js" crossorigin=""></script>
+</body></html>

@@ -1,0 +1,7 @@
+{
+  "collections": [
+    { "id": "qisas-nabiyyeen", "title": "Qisas an-Nabiyyeen", "titleAr": "قصص النبيين" },
+    { "id": "zad-talibeen", "title": "Zad ut-Talibeen", "titleAr": "زاد الطالبين" },
+    { "id": "solving-tarkeeb", "title": "Solving Tarkeeb", "titleAr": "حل التركيب" }
+  ]
+}

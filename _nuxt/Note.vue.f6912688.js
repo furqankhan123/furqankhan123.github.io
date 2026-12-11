@@ -1,0 +1,1 @@
+import{a as o,o as t,c as a,h as r,D as n}from"./entry.2477ef6b.js";import{B as s}from"./BaseAlert.1953ff45.js";const _=o({__name:"Note",setup(c){return(e,i)=>(t(),a(s,{color:"teal darken-1",icon:"mdi-information"},{default:r(()=>[n(e.$slots,"default")]),_:3}))}});export{_};

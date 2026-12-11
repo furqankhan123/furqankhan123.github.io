@@ -1,0 +1,1 @@
+import{a as o,o as t,c as r,h as e,k as s,D as n}from"./entry.2477ef6b.js";import{B as m}from"./BaseAlert.1953ff45.js";const i=o({__name:"LessonSummary",setup(c){return(a,l)=>(t(),r(m,{color:"blue darken-1",icon:"mdi-note-text"},{heading:e(()=>[s("Summary")]),default:e(()=>[n(a.$slots,"default")]),_:3}))}});export{i as _};

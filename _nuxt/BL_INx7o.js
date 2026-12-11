@@ -1,0 +1,1 @@
+import{_ as t,c as n,a as e,d as s,o as r}from"#entry";const c={},l={class:"p-4"};function o(d,a){return r(),n("div",l,[...a[0]||(a[0]=[e("h1",null,"Nuxt starter",-1),e("p",null,[s(" Legacy static pages remain available under "),e("code",null,"/public"),s(" and will be served as-is. ")],-1)])])}const u=t(c,[["render",o]]);export{u as default};

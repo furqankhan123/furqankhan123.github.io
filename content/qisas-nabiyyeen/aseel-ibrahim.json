@@ -1,0 +1,1786 @@
+{
+  "id": "aseel-ibrahim",
+  "label": "Aseel",
+  "collection": "qisas-nabiyyeen",
+  "title": "Tarkeeb examples from the story of Ibrahim (Aseel Foundation bracket diagrams)",
+  "source": "Downloads/Tarkeeb examples from Ibrahim (as) story.pdf",
+  "linkAcrossChapters": true,
+  "chapterNote": "ref.chapter/line are the numbers printed on the source pages; they do not match the book section numbers, so passages link to these keys by text only.",
+  "transcription": "Transcribed by reading the PDF visually; every sentence is \"needs-review\". \"ref.page\" is the PDF page. Labels are normalised to the repo vocabulary.",
+  "sentences": [
+    {
+      "id": "aseel-ibrahim-01",
+      "ref": {
+        "work": "Aseel Foundation – Tarkeeb samples",
+        "chapter": "1",
+        "line": "4",
+        "page": 2
+      },
+      "arabic": "كَانَ آزَرُ يَبِيعُ الْأَصْنَامَ",
+      "gloss": "And Aazar used to sell the Idols (sample page)",
+      "tree": [
+        {
+          "label": "جملة اسمية خبرية",
+          "children": [
+            {
+              "label": "فعل ناقص",
+              "text": "كَانَ"
+            },
+            {
+              "label": "اسم كان",
+              "text": "آزَرُ"
+            },
+            {
+              "label": "خبر كان",
+              "children": [
+                {
+                  "label": "جملة فعلية خبرية",
+                  "children": [
+                    {
+                      "label": "فعل",
+                      "text": "يَبِيعُ"
+                    },
+                    {
+                      "label": "فاعل",
+                      "text": "هُوَ",
+                      "hidden": true
+                    },
+                    {
+                      "label": "مفعول به",
+                      "text": "الْأَصْنَامَ"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Front-matter sample; same sentence as ch 1 line 4 (page 6) but the inner sentence is typed جملة فعلية خبرية."
+      ],
+      "status": "verified",
+      "rules": [
+        "nominal",
+        "verbal",
+        "kana"
+      ],
+      "level": 4
+    },
+    {
+      "id": "aseel-ibrahim-02",
+      "ref": {
+        "work": "Aseel Foundation – Tarkeeb samples",
+        "chapter": "story",
+        "line": "title",
+        "page": 3
+      },
+      "arabic": "مَنْ كَسَرَ الْأَصْنَامَ",
+      "gloss": "Who broke the Idols (story title)",
+      "tree": [
+        {
+          "label": "جملة اسمية إنشائية",
+          "children": [
+            {
+              "label": "مبتدأ",
+              "text": "مَنْ"
+            },
+            {
+              "label": "خبر",
+              "children": [
+                {
+                  "label": "جملة فعلية خبرية",
+                  "children": [
+                    {
+                      "label": "فعل",
+                      "text": "كَسَرَ"
+                    },
+                    {
+                      "label": "فاعل",
+                      "text": "هُوَ",
+                      "hidden": true
+                    },
+                    {
+                      "label": "مفعول به",
+                      "text": "الْأَصْنَامَ"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Front-matter sample (the story title). Here مَنْ is labelled مبتدأ directly (other pages: اسم الاستفهام inside مبتدأ)."
+      ],
+      "status": "needs-review",
+      "rules": [
+        "nominal",
+        "verbal",
+        "insha"
+      ],
+      "level": 8
+    },
+    {
+      "id": "aseel-ibrahim-03",
+      "ref": {
+        "work": "Aseel Foundation – Tarkeeb samples",
+        "chapter": "1",
+        "line": "title",
+        "page": 4
+      },
+      "arabic": "بَائِعُ الْأَصْنَامِ",
+      "gloss": "The seller of the Idols (chapter title)",
+      "tree": [
+        {
+          "label": "مركب إضافي",
+          "children": [
+            {
+              "label": "مضاف",
+              "text": "بَائِعُ"
+            },
+            {
+              "label": "مضاف إليه",
+              "text": "الْأَصْنَامِ"
+            }
+          ]
+        }
+      ],
+      "status": "verified",
+      "rules": [
+        "phrases"
+      ],
+      "level": 2
+    },
+    {
+      "id": "aseel-ibrahim-04",
+      "ref": {
+        "work": "Aseel Foundation – Tarkeeb samples",
+        "chapter": "1",
+        "line": "3",
+        "page": 5
+      },
+      "arabic": "كَانَ اسْمُ هَذَا الرَّجُلِ آزَرَ",
+      "gloss": "The name of this man was Aazar",
+      "tree": [
+        {
+          "label": "جملة اسمية خبرية",
+          "children": [
+            {
+              "label": "فعل ناقص",
+              "text": "كَانَ"
+            },
+            {
+              "label": "اسم كان",
+              "children": [
+                {
+                  "label": "مضاف",
+                  "text": "اسْمُ"
+                },
+                {
+                  "label": "مضاف إليه",
+                  "children": [
+                    {
+                      "label": "اسم إشارة",
+                      "text": "هَذَا"
+                    },
+                    {
+                      "label": "مشارٌ إليه",
+                      "text": "الرَّجُلِ"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "خبر كان",
+              "text": "آزَرَ"
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "nominal",
+        "phrases",
+        "kana",
+        "jarr"
+      ],
+      "level": 6
+    },
+    {
+      "id": "aseel-ibrahim-05",
+      "ref": {
+        "work": "Aseel Foundation – Tarkeeb samples",
+        "chapter": "1",
+        "line": "4",
+        "page": 6
+      },
+      "arabic": "كَانَ آزَرُ يَبِيعُ الْأَصْنَامَ",
+      "gloss": "And Aazar used to sell Idols",
+      "tree": [
+        {
+          "label": "جملة اسمية خبرية",
+          "children": [
+            {
+              "label": "فعل ناقص",
+              "text": "كَانَ"
+            },
+            {
+              "label": "اسم كان",
+              "text": "آزَرُ"
+            },
+            {
+              "label": "خبر كان",
+              "children": [
+                {
+                  "label": "جملة فعلية",
+                  "children": [
+                    {
+                      "label": "فعل",
+                      "text": "يَبِيعُ"
+                    },
+                    {
+                      "label": "فاعل",
+                      "text": "هُوَ",
+                      "hidden": true
+                    },
+                    {
+                      "label": "مفعول به",
+                      "text": "الْأَصْنَامَ"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "verified",
+      "rules": [
+        "nominal",
+        "verbal",
+        "kana"
+      ],
+      "level": 4
+    },
+    {
+      "id": "aseel-ibrahim-06",
+      "ref": {
+        "work": "Aseel Foundation – Tarkeeb samples",
+        "chapter": "1",
+        "line": "5",
+        "page": 7
+      },
+      "arabic": "كَانَ فِي هَذِهِ الْقَرْيَةِ بَيْتٌ كَبِيرٌ جِدّاً",
+      "gloss": "And in this village was a very large house",
+      "tree": [
+        {
+          "label": "جملة اسمية خبرية",
+          "children": [
+            {
+              "label": "فعل ناقص",
+              "text": "كَانَ"
+            },
+            {
+              "label": "خبر كان",
+              "children": [
+                {
+                  "label": "محذوف",
+                  "text": "مَحْذُوفٌ",
+                  "hidden": true
+                },
+                {
+                  "label": "متعلّق",
+                  "children": [
+                    {
+                      "label": "جار",
+                      "text": "فِي"
+                    },
+                    {
+                      "label": "مجرور",
+                      "children": [
+                        {
+                          "label": "اسم إشارة",
+                          "text": "هَذِهِ"
+                        },
+                        {
+                          "label": "مشارٌ إليه",
+                          "text": "الْقَرْيَةِ"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "اسم كان",
+              "children": [
+                {
+                  "label": "موصوف",
+                  "text": "بَيْتٌ"
+                },
+                {
+                  "label": "صفة",
+                  "text": "كَبِيرٌ"
+                }
+              ]
+            },
+            {
+              "label": "مفعول مطلق",
+              "text": "جِدّاً"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "The omitted [مَحْذُوف] element is shown as a hidden word; the source draws متعلّق over (جار + مجرور) and خبر كان over (محذوف + متعلّق)."
+      ],
+      "status": "verified",
+      "rules": [
+        "nominal",
+        "phrases",
+        "kana",
+        "jarr",
+        "hal"
+      ],
+      "level": 14
+    },
+    {
+      "id": "aseel-ibrahim-07",
+      "ref": {
+        "work": "Aseel Foundation – Tarkeeb samples",
+        "chapter": "1",
+        "line": "7",
+        "page": 8
+      },
+      "arabic": "كَانَ النَّاسُ يَسْجُدُونَ لِهَذِهِ الْأَصْنَامِ",
+      "gloss": "And the people would prostrate to these Idols",
+      "tree": [
+        {
+          "label": "جملة اسمية خبرية",
+          "children": [
+            {
+              "label": "فعل ناقص",
+              "text": "كَانَ"
+            },
+            {
+              "label": "اسم كان",
+              "text": "النَّاسُ"
+            },
+            {
+              "label": "خبر كان",
+              "children": [
+                {
+                  "label": "جملة فعلية خبرية",
+                  "children": [
+                    {
+                      "label": "فعل",
+                      "text": "يَسْجُدُ"
+                    },
+                    {
+                      "label": "فاعل",
+                      "text": "و",
+                      "join": true
+                    },
+                    {
+                      "text": "نَ",
+                      "join": true
+                    },
+                    {
+                      "label": "متعلّق",
+                      "children": [
+                        {
+                          "label": "جار",
+                          "text": "لِ"
+                        },
+                        {
+                          "label": "مجرور",
+                          "children": [
+                            {
+                              "label": "اسم إشارة",
+                              "text": "هَذِهِ",
+                              "join": true
+                            },
+                            {
+                              "label": "مشارٌ إليه",
+                              "text": "الْأَصْنَامِ"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "verified",
+      "rules": [
+        "nominal",
+        "verbal",
+        "kana",
+        "jarr"
+      ],
+      "level": 6
+    },
+    {
+      "id": "aseel-ibrahim-08",
+      "ref": {
+        "work": "Aseel Foundation – Tarkeeb samples",
+        "chapter": "1",
+        "line": "8",
+        "page": 9
+      },
+      "arabic": "كَانَ آزَرُ يَسْجُدُ لِهَذِهِ الْأَصْنَامِ",
+      "gloss": "And Aazar would prostrate to these Idols",
+      "tree": [
+        {
+          "label": "جملة اسمية خبرية",
+          "children": [
+            {
+              "label": "فعل ناقص",
+              "text": "كَانَ"
+            },
+            {
+              "label": "اسم كان",
+              "text": "آزَرُ"
+            },
+            {
+              "label": "خبر كان",
+              "children": [
+                {
+                  "label": "جملة فعلية خبرية",
+                  "children": [
+                    {
+                      "label": "فعل",
+                      "text": "يَسْجُدُ"
+                    },
+                    {
+                      "label": "فاعل",
+                      "text": "هُوَ",
+                      "hidden": true
+                    },
+                    {
+                      "label": "متعلّق",
+                      "children": [
+                        {
+                          "label": "جار",
+                          "text": "لِ"
+                        },
+                        {
+                          "label": "مجرور",
+                          "children": [
+                            {
+                              "label": "اسم إشارة",
+                              "text": "هَذِهِ",
+                              "join": true
+                            },
+                            {
+                              "label": "مشارٌ إليه",
+                              "text": "الْأَصْنَامِ"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "verified",
+      "rules": [
+        "nominal",
+        "verbal",
+        "kana",
+        "jarr"
+      ],
+      "level": 6
+    },
+    {
+      "id": "aseel-ibrahim-09",
+      "ref": {
+        "work": "Aseel Foundation – Tarkeeb samples",
+        "chapter": "1",
+        "line": "9",
+        "page": 10
+      },
+      "arabic": "كَانَ آزَرُ يَعْبُدُ هَذِهِ الْأَصْنَامَ",
+      "gloss": "And Aazar would worship these Idols",
+      "tree": [
+        {
+          "label": "جملة اسمية خبرية",
+          "children": [
+            {
+              "label": "فعل ناقص",
+              "text": "كَانَ"
+            },
+            {
+              "label": "اسم كان",
+              "text": "آزَرُ"
+            },
+            {
+              "label": "خبر كان",
+              "children": [
+                {
+                  "label": "جملة فعلية خبرية",
+                  "children": [
+                    {
+                      "label": "فعل",
+                      "text": "يَعْبُدُ"
+                    },
+                    {
+                      "label": "فاعل",
+                      "text": "هُوَ",
+                      "hidden": true
+                    },
+                    {
+                      "label": "مفعول به",
+                      "children": [
+                        {
+                          "label": "اسم إشارة",
+                          "text": "هَذِهِ"
+                        },
+                        {
+                          "label": "مشارٌ إليه",
+                          "text": "الْأَصْنَامَ"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "verified",
+      "rules": [
+        "nominal",
+        "verbal",
+        "kana",
+        "jarr"
+      ],
+      "level": 6
+    },
+    {
+      "id": "aseel-ibrahim-10",
+      "ref": {
+        "work": "Aseel Foundation – Tarkeeb samples",
+        "chapter": "2",
+        "line": "2",
+        "page": 11
+      },
+      "arabic": "كَانَ اسْمُ هَذَا الْوَلَدِ إِبْرَاهِيمُ",
+      "gloss": "And the name of this boy was Ibraheem",
+      "tree": [
+        {
+          "label": "جملة اسمية خبرية",
+          "children": [
+            {
+              "label": "فعل ناقص",
+              "text": "كَانَ"
+            },
+            {
+              "label": "اسم كان",
+              "children": [
+                {
+                  "label": "مضاف",
+                  "text": "اسْمُ"
+                },
+                {
+                  "label": "مضاف إليه",
+                  "children": [
+                    {
+                      "label": "اسم إشارة",
+                      "text": "هَذَا"
+                    },
+                    {
+                      "label": "مشارٌ إليه",
+                      "text": "الْوَلَدِ"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "خبر كان",
+              "text": "إِبْرَاهِيمُ"
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "nominal",
+        "phrases",
+        "kana",
+        "jarr"
+      ],
+      "level": 6
+    },
+    {
+      "id": "aseel-ibrahim-11",
+      "ref": {
+        "work": "Aseel Foundation – Tarkeeb samples",
+        "chapter": "3",
+        "line": "3",
+        "page": 12
+      },
+      "arabic": "كَانَ إِبْرَاهِيمُ يَرَى النَّاسَ يَسْجُدُونَ لِلْأَصْنَامِ",
+      "gloss": "And Ibraheem would see the people prostrating to the Idols",
+      "tree": [
+        {
+          "label": "جملة اسمية خبرية",
+          "children": [
+            {
+              "label": "فعل ناقص",
+              "text": "كَانَ"
+            },
+            {
+              "label": "اسم كان",
+              "text": "إِبْرَاهِيمُ"
+            },
+            {
+              "label": "خبر كان",
+              "children": [
+                {
+                  "label": "جملة فعلية خبرية",
+                  "children": [
+                    {
+                      "label": "فعل",
+                      "text": "يَرَى"
+                    },
+                    {
+                      "label": "فاعل",
+                      "text": "هُوَ",
+                      "hidden": true
+                    },
+                    {
+                      "label": "مفعول به",
+                      "children": [
+                        {
+                          "label": "ذو الحال",
+                          "text": "النَّاسَ"
+                        },
+                        {
+                          "label": "حال",
+                          "children": [
+                            {
+                              "label": "جملة فعلية خبرية",
+                              "children": [
+                                {
+                                  "label": "فعل",
+                                  "text": "يَسْجُدُ"
+                                },
+                                {
+                                  "label": "فاعل",
+                                  "text": "و",
+                                  "join": true
+                                },
+                                {
+                                  "text": "نَ",
+                                  "join": true
+                                },
+                                {
+                                  "label": "متعلّق",
+                                  "children": [
+                                    {
+                                      "label": "جار",
+                                      "text": "لِ"
+                                    },
+                                    {
+                                      "label": "مجرور",
+                                      "text": "لْأَصْنَامِ",
+                                      "join": true
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Source draws ذو الحال/الحال with dashed lines (a circumstantial clause)."
+      ],
+      "status": "needs-review",
+      "rules": [
+        "nominal",
+        "verbal",
+        "kana",
+        "jarr",
+        "hal"
+      ],
+      "level": 14
+    },
+    {
+      "id": "aseel-ibrahim-12",
+      "ref": {
+        "work": "Aseel Foundation – Tarkeeb samples",
+        "chapter": "2",
+        "line": "5",
+        "page": 13
+      },
+      "arabic": "كَانَ إِبْرَاهِيمُ يَعْرِفُ أَنَّ الْأَصْنَامَ حِجَارَةٌ",
+      "gloss": "And Ibraheem would recognise that the Idols were stone",
+      "tree": [
+        {
+          "label": "جملة اسمية خبرية",
+          "children": [
+            {
+              "label": "فعل ناقص",
+              "text": "كَانَ"
+            },
+            {
+              "label": "اسم كان",
+              "text": "إِبْرَاهِيمُ"
+            },
+            {
+              "label": "خبر كان",
+              "children": [
+                {
+                  "label": "جملة فعلية خبرية",
+                  "children": [
+                    {
+                      "label": "فعل",
+                      "text": "يَعْرِفُ"
+                    },
+                    {
+                      "label": "فاعل",
+                      "text": "هُوَ",
+                      "hidden": true
+                    },
+                    {
+                      "label": "مفعول به",
+                      "children": [
+                        {
+                          "label": "حرف مشبه بالفعل",
+                          "text": "أَنَّ"
+                        },
+                        {
+                          "label": "اسم أنَّ",
+                          "text": "الْأَصْنَامَ"
+                        },
+                        {
+                          "label": "خبر أنَّ",
+                          "text": "حِجَارَةٌ"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "nominal",
+        "verbal",
+        "kana",
+        "inna"
+      ],
+      "level": 5
+    },
+    {
+      "id": "aseel-ibrahim-13",
+      "ref": {
+        "work": "Aseel Foundation – Tarkeeb samples",
+        "chapter": "2",
+        "line": "6",
+        "page": 14
+      },
+      "arabic": "كَانَ يَعْرِفُ أَنَّ الْأَصْنَامَ لَا تَتَكَلَّمُ وَ لَا تَسْمَعُ",
+      "gloss": "And Ibraheem would recognise that the Idols were stone and that they do not talk nor speak",
+      "tree": [
+        {
+          "label": "جملة اسمية خبرية",
+          "children": [
+            {
+              "label": "فعل ناقص",
+              "text": "كَانَ"
+            },
+            {
+              "label": "اسم كان",
+              "text": "هُوَ",
+              "hidden": true
+            },
+            {
+              "label": "خبر كان",
+              "children": [
+                {
+                  "label": "جملة فعلية خبرية",
+                  "children": [
+                    {
+                      "label": "فعل",
+                      "text": "يَعْرِفُ"
+                    },
+                    {
+                      "label": "فاعل",
+                      "text": "هُوَ",
+                      "hidden": true
+                    },
+                    {
+                      "label": "مفعول به",
+                      "children": [
+                        {
+                          "label": "حرف مشبه بالفعل",
+                          "text": "أَنَّ"
+                        },
+                        {
+                          "label": "اسم أنَّ",
+                          "text": "الْأَصْنَامَ"
+                        },
+                        {
+                          "label": "خبر أنَّ",
+                          "children": [
+                            {
+                              "label": "معطوف عليه",
+                              "children": [
+                                {
+                                  "label": "جملة فعلية خبرية",
+                                  "children": [
+                                    {
+                                      "label": "فعل",
+                                      "text": "لَا تَتَكَلَّمُ"
+                                    },
+                                    {
+                                      "label": "فاعل",
+                                      "text": "هِيَ",
+                                      "hidden": true
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "label": "حرف العطف",
+                              "text": "وَ"
+                            },
+                            {
+                              "label": "معطوف",
+                              "children": [
+                                {
+                                  "label": "جملة فعلية خبرية",
+                                  "children": [
+                                    {
+                                      "label": "فعل",
+                                      "text": "لَا تَسْمَعُ"
+                                    },
+                                    {
+                                      "label": "فاعل",
+                                      "text": "هِيَ",
+                                      "hidden": true
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "The hidden [هو] اسم كان is drawn with a dashed line in the source."
+      ],
+      "status": "needs-review",
+      "rules": [
+        "nominal",
+        "verbal",
+        "kana",
+        "inna",
+        "atf"
+      ],
+      "level": 7
+    },
+    {
+      "id": "aseel-ibrahim-14",
+      "ref": {
+        "work": "Aseel Foundation – Tarkeeb samples",
+        "chapter": "3",
+        "line": "11",
+        "page": 15
+      },
+      "arabic": "قَالَ إِبْرَاهِيمُ أَنَا أَكْسِرُ الْأَصْنَامَ إِذَا ذَهَبَ النَّاسُ",
+      "gloss": "And Ibraheem said I will break the Idols when the people go",
+      "tree": [
+        {
+          "label": "جملة فعلية خبرية",
+          "children": [
+            {
+              "label": "قول",
+              "children": [
+                {
+                  "label": "فعل",
+                  "text": "قَالَ"
+                },
+                {
+                  "label": "فاعل",
+                  "text": "إِبْرَاهِيمُ"
+                }
+              ]
+            },
+            {
+              "label": "مقول القول",
+              "children": [
+                {
+                  "label": "مبتدأ",
+                  "text": "أَنَا"
+                },
+                {
+                  "label": "خبر",
+                  "children": [
+                    {
+                      "label": "فعل",
+                      "text": "أَكْسِرُ"
+                    },
+                    {
+                      "label": "فاعل",
+                      "text": "أَنَا",
+                      "hidden": true
+                    },
+                    {
+                      "label": "مفعول به",
+                      "text": "الْأَصْنَامَ"
+                    },
+                    {
+                      "label": "مفعول فيه",
+                      "children": [
+                        {
+                          "label": "مضاف",
+                          "children": [
+                            {
+                              "label": "اسم الظرف",
+                              "text": "إِذَا"
+                            }
+                          ]
+                        },
+                        {
+                          "label": "مضاف إليه",
+                          "children": [
+                            {
+                              "label": "جملة فعلية خبرية",
+                              "children": [
+                                {
+                                  "label": "فعل",
+                                  "text": "ذَهَبَ"
+                                },
+                                {
+                                  "label": "فاعل",
+                                  "text": "النَّاسُ"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "nominal",
+        "phrases",
+        "verbal",
+        "qawl",
+        "zarf"
+      ],
+      "level": 13
+    },
+    {
+      "id": "aseel-ibrahim-15",
+      "ref": {
+        "work": "Aseel Foundation – Tarkeeb samples",
+        "chapter": "4",
+        "line": "8",
+        "page": 16
+      },
+      "arabic": "قَالَ إِبْرَاهِيمُ مَا لَكُمْ لَا تَنْطِقُونَ",
+      "gloss": "And Ibraheem said \"what is with you that you do not speak\"",
+      "tree": [
+        {
+          "label": "جملة فعلية خبرية",
+          "children": [
+            {
+              "label": "قول",
+              "children": [
+                {
+                  "label": "فعل",
+                  "text": "قَالَ"
+                },
+                {
+                  "label": "فاعل",
+                  "text": "إِبْرَاهِيمُ"
+                }
+              ]
+            },
+            {
+              "label": "مقول القول",
+              "children": [
+                {
+                  "label": "جملة اسمية إنشائية",
+                  "children": [
+                    {
+                      "label": "مبتدأ",
+                      "children": [
+                        {
+                          "label": "اسم الاستفهام",
+                          "text": "مَا"
+                        }
+                      ]
+                    },
+                    {
+                      "label": "خبر",
+                      "children": [
+                        {
+                          "label": "جملة فعلية خبرية",
+                          "children": [
+                            {
+                              "label": "فعل",
+                              "text": "مَحْذُوفٌ",
+                              "hidden": true
+                            },
+                            {
+                              "label": "فاعل",
+                              "text": "هُوَ",
+                              "hidden": true
+                            },
+                            {
+                              "label": "متعلّق",
+                              "children": [
+                                {
+                                  "label": "جار",
+                                  "text": "لَ"
+                                },
+                                {
+                                  "label": "مجرور",
+                                  "text": "كُمْ",
+                                  "join": true
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "جملة فعلية خبرية",
+                  "children": [
+                    {
+                      "label": "فعل",
+                      "text": "لَا تَنْطِقُ"
+                    },
+                    {
+                      "label": "فاعل",
+                      "text": "و",
+                      "join": true
+                    },
+                    {
+                      "text": "نَ",
+                      "join": true
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "The omitted verb [مَحْذُوف] and its (هو) فاعل are drawn with dashed lines in the source; modelled as two hidden words."
+      ],
+      "status": "needs-review",
+      "rules": [
+        "nominal",
+        "verbal",
+        "jarr",
+        "insha",
+        "qawl"
+      ],
+      "level": 9
+    },
+    {
+      "id": "aseel-ibrahim-16",
+      "ref": {
+        "work": "Aseel Foundation – Tarkeeb samples",
+        "chapter": "4",
+        "line": "9",
+        "page": 17
+      },
+      "arabic": "سَكَتَتِ الْأَصْنَامُ لِأَنَّهَا حِجَارَةٌ لَا تَنْطِقُ",
+      "gloss": "The idols remained quiet because these were stones that could not speak",
+      "tree": [
+        {
+          "label": "جملة فعلية خبرية",
+          "children": [
+            {
+              "label": "فعل",
+              "text": "سَكَتَتِ"
+            },
+            {
+              "label": "فاعل",
+              "text": "الْأَصْنَامُ"
+            },
+            {
+              "label": "متعلّق",
+              "children": [
+                {
+                  "label": "جار",
+                  "text": "لِ"
+                },
+                {
+                  "label": "مجرور",
+                  "children": [
+                    {
+                      "label": "حرف مشبه بالفعل",
+                      "text": "أَنَّ",
+                      "join": true
+                    },
+                    {
+                      "label": "اسم أنَّ",
+                      "text": "هَا",
+                      "join": true
+                    },
+                    {
+                      "label": "خبر أنَّ",
+                      "children": [
+                        {
+                          "label": "موصوف",
+                          "text": "حِجَارَةٌ"
+                        },
+                        {
+                          "label": "صفة",
+                          "children": [
+                            {
+                              "label": "جملة فعلية خبرية",
+                              "children": [
+                                {
+                                  "label": "فعل",
+                                  "text": "لَا تَنْطِقُ"
+                                },
+                                {
+                                  "label": "فاعل",
+                                  "text": "هِيَ",
+                                  "hidden": true
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Confirmed correct by the user: لِأَنَّها… is a متعلّق (جار + مجرور). The course-diagram set had drawn it as مفعول به and has been corrected to match."
+      ],
+      "status": "needs-review",
+      "rules": [
+        "phrases",
+        "verbal",
+        "inna",
+        "jarr"
+      ],
+      "level": 6
+    },
+    {
+      "id": "aseel-ibrahim-17",
+      "ref": {
+        "work": "Aseel Foundation – Tarkeeb samples",
+        "chapter": "5",
+        "line": "2",
+        "page": 18
+      },
+      "arabic": "أَرَادَ النَّاسُ أَنْ يَسْجُدُوا لِلْأَصْنَامِ لِأَنَّهُ يَوْمُ عِيدٍ",
+      "gloss": "And the people intended to prostrate to the idols because it was the day of celebrations",
+      "tree": [
+        {
+          "label": "جملة فعلية خبرية",
+          "children": [
+            {
+              "label": "فعل",
+              "text": "أَرَادَ"
+            },
+            {
+              "label": "فاعل",
+              "text": "النَّاسُ"
+            },
+            {
+              "label": "مفعول به",
+              "children": [
+                {
+                  "label": "أن مصدرية",
+                  "text": "أَنْ"
+                },
+                {
+                  "label": "جملة فعلية خبرية",
+                  "children": [
+                    {
+                      "label": "فعل",
+                      "text": "يَسْجُدُ"
+                    },
+                    {
+                      "label": "فاعل",
+                      "text": "وا",
+                      "join": true
+                    },
+                    {
+                      "label": "متعلّق",
+                      "children": [
+                        {
+                          "label": "جار",
+                          "text": "لِ"
+                        },
+                        {
+                          "label": "مجرور",
+                          "text": "لْأَصْنَامِ",
+                          "join": true
+                        }
+                      ]
+                    },
+                    {
+                      "label": "متعلّق",
+                      "children": [
+                        {
+                          "label": "جار",
+                          "text": "لِ"
+                        },
+                        {
+                          "label": "مجرور",
+                          "children": [
+                            {
+                              "label": "حرف مشبه بالفعل",
+                              "text": "أَنَّ",
+                              "join": true
+                            },
+                            {
+                              "label": "اسم أنَّ",
+                              "text": "هُ",
+                              "join": true
+                            },
+                            {
+                              "label": "خبر أنَّ",
+                              "children": [
+                                {
+                                  "label": "مضاف",
+                                  "text": "يَوْمُ"
+                                },
+                                {
+                                  "label": "مضاف إليه",
+                                  "text": "عِيدٍ"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "phrases",
+        "verbal",
+        "inna",
+        "jarr"
+      ],
+      "level": 6
+    },
+    {
+      "id": "aseel-ibrahim-18",
+      "ref": {
+        "work": "Aseel Foundation – Tarkeeb samples",
+        "chapter": "5",
+        "line": "6",
+        "page": 19
+      },
+      "arabic": "سَمِعْنَا فَتًى يَذْكُرُهُمْ يُقَالُ لَهُ إِبْرَاهِيمُ",
+      "gloss": "We heard a youth called Ibrahim mentioning them",
+      "tree": [
+        {
+          "label": "جملة فعلية خبرية",
+          "children": [
+            {
+              "label": "فعل",
+              "text": "سَمِعْ"
+            },
+            {
+              "label": "فاعل",
+              "text": "نَا",
+              "join": true
+            },
+            {
+              "label": "مفعول به",
+              "children": [
+                {
+                  "label": "موصوف",
+                  "text": "فَتًى"
+                },
+                {
+                  "label": "صفة",
+                  "children": [
+                    {
+                      "label": "جملة فعلية خبرية",
+                      "children": [
+                        {
+                          "label": "فعل",
+                          "text": "يَذْكُرُ"
+                        },
+                        {
+                          "label": "فاعل",
+                          "text": "هُوَ",
+                          "hidden": true
+                        },
+                        {
+                          "label": "مفعول به",
+                          "text": "هُمْ",
+                          "join": true
+                        }
+                      ]
+                    },
+                    {
+                      "label": "جملة فعلية خبرية",
+                      "children": [
+                        {
+                          "label": "فعل مجهول",
+                          "text": "يُقَالُ"
+                        },
+                        {
+                          "label": "متعلّق",
+                          "children": [
+                            {
+                              "label": "جار",
+                              "text": "لَ"
+                            },
+                            {
+                              "label": "مجرور",
+                              "text": "هُ",
+                              "join": true
+                            }
+                          ]
+                        },
+                        {
+                          "label": "نائب الفاعل",
+                          "text": "إِبْرَاهِيمُ"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "phrases",
+        "verbal",
+        "jarr"
+      ],
+      "level": 6
+    },
+    {
+      "id": "aseel-ibrahim-19",
+      "ref": {
+        "work": "Aseel Foundation – Tarkeeb samples",
+        "chapter": "5",
+        "line": "8",
+        "page": 20
+      },
+      "arabic": "فَعَلَهُ كَبِيرُهُمْ هَذَا",
+      "gloss": "Rather this big one did it",
+      "tree": [
+        {
+          "label": "جملة فعلية خبرية",
+          "children": [
+            {
+              "label": "فعل",
+              "text": "فَعَلَ"
+            },
+            {
+              "label": "مفعول به",
+              "text": "هُ",
+              "join": true
+            },
+            {
+              "label": "فاعل",
+              "children": [
+                {
+                  "label": "مضاف",
+                  "children": [
+                    {
+                      "label": "موصوف",
+                      "text": "كَبِيرُ"
+                    }
+                  ]
+                },
+                {
+                  "label": "مضاف إليه",
+                  "text": "هُمْ",
+                  "join": true
+                },
+                {
+                  "label": "صفة",
+                  "text": "هَذَا"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Approximation: the source draws المضاف spanning كبير + هذا (موصوف + صفة) with a dashed link to المضاف إليه (هم) – a non-contiguous bracket that this flat format cannot express exactly."
+      ],
+      "status": "needs-review",
+      "rules": [
+        "phrases",
+        "verbal"
+      ],
+      "level": 3
+    },
+    {
+      "id": "aseel-ibrahim-20",
+      "ref": {
+        "work": "Aseel Foundation – Tarkeeb samples",
+        "chapter": "5",
+        "line": "14",
+        "page": 21
+      },
+      "arabic": "وَ أَنَّ الْأَصْنَامَ الْأَكْبَرَ لَا يَقْدِرُ أَنْ يَكْسِرَ الْأَصْنَامَ",
+      "gloss": "And the big idol certainly was not able to break the idols",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "معطوف",
+          "children": [
+            {
+              "label": "حرف مشبه بالفعل",
+              "text": "أَنَّ"
+            },
+            {
+              "label": "اسم أنَّ",
+              "children": [
+                {
+                  "label": "موصوف",
+                  "text": "الْأَصْنَامَ"
+                },
+                {
+                  "label": "صفة",
+                  "text": "الْأَكْبَرَ"
+                }
+              ]
+            },
+            {
+              "label": "خبر أنَّ",
+              "children": [
+                {
+                  "label": "فعل",
+                  "text": "لَا يَقْدِرُ"
+                },
+                {
+                  "label": "فاعل",
+                  "text": "هُوَ",
+                  "hidden": true
+                },
+                {
+                  "label": "مفعول به",
+                  "children": [
+                    {
+                      "label": "أن مصدرية",
+                      "text": "أَنْ"
+                    },
+                    {
+                      "label": "جملة فعلية خبرية",
+                      "children": [
+                        {
+                          "label": "فعل",
+                          "text": "يَكْسِرَ"
+                        },
+                        {
+                          "label": "فاعل",
+                          "text": "هُوَ",
+                          "hidden": true
+                        },
+                        {
+                          "label": "مفعول به",
+                          "text": "الْأَصْنَامَ"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "The first و is حرف العطف (shown unlabelled; the source labels it حرف العطف). The source diagram spells the subject الْأَصْنَامَ الْأَكْبَرَ, whereas the book text has الصَّنَمَ الْأَكْبَرَ."
+      ],
+      "status": "needs-review",
+      "rules": [
+        "phrases",
+        "verbal",
+        "inna",
+        "atf"
+      ],
+      "level": 7
+    },
+    {
+      "id": "aseel-ibrahim-21",
+      "ref": {
+        "work": "Aseel Foundation – Tarkeeb samples",
+        "chapter": "6",
+        "line": "1",
+        "page": 22
+      },
+      "arabic": "مَا عِقَابُ إِبْرَاهِيمَ",
+      "gloss": "What is Ibrahim's punishment",
+      "tree": [
+        {
+          "label": "جملة اسمية إنشائية",
+          "children": [
+            {
+              "label": "مبتدأ",
+              "children": [
+                {
+                  "label": "اسم الاستفهام",
+                  "text": "مَا"
+                }
+              ]
+            },
+            {
+              "label": "خبر",
+              "children": [
+                {
+                  "label": "مضاف",
+                  "text": "عِقَابُ"
+                },
+                {
+                  "label": "مضاف إليه",
+                  "text": "إِبْرَاهِيمَ"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "nominal",
+        "phrases",
+        "insha"
+      ],
+      "level": 8
+    },
+    {
+      "id": "aseel-ibrahim-22",
+      "ref": {
+        "work": "Aseel Foundation – Tarkeeb samples",
+        "chapter": "6",
+        "line": "2",
+        "page": 23
+      },
+      "arabic": "قَالُوا مَاذَا نَفْعَلُ",
+      "gloss": "And they said what should we do",
+      "tree": [
+        {
+          "label": "جملة فعلية خبرية",
+          "children": [
+            {
+              "label": "قول",
+              "children": [
+                {
+                  "label": "فعل",
+                  "text": "قَالُ"
+                },
+                {
+                  "label": "فاعل",
+                  "text": "وا",
+                  "join": true
+                }
+              ]
+            },
+            {
+              "label": "مقول القول",
+              "children": [
+                {
+                  "label": "جملة فعلية إنشائية",
+                  "children": [
+                    {
+                      "label": "مفعول به",
+                      "children": [
+                        {
+                          "label": "اسم الاستفهام",
+                          "text": "مَاذَا"
+                        }
+                      ]
+                    },
+                    {
+                      "label": "فعل",
+                      "text": "نَفْعَلُ"
+                    },
+                    {
+                      "label": "فاعل",
+                      "text": "نَحْنُ",
+                      "hidden": true
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "verbal",
+        "insha",
+        "qawl"
+      ],
+      "level": 9
+    },
+    {
+      "id": "aseel-ibrahim-23",
+      "ref": {
+        "work": "Aseel Foundation – Tarkeeb samples",
+        "chapter": "7",
+        "line": "1",
+        "page": 24
+      },
+      "arabic": "ذَاتَ لَيْلَةٍ رَأَى إِبْرَاهِيمُ كَوْكَباً",
+      "gloss": "One night Ibrahim saw a star",
+      "tree": [
+        {
+          "label": "جملة فعلية خبرية",
+          "children": [
+            {
+              "label": "مفعول فيه",
+              "children": [
+                {
+                  "label": "مضاف",
+                  "text": "ذَاتَ"
+                },
+                {
+                  "label": "مضاف إليه",
+                  "text": "لَيْلَةٍ"
+                }
+              ]
+            },
+            {
+              "label": "فعل",
+              "text": "رَأَى"
+            },
+            {
+              "label": "فاعل",
+              "text": "إِبْرَاهِيمُ"
+            },
+            {
+              "label": "مفعول به",
+              "text": "كَوْكَباً"
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "phrases",
+        "verbal",
+        "zarf"
+      ],
+      "level": 13
+    },
+    {
+      "id": "aseel-ibrahim-24",
+      "ref": {
+        "work": "Aseel Foundation – Tarkeeb samples",
+        "chapter": "7",
+        "line": "title",
+        "page": 25
+      },
+      "arabic": "مَنْ رَبِّي",
+      "gloss": "Who is my Lord (chapter title)",
+      "tree": [
+        {
+          "label": "جملة اسمية إنشائية",
+          "children": [
+            {
+              "label": "مبتدأ",
+              "children": [
+                {
+                  "label": "اسم الاستفهام",
+                  "text": "مَنْ"
+                }
+              ]
+            },
+            {
+              "label": "خبر",
+              "children": [
+                {
+                  "label": "مضاف",
+                  "text": "رَبِّ"
+                },
+                {
+                  "label": "مضاف إليه",
+                  "text": "ي",
+                  "join": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "nominal",
+        "phrases",
+        "insha"
+      ],
+      "level": 8
+    }
+  ]
+}

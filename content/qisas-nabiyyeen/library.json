@@ -1,0 +1,57 @@
+{
+  "title": "Qisas an-Nabiyyeen",
+  "keySets": [
+    {
+      "id": "lectures",
+      "file": "lectures.json"
+    },
+    {
+      "id": "aseel-ibrahim",
+      "file": "aseel-ibrahim.json"
+    },
+    {
+      "id": "qasas1-ibrahim",
+      "file": "qasas1-ibrahim.json"
+    },
+    {
+      "id": "generated-ibrahim",
+      "file": "generated-ibrahim.json",
+      "draft": true
+    },
+    {
+      "id": "derived",
+      "file": "derived-keys.json",
+      "derived": true
+    }
+  ],
+  "tracks": [
+    {
+      "id": "ch1.1",
+      "file": "track-1.1.json"
+    }
+  ],
+  "passages": [
+    {
+      "id": "ibrahim",
+      "file": "ibrahim.json",
+      "title": "قصّة سيّدنا إبراهيم",
+      "irab": "irab-ibrahim.json",
+      "source": "ibrahim.source.txt",
+      "keys": [
+        "qasas1-ibrahim",
+        "aseel-ibrahim",
+        "generated-ibrahim",
+        "lectures"
+      ]
+    },
+    {
+      "id": "yusuf",
+      "file": "yusuf.json",
+      "title": "أحسن القصص – قصّة سيّدنا يوسف",
+      "source": "yusuf.source.txt",
+      "keys": [
+        "lectures"
+      ]
+    }
+  ]
+}

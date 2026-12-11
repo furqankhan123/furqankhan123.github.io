@@ -1,0 +1,39 @@
+{
+  "about": "Other spellings of a label -> the canonical label used in rules.json. Matching ignores vowel marks, trailing numbers and bracketed remarks, so only real wording differences are listed. \"foldInDrafts\" lists the alias keys that tools/draft-trees/build.mjs rewrites (exact string match) in the drafted sets (generated, lectures); the other aliases (e.g. the Zad-specific ones) are only used for rule lookup and comparison.",
+  "foldInDrafts": [
+    "حرف الاستفهام",
+    "حرف الجواب",
+    "حرف الإضراب",
+    "حرف الاستدراك",
+    "حرف الاستئناف",
+    "حرف العرض",
+    "حرف النهي",
+    "حرف النفي",
+    "ما المصدرية",
+    "أن المصدرية",
+    "المفعول المطلق",
+    "واو الحال"
+  ],
+  "aliases": {
+    "حرف الاستفهام": "حرف استفهام",
+    "حرف الجواب": "حرف جواب",
+    "حرف الإضراب": "حرف إضراب",
+    "حرف الاستدراك": "حرف استدراك",
+    "حرف الاستئناف": "حرف استئناف",
+    "حرف العرض": "حرف عرض",
+    "حرف النهي": "حرف نهي",
+    "حرف النفي": "حرف نفي",
+    "ما المصدرية": "ما مصدرية",
+    "أن المصدرية": "أن مصدرية",
+    "المفعول المطلق": "مفعول مطلق",
+    "واو الحال": "حرف الحال",
+    "حرف الإستثناء": "حرف الاستثناء",
+    "حرف مشبهة بالفعل": "حرف مشبه بالفعل",
+    "جملة الاسمية خبرية": "جملة اسمية خبرية",
+    "جملة الفعلية خبرية": "جملة فعلية خبرية",
+    "جملة الاسمية إنشائية": "جملة اسمية إنشائية",
+    "جملة الفعلية إنشائية": "جملة فعلية إنشائية",
+    "حرف جر": "جار",
+    "حرف عطف": "حرف العطف"
+  }
+}

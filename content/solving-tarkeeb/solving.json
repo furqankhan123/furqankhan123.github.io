@@ -1,0 +1,2610 @@
+{
+  "id": "solving-tarkeeb/solving",
+  "collection": "solving-tarkeeb",
+  "title": "حَلُّ التَّرْكِيبِ",
+  "source": "Solving Tarkeeb (Nidaa-ul-Haqq), examples from the first chapter",
+  "keyFiles": [
+    "book-keys.json",
+    "generated-solving.json"
+  ],
+  "sections": [
+    {
+      "chapter": "1.1",
+      "title": "Examples and advices",
+      "sentences": [
+        {
+          "text": "بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيْمِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-01",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-001",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-01"
+        },
+        {
+          "text": "حَامِدًا وَمُصَلِّيًا",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-02",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-002",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-02"
+        },
+        {
+          "text": "وَبَعْدُ فَهَذِهِ الرِّسَالَةُ الْمُسَمَّاةُ بِمُفِيْدِ الطَّالِبِيْنَ مُشْتَمِلَةٌ عَلَى بَابَيْنِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-03",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-003",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-03"
+        },
+        {
+          "text": "الْبَابُ الْأَوَّلُ فِيْ الْأَمْثَالِ وَالْمَوَاعِظِ وَالْبَابُ الثَّانِيُ فِيْ الْحِكَايَاتِ وَالنَّقْلِيَّاتِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-04",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-004",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-04"
+        },
+        {
+          "text": "أَلَّفْتُهَا لِلْمُبْتَدِيْنَ مِنْ طُلَبَاءِ الْعَرَبِيَّةِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-05",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-005",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-05"
+        },
+        {
+          "text": "فَالْمَسْئُولُ مِنَ اللهِ أَنْ يَنْفَعَهُمْ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-06",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-006",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-06"
+        },
+        {
+          "text": "وَهُوَ حَسْبِيْ وَنِعْمَ الْوَكِيْلُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-07",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-007",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-07"
+        },
+        {
+          "text": "الْبَابُ الْأَوَّلُ فِيْ الْأَمْثَالِ وَالْمَوَاعِظِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-08",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-008",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-08"
+        },
+        {
+          "text": "أَوَّلُ النَّاسِ أَوَّلُ نَاسٍ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-09",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-009",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-09"
+        },
+        {
+          "text": "آفَةُ الْعِلْمِ النِّسْيَانُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-10",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-010",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-10"
+        },
+        {
+          "text": "الْجَهْلُ مَوْتُ الْأَحْيَاءِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-11",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-011",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-11"
+        },
+        {
+          "text": "النَّاسُ أَعْدَاءٌ لِمَا جَهِلُوْا",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-12",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-012",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-12"
+        },
+        {
+          "text": "الْعَاقِلُ تَكْفِيْهِ الْإِشَارَةُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-13",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-013",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-13"
+        },
+        {
+          "text": "الْعُجْبُ آفَةُ اللُّبِّ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-14",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-014",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-14"
+        },
+        {
+          "text": "إِذَا تَمَّ الْعَقْلُ نَقَصَ الْكَلَامُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-15",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-015",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-15"
+        },
+        {
+          "text": "الْأَدَبُ جُنَّةٌ لِلنَّاسِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-16",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-016",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-16"
+        },
+        {
+          "text": "الْحِرْصُ مِفْتَاحُ الذُّلِّ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-17",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-017",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-17"
+        },
+        {
+          "text": "الْقَنَاعَةُ مِفْتَاحُ الرَّاحَةِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-18",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-018",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-18"
+        },
+        {
+          "text": "الصَّبْرُ مِفْتَاحُ الْفَرَجِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-19",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-019",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-19"
+        },
+        {
+          "text": "النَّقْدُ خَيْرٌ مِنَ النَّسِيْئَةِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-20",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-020",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-20"
+        },
+        {
+          "text": "الْجَاهِلُ يَرْضَى عَنْ نَفْسِهِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-21",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-021",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-21"
+        },
+        {
+          "text": "السَّعِيْدُ مَنْ وُعِظَ بِغَيْرِهِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-22",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-022",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-22"
+        },
+        {
+          "text": "النَّاسُ بِاللِّبَاسِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-23",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-023",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-23"
+        },
+        {
+          "text": "النَّاسُ عَلَى دِيْنِ مُلُوْكِهِمْ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-24",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-024",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-24"
+        },
+        {
+          "text": "الْقَرْضُ مِقْرَاضُ الْمَحَبَّةِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-25",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-025",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-25"
+        },
+        {
+          "text": "الْأَمَانِيُّ تُعْمِيْ عُيُوْنَ الْبَصَائِرِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-26",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-026",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-26"
+        },
+        {
+          "text": "الْحِلْمُ سَجِيَّةٌ فَاضِلَةٌ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-27",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-027",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-27"
+        },
+        {
+          "text": "الْحِمْيَةُ رَأْسُ كُلِّ دَوَاءٍ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-28",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-028",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-28"
+        },
+        {
+          "text": "الْمَرْءُ يَقِيْسُ عَلَى نَفْسِهِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-29",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-029",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-29"
+        },
+        {
+          "text": "الْجِنْسُ يَمِيْلُ إِلَى الْجِنْسِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-30",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-030",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-30"
+        },
+        {
+          "text": "الْكَرِيْمُ إِذَا وَعَدَ وَفَى",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-31",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-031",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-31"
+        },
+        {
+          "text": "الْحِكْمَةُ تَزِيْدُ الشَّرِيْفَ شَرَفًا",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-32",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-032",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-32"
+        },
+        {
+          "text": "الدُّنْيَا بِالْوَسَائِلِ لَا بِالْفَضَائِلِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-33",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-033",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-33"
+        },
+        {
+          "text": "الدُّنْيَا مَزْرَعَةُ الْآخِرَةِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-34",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-034",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-34"
+        },
+        {
+          "text": "الْإِنْسَانُ حَرِيْصٌ فِيْمَا مُنِعَ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-35",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-035",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-35"
+        },
+        {
+          "text": "الْإِنْسَانُ عَبْدُ الْإِحْسَانِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-36",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-036",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-36"
+        },
+        {
+          "text": "الصِّدْقُ يُنْجِيْ وَالْكِذْبُ يُهْلِكُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-37",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-037",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-37"
+        },
+        {
+          "text": "أَحْسِنْ كَمَا أَحْسَنَ اللهُ إِلَيْكَ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-38",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-038",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-38"
+        },
+        {
+          "text": "إِذَا فَاتَكَ الْأَدَبُ فَالْزَمِ الصَّمْتَ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-39",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-039",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-39"
+        },
+        {
+          "text": "إِذَا فَاتَكَ الْحَيَاءُ فَافْعَلْ مَا شِئْتَ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-40",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-040",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-40"
+        },
+        {
+          "text": "الْحَيَاةُ كَظِلِّ الْجُدْرَانِ وَالنَّبَاتِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-41",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-041",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-41"
+        },
+        {
+          "text": "الْعَاقِلُ الْمَحْرُوْمُ خَيْرٌ مِنَ الْجَاهِلِ الْمَرْزُوْقِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-42",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-042",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-42"
+        },
+        {
+          "text": "النَّحْوُ فِيْ الْكَلَامِ كَالْمِلْحِ فِيْ الطَّعَامِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-43",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-043",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-43"
+        },
+        {
+          "text": "إِنَّ الْبَلَاءَ مُوَكَّلٌ بِالْمَنْطِقِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-44",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-044",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-44"
+        },
+        {
+          "text": "أَبْصَرُ النَّاسِ مَنْ نَظَرَ إِلَى عُيُوْبِهِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-45",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-045",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-45"
+        },
+        {
+          "text": "أَوَّلُ الْغَضَبِ جُنُوْنٌ وَآخِرُهُ نَدَمٌ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-46",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-046",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-46"
+        },
+        {
+          "text": "إِذَا قَلَّ مَالُ الْمَرْءِ قَلَّ صَدِيْقُهُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-47",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-047",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-47"
+        },
+        {
+          "text": "إِصْلَاحُ الرَّعِيَّةِ أَنْفَعُ مِنْ كَثْرَةِ الْجُنُوْدِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-48",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-048",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-48"
+        },
+        {
+          "text": "الْجَاهِلُ عَدُوٌّ لِ نَفْسِهِ فَ كَيْفَ يَكُوْنُ صَدِيْقًا لِغَيْرِهِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-49",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-049",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-49"
+        },
+        {
+          "text": "الْجَاهِلُ يَطْلُبُ الْمَالَ وَالْعَاقِلُ يَطْلُبُ الْكَمَالَ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-50",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-050",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-50"
+        },
+        {
+          "text": "إِذَا تَكَرَّرَ الْكَلَامُ عَلَى السَّمْعِ تَقَرَّرَ فِيْ الْقَلْبِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-51",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-051",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-51"
+        },
+        {
+          "text": "الْحَسَدُ كَ صُدَاءِ الْحَدِيْدِ لَا يَزَالُ بِهِ حَتَّى يَأْكُلَهُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-52",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-052",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-52"
+        },
+        {
+          "text": "الْقَلِيْلُ مَعَ التَّدْبِيْرِ خَيْرٌ مِنَ الْكَثِيْرِ مَعَ التَّبْذِيْرِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-53",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-053",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-53"
+        },
+        {
+          "text": "أُطْلُبِ الْجَارَ قَبْلَ الدَّارِ وَالرَّفِيْقَ قَبْلَ الطَّرِيْقِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-54",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-054",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-54"
+        },
+        {
+          "text": "الْوَضِيْعُ إِذَا ارْتَفَعَ تَكَبَّرَ وَ إِذَا حَكَمَ تَجَبَّرَ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-55",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-055",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-55"
+        },
+        {
+          "text": "الْفَرَاغُ مِنْ شَأْنِ الْأَمْوَاتِ وَالْإِشْتِغَالُ مِنْ شَأْنِ الْأَحْيَاءِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-56",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-056",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-56"
+        },
+        {
+          "text": "الصَّدِيْقُ الصَّدُوْقُ مَنْ يَنْصَحُكَ فِيْ غَيْبِكَ وَآثَرَكَ عَلَى نَفْسِهِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-57",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-057",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-57"
+        },
+        {
+          "text": "أَفْضَلُ النَّاسِ مَنْ كَانَ بِ عَيْبِهِ بَصِيْرًا وَعَنْ عَيْبِ غَيْرِهِ ضَرِيْرًا",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-58",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-058",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-58"
+        },
+        {
+          "text": "الْبُخْلُ وَالْجَهْلُ مَعَ التَّوَاضُعِ خَيْرٌ مِنَ الْعِلْمِ وَالسَّخَاءِ مَعَ الْكِبْرِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-59",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-059",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-59"
+        },
+        {
+          "text": "أَجْهَلُ النَّاسِ مَنْ يَمْنَعُ الْبِرَّ وَيَطْلُبُ الشُّكْرَ وَيَفْعَلُ الشَّرَّ وَيَتَوَقَّعُ الْخَيْرَ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-60",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-060",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-60"
+        },
+        {
+          "text": "الدَّالُ عَلَى الْخَيْرِ كَفَاعِلِهِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-61",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-061",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-61"
+        },
+        {
+          "text": "الْقَلَمُ شَجَرَةٌ ثَمَرُهَا الْمَعَانِيْ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-62",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-062",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-62"
+        },
+        {
+          "text": "كَمَا تَدِيْنُ تُدَانُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-63",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-063",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-63"
+        },
+        {
+          "text": "مَنْ صَبَرَ ظَفِرَ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-64",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-064",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-64"
+        },
+        {
+          "text": "مَنْ ضَحِكَ ضُحِكَ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-65",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-065",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-65"
+        },
+        {
+          "text": "مَنْ جَدَّ وَجَدَ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-66",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-066",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-66"
+        },
+        {
+          "text": "ثَمَرَةُ الْعَجَلَةِ النَّدَامَةُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-67",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-067",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-67"
+        },
+        {
+          "text": "سَيِّدُ الْقَوْمِ خَادِمُهُمْ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-68",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-068",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-68"
+        },
+        {
+          "text": "خَيْرُ الْأُمُوْرِ أَوْسَاطُهَا",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-69",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-069",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-69"
+        },
+        {
+          "text": "كُلُّ جَدِيْدٍ لَذِيْذٌ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-70",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-070",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-70"
+        },
+        {
+          "text": "قَصَصُ الْأَوَّلِيْنَ مَوَاعِظُ الْآخِرِيْنَ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-71",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-071",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-71"
+        },
+        {
+          "text": "رَأْسُ الْحِكْمَةِ مَخَافَةُ اللهِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-72",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-072",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-72"
+        },
+        {
+          "text": "زُرْ غِبًّا تَزْدَدْ حُبًّا",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-73",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-073",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-73"
+        },
+        {
+          "text": "لَيْسَ الْخَبَرُ كَالْمُعَايَنَةِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-74",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-074",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-74"
+        },
+        {
+          "text": "عِنْدَ الرِّهَانِ تُعْرَفُ السَّوَابِقُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-75",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-075",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-75"
+        },
+        {
+          "text": "حُبُّ الشَّيْءِ يُعْمِيْ وَيُصِمُّ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-76",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-076",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-76"
+        },
+        {
+          "text": "جَزَاءُ مَنْ يَكْذِبُ أَنْ لَا يُصَدَّقَ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-77",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-077",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-77"
+        },
+        {
+          "text": "خَيْرُ النَّاسِ مَنْ يَنْفَعُ النَّاسَ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-78",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-078",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-78"
+        },
+        {
+          "text": "مَنْ لَا يَرْحَمْ لَا يُرْحَمُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-79",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-079",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-79"
+        },
+        {
+          "text": "مَنْ لَمْ يَقْنَعْ لَمْ يَشْبَعْ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-80",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-080",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-80"
+        },
+        {
+          "text": "مَنْ أَكْثَرَ الرُّقَادَ حُرِمَ الْمُرَادَ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-81",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-081",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-81"
+        },
+        {
+          "text": "حُبُّ الدُّنْيَا رَأْسُ كُلِّ خَطِيْئَةٍ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-82",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-082",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-82"
+        },
+        {
+          "text": "طُوْلُ التَّجَارِبِ زِيَادَةٌ فِيْ الْعَقْلِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-83",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-083",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-83"
+        },
+        {
+          "text": "بِالْعَمَلِ يَحْصُلُ الثَّوَابُ لَا بِالْكَسَلِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-84",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-084",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-84"
+        },
+        {
+          "text": "مَنْ حَفِظَ لِسَانَهُ قَلَّتْ نَدَامَةُهُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-85",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-085",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-85"
+        },
+        {
+          "text": "كُلُّ إِنَاءٍ يَنْضَحُ بِمَا فِيْهِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-86",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-086",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-86"
+        },
+        {
+          "text": "مَنْ قَلَّ صِدْقُهُ قَلَّ صَدِيْقُهُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-87",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-087",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-87"
+        },
+        {
+          "text": "مَنْ كَثُرَ لَغَطُهُ كَثُرَ غَلَطُهُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-88",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-088",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-88"
+        },
+        {
+          "text": "مَنْ كَثُرَ مُزَاحُهُ زَالَتْ هَيْبَةُهُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-89",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-089",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-89"
+        },
+        {
+          "text": "فَخْرُكَ بِفَضْلِكَ خَيْرٌ مِنْهُ بِأَصْلِكَ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-90",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-090",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-90"
+        },
+        {
+          "text": "مَنْ مَنَّ بِمَعْرُوْفِهِ أَفْسَدَهُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-91",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-091",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-91"
+        },
+        {
+          "text": "مَنْ قَلَّ حَيَاءُهُ كَثُرَ ذَنْبُهُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-92",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-092",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-92"
+        },
+        {
+          "text": "مَنْ حَسُنَ خُلْقُهُ كَثُرَتْ إِخْوَانُهُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-93",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-093",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-93"
+        },
+        {
+          "text": "مَنْ كَتَمَ سِرَّهُ بَلَغَ مُرَادَهُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-94",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-094",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-94"
+        },
+        {
+          "text": "مَنْ أَحَبَّ شَيْئًا أَكْثَرَ ذِكْرَهُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-95",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-095",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-95"
+        },
+        {
+          "text": "مَنْ وَقَّرَ أَبَاهُ طَالَتْ أَيَّامُهُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-96",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-096",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-96"
+        },
+        {
+          "text": "مَنْ طَالَ عُمْرُهُ فَقَدَ أَحِبَّةَهُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-97",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-097",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-97"
+        },
+        {
+          "text": "تَعَاشَرُوْا كَالْإِخْوَانِ وَتَعَامَلُوْا كَالْأَجْنَابِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-98",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-098",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-98"
+        },
+        {
+          "text": "خَيْرُ الْمَالِ مَا وُقِيَ بِهِ الْعِرْضُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-99",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-099",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-99"
+        },
+        {
+          "text": "جُرْحُ الْكَلَامِ أَشَدُّ مِنْ جُرْحِ السِّهَامِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-100",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-100",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-100"
+        },
+        {
+          "text": "وَحْدَةُ الْمَرْءِ خَيْرٌ مِنْ جَلِيْسِ السُّوْءِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-101",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-101",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-101"
+        },
+        {
+          "text": "شَرُّ النَّاسِ الْعَالِمُ لَا يَنْفَعُ بِعِلْمِهِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-102",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-102",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-102"
+        },
+        {
+          "text": "شَخْصٌ بِلَا أَدَبٍ كَجَسَدٍ بِلَا رُوْحٍ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-103",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-103",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-103"
+        },
+        {
+          "text": "يَصْبِرُ عَلَى نَقْلِ الْجِبَالِ لِأَجْلِ الْمَالِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-104",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-104",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-104"
+        },
+        {
+          "text": "عِلْمٌ بِلَا عَمَلٍ كَحَمْلٍ عَلَى جَمَلٍ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-105",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-105",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-105"
+        },
+        {
+          "text": "سَلِ الْمُجَرَّبَ وَلَا تَسْأَلِ الْحَكِيْمَ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-106",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-106",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-106"
+        },
+        {
+          "text": "لَيْسَ مِنْ عَادَةِ الْكِرَامِ سُرْعَةُ الْإِنْتِقَامِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-107",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-107",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-107"
+        },
+        {
+          "text": "مَنْ طَمِعَ فِيْ الْكُلِّ فَاتَهُ الْكُلُّ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-108",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-108",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-108"
+        },
+        {
+          "text": "تَاجُ الْمَلِكِ عَفَافُهُ وَحِصْنُهُ إِنْصَافُهُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-109",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-109",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-109"
+        },
+        {
+          "text": "سُلْطَانٌ بِلَا عَدْلٍ كَنَهْرٍ بِلَا مَآءٍ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-110",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-110",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-110"
+        },
+        {
+          "text": "مَنْ نَقَلَ إِلَيْكَ فَقَدْ نَقَلَ عَنْكَ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-111",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-111",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-111"
+        },
+        {
+          "text": "خُذْهُ بِالْمَوْتِ حَتَّى يَرْضَى بِالْحُمَّى",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-112",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-112",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-112"
+        },
+        {
+          "text": "لَا يُلْدَغُ الْمَرْءُ مِنْ جُحْرٍ مَرَّتَيْنِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-113",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-113",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-113"
+        },
+        {
+          "text": "مَنْ كَتَمَ سِرَّهُ كَانَ الْخِيَارُ فِيْ يَدِهِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-114",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-114",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-114"
+        },
+        {
+          "text": "مَنْ تَوَاضَعَ وُقِّرَ وَمَنْ تَعَاظَمَ حُقِّرَ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-115",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-115",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-115"
+        },
+        {
+          "text": "مَنْ سَكَتَ سَلِمَ وَمَنْ سَلِمَ نَجَا",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-116",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-116",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-116"
+        },
+        {
+          "text": "مَنْ حَفَرَ بِيْرًا لِأَخِيْهِ فَقَدْ وَقَعَ فِيْهِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-117",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-117",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-117"
+        },
+        {
+          "text": "يَكْفِيْكَ مِنَ الْحَاسِدِ أَنَّهُ يَغْتَمُّ وَقْتَ سُرُوْرِكَ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-118",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-118",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-118"
+        },
+        {
+          "text": "غَايَةُ الْمُرُوَّةِ أَنْ يَسْتَحْيِيَ الْإِنْسَانُ مِنْ نَفْسِهِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-119",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-119",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-119"
+        },
+        {
+          "text": "مَنْ سَالَمَ النَّاسَ رَبِحَ السَّلَامَةَ وَمَنْ تَعَدَّى عَلَيْهِمْ رَبِحَ النَّدَامَةَ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-120",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-120",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-120"
+        },
+        {
+          "text": "ثَلَاثَةٌ قَلِيْلُهَا كَثِيْرٌ الْمَرَضُ وَالنَّارُ وَالْعَدَاوَةُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-121",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-121",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-121"
+        },
+        {
+          "text": "مَنْ قَلَّ طَعَامُهُ صَحَّ بَطْنُهُ وَصَفَا قَلْبُهُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-122",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-122",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-122"
+        },
+        {
+          "text": "لَا تَقُلْ بِغَيْرِ فِكْرٍ وَلَا تَعْمَلْ بِغَيْرِ تَدْبِيْرٍ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-123",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-123",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-123"
+        },
+        {
+          "text": "صَبْرُكَ عَلَى الْإِكْتِسَابِ خَيْرٌ مِنْ حَاجَتِكَ إِلَى الْأَصْحَابِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-124",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-124",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-124"
+        },
+        {
+          "text": "لَا تَعُدَّ نَفْسَكَ مِنَ النَّاسِ مَا دَامَ الْغَضَبُ غَالِبًا",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-125",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-125",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-125"
+        },
+        {
+          "text": "لِسَانُ الْأَحْمَقِ فِيْ فِيْهِ وَلِسَانُ الْعَاقِلِ فِيْ قَلْبِهِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-126",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-126",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-126"
+        },
+        {
+          "text": "خَيْرُ النَّاسِ مَنْ يَسْلَمُ النَّاسُ مِنْ لِسَانِهِ وَيَدِهِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-127",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-127",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-127"
+        },
+        {
+          "text": "لِسَانُ الْجَاهِلِ مَالِكٌ لَهُ وَلِسَانُ الْعَاقِلِ مَمْلُوْكٌ لَهُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-128",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-128",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-128"
+        },
+        {
+          "text": "خَيْرُ الْكَلَامِ مَا قَلَّ وَدَلَّ وَلَمْ يُطِلَّ فَيُمِلَّ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-129",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-129",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-129"
+        },
+        {
+          "text": "مَنْ قَالَ مَا لَا يَنْبَغِيْ سَمِعَ مَا لَا يَشْتَهِيْ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-130",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-130",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-130"
+        },
+        {
+          "text": "صِحَّةُ الْجِسْمِ فِيْ قِلَّةِ الطَّعَامِ وَصِحَّةُ الرُّوْحِ فِيْ اجْتِنَابِ الْآثَامِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-131",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-131",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-131"
+        },
+        {
+          "text": "خَيْرُ الْمَعْرُوْفِ مَا لَمْ يَتَقَدَّمْهُ مَطَلٌ وَلَمْ يَتْبَعْهُ مَنٌّ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-132",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-132",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-132"
+        },
+        {
+          "text": "لَا تَكُنْ مِمَّنْ يَلْعَنُ إِبْلِيْسَ فِيْ الْعَلَانِيَةِ وَيُوَالِيْهِ فِيْ السِّرِّ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-133",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-133",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-133"
+        },
+        {
+          "text": "مَنْ تَزَيَّا بِغَيْرِ مَا هُوَ فِيْهِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-134",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-134",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-134"
+        },
+        {
+          "text": "جُبِلَتِ الْقُلُوْبُ عَلَى حُبِّ مَنْ أَحْسَنَ إِلَيْهَا وَبُغْضِ مَنْ أَسَاءَ إِلَيْهَا",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-135",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-135",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-135"
+        },
+        {
+          "text": "ثَلَاثَةٌ لَا يَنْتَفِعُوْنَ مِنْ ثَلَاثَةٍ شَرِيْفٌ مِنْ دَنِيٍّ وَبَارٌّ مِنْ فَاجِرٍ وَحَكِيْمٌ مِنْ جَاهِلٍ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-136",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-136",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-136"
+        },
+        {
+          "text": "مِنْ حَزْمِ الْإِنْسَانِ أَنْ لَا يُخَادِعَ أَحَدًا وَمِنْ كَمَالِ عَقْلِهِ أَنْ لَا يُخَادِعَهُ أَحَدٌ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-137",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-137",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-137"
+        },
+        {
+          "text": "قَالَ لُقْمَانُ لِابْنِهِ يَا بُنَيَّ إِنَّ الْقُلُوْبَ مَزَارِعُ فَازْرَعْ فِيْهَا طِيْبَ الْكَلَامِ فَ إِنْ لَمْ يَنْبُتْ كُلُّهُ يَنْبُتُ بَعْضُهُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-138",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-138",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-138"
+        },
+        {
+          "text": "لَا تَطْلُبْ سُرْعَةَ الْعَمَلِ وَاطْلُبْ تَجْوِيْدَهُ فَإِنَّ النَّاسَ لَا يَسْأَلُوْنَ فِيْ كَمْ فَرَغَ وَإِنَّمَا يَنْظُرُوْنَ إِلَى إِتْقَانِهِ وَجَوْدَةِ صَنْعَةِهِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-139",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-139",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-139"
+        },
+        {
+          "text": "لَا تَدْفَعَنَّ عَمَلًا عَنْ وَقْتِهِ فَإِنَّ لِلْوَقْتِ الَّذِيْ تَدْفَعُهُ إِلَيْهِ عَمَلًا آخَرَ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-140",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-140",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-140"
+        },
+        {
+          "text": "وَلَسْتَ تُطِيْقُ لِ إِزْدِحَامِ الْأَعْمَالِ لِأَنَّهَا إِذَا ازْدَحَمَتْ دَخَلَهَا الْخَلَلُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-141",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-141",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-141"
+        },
+        {
+          "text": "سِتَّةٌ لَا تُفَارِقُهُمُ الْكَآبَةُ الْحَقُوْدُ وَالْحَسُوْدُ وَ فَقِيْرٌ قَرِيْبُ الْعَهْدِ بِالْغِنَى وَ غَنِيٌّ يَخْشَى الْفَقْرَ وَ طَالِبُ رُتْبَةٍ يَقْصُرُ عَنْهَا قَدْرُهُ وَ جَلِيْسُ أَهْلِ الْأَدَبِ وَلَيْسَ مِنْهُمْ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-142",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-142",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-142"
+        },
+        {
+          "text": "حُسْنُ الْخُلْقِ يُوْجِبُ الْمَوَدَّةَ وَسُوْءُ الْخُلْقِ يُوْجِبُ الْمُبَاعَدَةَ وَالْإِنْبِسَاطُ يُوْجِبُ الْمُؤَانَسَةَ وَالْإِنْقِبَاضُ يُوْجِبُ الْوَحْشَةَ وَالْكِبْرُ يُوْجِبُ الْمَقْتَ وَالْجُوْدُ يُوْجِبُ الْحَمْدَ وَالْبُخْلُ يُوْجِبُ الْمَذَمَّةَ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-143",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-143",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-143"
+        },
+        {
+          "text": "قَالَ حَكِيْمٌ الْإِحْسَانُ قَبْلَ الْإِحْسَانِ فَضْلٌ وَبَعْدَ الْإِحْسَانِ مُكَافَأَةٌ وَبَعْدَ الْإِسَاءَةِ جُوْدٌ وَالْإِسَاءَةُ قَبْلَ الْإِسَاءَةِ ظُلْمٌ وَبَعْدَ الْإِسَاءَةِ مُجَازَاةٌ وَبَعْدَ الْإِحْسَانِ لَوْمٌ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-144",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-144",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-144"
+        },
+        {
+          "text": "ثَلَاثَةٌ لَا يُعْرَفُوْنَ إِلَّا فِيْ ثَلَاثَةِ مَوَاضِعَ لَا يُعْرَفُ الشُّجَاعُ إِلَّا عِنْدَ الْحَرْبِ وَلَا يُعْرَفُ الْحَلِيْمُ إِلَّا عِنْدَ الْغَضَبِ وَلَا يُعْرَفُ الصَّدِيْقُ إِلَّا عِنْدَ الْحَاجَةِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-145",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-145",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-145"
+        },
+        {
+          "text": "لَا تَقُلْ إِلَّا بِمَا يَطِيْبُ عَنْكَ نَشْرُهُ وَلَا تَفْعَلْ إِلَّا مَا يُسْطَرُ لَكَ أَجْرُهُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-146",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-146",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-146"
+        },
+        {
+          "text": "لَا تَنْصَحْ لِمَنْ لَا يَثِقْ بِكَ وَلَا تُشِرْ عَلَى مَنْ لَا يَقْبَلْ مِنْكَ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-147",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-147",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-147"
+        },
+        {
+          "text": "لَا تَثِقْ بِالدَّوْلَةِ فَإِنَّهَا ظِلٌّ زَائِلٌ وَلَا تَعْتَمِدْ عَلَى النِّعْمَةِ فَإِنَّهَا ضَيْفٌ رَاحِلٌ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-148",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-148",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-148"
+        },
+        {
+          "text": "كُلُّ أَمْرٍ مَرْهُوْنٌ بِأَوْقَاتِهِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-149",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-149",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-149"
+        },
+        {
+          "text": "مَنْ قَالَ لَا أَدْرِيْ وَهُوَ يَتَعَلَّمُ فَهُوَ أَفْضَلُ مِمَّنْ يَدْرِيْ وَهُوَ يَتَعَظَّمُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-150",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-150",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-150"
+        },
+        {
+          "text": "فِعْلُ الْحَكِيْمِ لَا يَخْلُوْ عَنِ الْحِكْمَةِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-151",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-151",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-151"
+        },
+        {
+          "text": "لَا عَقْلَ كَالتَّدْبِيْرِ وَلَا وَرَعَ كَالْكَفِّ عَنِ الْحَرَامِ وَلَا حُسْنَ كَحُسْنِ الْخُلُقِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-152",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-152",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-152"
+        },
+        {
+          "text": "تَحْتَاجُ الْقُلُوْبُ إِلَى أَقْوَاتِهَا مِنَ الْحِكْمَةِ كَمَا تَحْتَاجُ الْأَجْسَامُ إِلَى أَقْوَاتِهَا مِنَ الطَّعَامِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-153",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-153",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-153"
+        },
+        {
+          "text": "ثَلَاثَةٌ تَمْنَعُ الْمَرْءَ عَنْ طَلَبِ الْمَعَالِيْ قَصْرُ الْهِمَّةِ وَ قِلَّةُ الْحِيْلَةِ وَ ضُعْفُ الرَّأْيِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-154",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-154",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-154"
+        },
+        {
+          "text": "الظَّالِمُ مَيِّتٌ وَ لَوْ كَانَ فِيْ مَنَازِلِ الْأَحْيَاءِ وَالْمُحْسِنُ حَيٌّ وَ لَوْ انْتَقَلَ إِلَى مَنَازِلِ الْمَوْتَى",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-155",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-155",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-155"
+        },
+        {
+          "text": "مَثَلُ الْأَغْنِيَاءِ الْبُخَلَاءِ كَمَثَلِ الْبِغَالِ وَالْحَمِيْرِ تَحْمِلُ الذَّهَبَ وَالْفِضَّةَ وَتَعْتَلِفُ بِالتِّبْنِ وَالشَّعِيْرِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-156",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-156",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-156"
+        },
+        {
+          "text": "سِتَّةٌ لَا ثَبَاتَ لَهَا ظِلُّ الْغَمَامِ وَخُلَّةُ الْأَشْرَارِ وَالْمَالُ الْحَرَامُ وَعِشْقُ النِّسَاءِ وَالسُّلْطَانُ الْجَائِرُ وَالثَّنَاءُ الْكَاذِبُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-157",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-157",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-157"
+        },
+        {
+          "text": "حَرَكَةُ الْإِقْبَالِ بَطِيَّةٌ وَحَرَكَةُ الْإِدْبَارِ سَرِيْعَةٌ لِأَنَّ الْمُقْبِلَ كَالصَّاعِدِ مِرْقَاةً وَالْمُدْبِرُ كَالْمَقْذُوْفِ مِنْ مَوْضِعٍ عَالٍ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-158",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-158",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-158"
+        },
+        {
+          "text": "مَنْ مَدَحَكَ بِمَا لَيْسَ فِيْكَ مِنَ الْجَمِيْلِ وَهُوَ رَاضٍ عَنْكَ ذَمَّكَ بِمَا لَيْسَ فِيْكَ مِنَ الْقُبْحِ وَهُوَ سَاخِطٌ عَلَيْكَ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-159",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-159",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-159"
+        },
+        {
+          "text": "مَنْ قَوَّمَ لِسَانَهُ زَانَ عَقْلَهُ وَمَنْ سَدَّدَ كَلَامَهُ أَبَانَ فَضْلَهُ وَمَنْ مَنَّ بِمَعْرُوْفِهِ سَقَطَ شُكْرُهُ وَمَنْ أَعْجَبَ بِحِلْمِهِ حَبِطَ أَجْرُهُ وَمَنْ صَدَقَ فِيْ مَقَالِهِ زَادَ فِيْ جَمَالِهِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-160",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-160",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-160"
+        },
+        {
+          "text": "قَالَ بَعْضُ الْمُلُوْكِ لِوَزِيْرِهِ مَا خَيْرُ مَا يُرْزَقُ بِهِ الْعَبْدُ قَالَ عَقْلٌ يَعِيْشُ بِهِ قَالَ فَ إِنْ عَدِمَهُ قَالَ فَأَدَبٌ يَتَحَلَّى بِهِ قَالَ فَ إِنْ عَدِمَهُ قَالَ فَمَالٌ يَسْتُرُهُ قَالَ فَ إِنْ عَدِمَهُ قَالَ فَصَاعِقَةٌ تُحْرِقُهُ وَتُرِيْحُ الْبِلَادَ وَالْعِبَادَ مِنْهُ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-161",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-161",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-161"
+        },
+        {
+          "text": "ثَمَانِيَةٌ إِذَا أُهِيْنُوْا فَلَا يَلُوْمُوْا إِلَّا أَنْفُسَهُمُ الْآتِيْ مَائِدَةً لَمْ يُدْعَ إِلَيْهَا وَالْمُتَأَمِّرُ عَلَى صَاحِبِ الْبَيْتِ فِيْ بَيْتِهِ وَالدَّاخِلُ بَيْنَ اثْنَيْنِ فِيْ حَدِيْثٍ لَمْ يُدْخِلَاهُ فِيْهِ وَالْمُسْتَخِفُّ بِالسُّلْطَانِ وَالْجَالِسُ فِيْ مَجْلِسٍ لَيْسَ لَهُ بِأَهْلٍ وَالْمُقْبِلُ بِحَدِيْثِهِ عَلَى مَنْ لَا يَسْمَعُهُ وَطَالِبُ الْخَيْرِ مِنْ أَعْدَاءِهِ وَرَاجِيْ الْفَضْلِ مِنْ عِنْدَ اللِّئَامِ",
+          "keys": [
+            {
+              "id": "gen-solving-1.1-162",
+              "set": "generated-solving",
+              "match": "exact"
+            },
+            {
+              "id": "solv-162",
+              "set": "book-keys",
+              "match": "exact"
+            }
+          ],
+          "id": "solving-1.1-162"
+        }
+      ]
+    }
+  ]
+}

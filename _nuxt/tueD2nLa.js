@@ -1,0 +1,4 @@
+import{g as a,e as c,s as m,j as v,k as y,l as p,p as g}from"#entry";const h=Symbol.for("nuxt:client-only");async function C(e){const t=await e(),r=t.default||t;return $(r)}const d=new WeakMap;function $(e){if(d.has(e))return d.get(e);const t={...e};return t.render?t.render=(r,o,l,n,u,i)=>n.mounted$??r.mounted$?a(e.render?.bind(r)(r,o,l,n,u,i)):a("div"):t.template&&=`
+      <template v-if="mounted$">${e.template}</template>
+      <template v-else><div></div></template>
+    `,t.setup=(r,o)=>{const l=c(),n=m(l.isHydrating===!1);g(h,!0);const u=p();u&&(u._nuxtClientOnly=!0),v(()=>{n.value=!0});const i=e.setup?.(r,o)||{};return y(i)?Promise.resolve(i).then(s=>typeof s!="function"?(s||={},s.mounted$=n,s):(...f)=>n.value||!l.isHydrating?a(s(...f)):a("div")):typeof i=="function"?(...s)=>n.value||!l.isHydrating?a(i(...s)):a("div"):Object.assign(i,{mounted$:n})},d.set(e,t),t}export{C as createClientPage};

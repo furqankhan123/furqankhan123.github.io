@@ -1,0 +1,316 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style id="vuetify-theme-stylesheet">:root {
+      --v-theme-background: 255,255,255;
+      --v-theme-background-overlay-multiplier: 1;
+      --v-theme-surface: 255,255,255;
+      --v-theme-surface-overlay-multiplier: 1;
+      --v-theme-surface-variant: 66,66,66;
+      --v-theme-surface-variant-overlay-multiplier: 2;
+      --v-theme-on-surface-variant: 238,238,238;
+      --v-theme-primary: 98,0,238;
+      --v-theme-primary-overlay-multiplier: 2;
+      --v-theme-primary-darken-1: 55,0,179;
+      --v-theme-primary-darken-1-overlay-multiplier: 2;
+      --v-theme-secondary: 3,218,198;
+      --v-theme-secondary-overlay-multiplier: 1;
+      --v-theme-secondary-darken-1: 1,135,134;
+      --v-theme-secondary-darken-1-overlay-multiplier: 1;
+      --v-theme-error: 176,0,32;
+      --v-theme-error-overlay-multiplier: 2;
+      --v-theme-info: 33,150,243;
+      --v-theme-info-overlay-multiplier: 1;
+      --v-theme-success: 76,175,80;
+      --v-theme-success-overlay-multiplier: 1;
+      --v-theme-warning: 251,140,0;
+      --v-theme-warning-overlay-multiplier: 1;
+      --v-theme-on-background: 0,0,0;
+      --v-theme-on-surface: 0,0,0;
+      --v-theme-on-primary: 255,255,255;
+      --v-theme-on-primary-darken-1: 255,255,255;
+      --v-theme-on-secondary: 0,0,0;
+      --v-theme-on-secondary-darken-1: 255,255,255;
+      --v-theme-on-error: 255,255,255;
+      --v-theme-on-info: 255,255,255;
+      --v-theme-on-success: 255,255,255;
+      --v-theme-on-warning: 255,255,255;
+      --v-border-color: 0, 0, 0;
+      --v-border-opacity: 0.12;
+      --v-high-emphasis-opacity: 0.87;
+      --v-medium-emphasis-opacity: 0.6;
+      --v-disabled-opacity: 0.38;
+      --v-idle-opacity: 0.04;
+      --v-hover-opacity: 0.04;
+      --v-focus-opacity: 0.12;
+      --v-selected-opacity: 0.08;
+      --v-activated-opacity: 0.12;
+      --v-pressed-opacity: 0.12;
+      --v-dragged-opacity: 0.08;
+      --v-theme-kbd: 33, 37, 41;
+      --v-theme-on-kbd: 255, 255, 255;
+      --v-theme-code: 245, 245, 245;
+      --v-theme-on-code: 0, 0, 0;
+    }
+    .v-theme--light {
+      color-scheme: normal;
+      --v-theme-background: 255,255,255;
+      --v-theme-background-overlay-multiplier: 1;
+      --v-theme-surface: 255,255,255;
+      --v-theme-surface-overlay-multiplier: 1;
+      --v-theme-surface-variant: 66,66,66;
+      --v-theme-surface-variant-overlay-multiplier: 2;
+      --v-theme-on-surface-variant: 238,238,238;
+      --v-theme-primary: 98,0,238;
+      --v-theme-primary-overlay-multiplier: 2;
+      --v-theme-primary-darken-1: 55,0,179;
+      --v-theme-primary-darken-1-overlay-multiplier: 2;
+      --v-theme-secondary: 3,218,198;
+      --v-theme-secondary-overlay-multiplier: 1;
+      --v-theme-secondary-darken-1: 1,135,134;
+      --v-theme-secondary-darken-1-overlay-multiplier: 1;
+      --v-theme-error: 176,0,32;
+      --v-theme-error-overlay-multiplier: 2;
+      --v-theme-info: 33,150,243;
+      --v-theme-info-overlay-multiplier: 1;
+      --v-theme-success: 76,175,80;
+      --v-theme-success-overlay-multiplier: 1;
+      --v-theme-warning: 251,140,0;
+      --v-theme-warning-overlay-multiplier: 1;
+      --v-theme-on-background: 0,0,0;
+      --v-theme-on-surface: 0,0,0;
+      --v-theme-on-primary: 255,255,255;
+      --v-theme-on-primary-darken-1: 255,255,255;
+      --v-theme-on-secondary: 0,0,0;
+      --v-theme-on-secondary-darken-1: 255,255,255;
+      --v-theme-on-error: 255,255,255;
+      --v-theme-on-info: 255,255,255;
+      --v-theme-on-success: 255,255,255;
+      --v-theme-on-warning: 255,255,255;
+      --v-border-color: 0, 0, 0;
+      --v-border-opacity: 0.12;
+      --v-high-emphasis-opacity: 0.87;
+      --v-medium-emphasis-opacity: 0.6;
+      --v-disabled-opacity: 0.38;
+      --v-idle-opacity: 0.04;
+      --v-hover-opacity: 0.04;
+      --v-focus-opacity: 0.12;
+      --v-selected-opacity: 0.08;
+      --v-activated-opacity: 0.12;
+      --v-pressed-opacity: 0.12;
+      --v-dragged-opacity: 0.08;
+      --v-theme-kbd: 33, 37, 41;
+      --v-theme-on-kbd: 255, 255, 255;
+      --v-theme-code: 245, 245, 245;
+      --v-theme-on-code: 0, 0, 0;
+    }
+    .v-theme--dark {
+      color-scheme: dark;
+      --v-theme-background: 18,18,18;
+      --v-theme-background-overlay-multiplier: 1;
+      --v-theme-surface: 33,33,33;
+      --v-theme-surface-overlay-multiplier: 1;
+      --v-theme-surface-variant: 189,189,189;
+      --v-theme-surface-variant-overlay-multiplier: 2;
+      --v-theme-on-surface-variant: 66,66,66;
+      --v-theme-primary: 187,134,252;
+      --v-theme-primary-overlay-multiplier: 2;
+      --v-theme-primary-darken-1: 55,0,179;
+      --v-theme-primary-darken-1-overlay-multiplier: 1;
+      --v-theme-secondary: 3,218,197;
+      --v-theme-secondary-overlay-multiplier: 2;
+      --v-theme-secondary-darken-1: 3,218,197;
+      --v-theme-secondary-darken-1-overlay-multiplier: 2;
+      --v-theme-error: 207,102,121;
+      --v-theme-error-overlay-multiplier: 2;
+      --v-theme-info: 33,150,243;
+      --v-theme-info-overlay-multiplier: 2;
+      --v-theme-success: 76,175,80;
+      --v-theme-success-overlay-multiplier: 2;
+      --v-theme-warning: 251,140,0;
+      --v-theme-warning-overlay-multiplier: 2;
+      --v-theme-on-background: 255,255,255;
+      --v-theme-on-surface: 255,255,255;
+      --v-theme-on-primary: 255,255,255;
+      --v-theme-on-primary-darken-1: 255,255,255;
+      --v-theme-on-secondary: 0,0,0;
+      --v-theme-on-secondary-darken-1: 0,0,0;
+      --v-theme-on-error: 255,255,255;
+      --v-theme-on-info: 255,255,255;
+      --v-theme-on-success: 255,255,255;
+      --v-theme-on-warning: 255,255,255;
+      --v-border-color: 255, 255, 255;
+      --v-border-opacity: 0.12;
+      --v-high-emphasis-opacity: 0.87;
+      --v-medium-emphasis-opacity: 0.6;
+      --v-disabled-opacity: 0.38;
+      --v-idle-opacity: 0.1;
+      --v-hover-opacity: 0.04;
+      --v-focus-opacity: 0.12;
+      --v-selected-opacity: 0.08;
+      --v-activated-opacity: 0.12;
+      --v-pressed-opacity: 0.16;
+      --v-dragged-opacity: 0.08;
+      --v-theme-kbd: 33, 37, 41;
+      --v-theme-on-kbd: 255, 255, 255;
+      --v-theme-code: 52, 52, 52;
+      --v-theme-on-code: 204, 204, 204;
+    }
+    .bg-background {
+      --v-theme-overlay-multiplier: var(--v-theme-background-overlay-multiplier);
+      background-color: rgb(var(--v-theme-background)) !important;
+      color: rgb(var(--v-theme-on-background)) !important;
+    }
+    .bg-surface {
+      --v-theme-overlay-multiplier: var(--v-theme-surface-overlay-multiplier);
+      background-color: rgb(var(--v-theme-surface)) !important;
+      color: rgb(var(--v-theme-on-surface)) !important;
+    }
+    .bg-surface-variant {
+      --v-theme-overlay-multiplier: var(--v-theme-surface-variant-overlay-multiplier);
+      background-color: rgb(var(--v-theme-surface-variant)) !important;
+      color: rgb(var(--v-theme-on-surface-variant)) !important;
+    }
+    .bg-primary {
+      --v-theme-overlay-multiplier: var(--v-theme-primary-overlay-multiplier);
+      background-color: rgb(var(--v-theme-primary)) !important;
+      color: rgb(var(--v-theme-on-primary)) !important;
+    }
+    .bg-primary-darken-1 {
+      --v-theme-overlay-multiplier: var(--v-theme-primary-darken-1-overlay-multiplier);
+      background-color: rgb(var(--v-theme-primary-darken-1)) !important;
+      color: rgb(var(--v-theme-on-primary-darken-1)) !important;
+    }
+    .bg-secondary {
+      --v-theme-overlay-multiplier: var(--v-theme-secondary-overlay-multiplier);
+      background-color: rgb(var(--v-theme-secondary)) !important;
+      color: rgb(var(--v-theme-on-secondary)) !important;
+    }
+    .bg-secondary-darken-1 {
+      --v-theme-overlay-multiplier: var(--v-theme-secondary-darken-1-overlay-multiplier);
+      background-color: rgb(var(--v-theme-secondary-darken-1)) !important;
+      color: rgb(var(--v-theme-on-secondary-darken-1)) !important;
+    }
+    .bg-error {
+      --v-theme-overlay-multiplier: var(--v-theme-error-overlay-multiplier);
+      background-color: rgb(var(--v-theme-error)) !important;
+      color: rgb(var(--v-theme-on-error)) !important;
+    }
+    .bg-info {
+      --v-theme-overlay-multiplier: var(--v-theme-info-overlay-multiplier);
+      background-color: rgb(var(--v-theme-info)) !important;
+      color: rgb(var(--v-theme-on-info)) !important;
+    }
+    .bg-success {
+      --v-theme-overlay-multiplier: var(--v-theme-success-overlay-multiplier);
+      background-color: rgb(var(--v-theme-success)) !important;
+      color: rgb(var(--v-theme-on-success)) !important;
+    }
+    .bg-warning {
+      --v-theme-overlay-multiplier: var(--v-theme-warning-overlay-multiplier);
+      background-color: rgb(var(--v-theme-warning)) !important;
+      color: rgb(var(--v-theme-on-warning)) !important;
+    }
+    .text-background {
+      color: rgb(var(--v-theme-background)) !important;
+    }
+    .border-background {
+      --v-border-color: var(--v-theme-background);
+    }
+    .text-surface {
+      color: rgb(var(--v-theme-surface)) !important;
+    }
+    .border-surface {
+      --v-border-color: var(--v-theme-surface);
+    }
+    .text-surface-variant {
+      color: rgb(var(--v-theme-surface-variant)) !important;
+    }
+    .border-surface-variant {
+      --v-border-color: var(--v-theme-surface-variant);
+    }
+    .on-surface-variant {
+      color: rgb(var(--v-theme-on-surface-variant)) !important;
+    }
+    .text-primary {
+      color: rgb(var(--v-theme-primary)) !important;
+    }
+    .border-primary {
+      --v-border-color: var(--v-theme-primary);
+    }
+    .text-primary-darken-1 {
+      color: rgb(var(--v-theme-primary-darken-1)) !important;
+    }
+    .border-primary-darken-1 {
+      --v-border-color: var(--v-theme-primary-darken-1);
+    }
+    .text-secondary {
+      color: rgb(var(--v-theme-secondary)) !important;
+    }
+    .border-secondary {
+      --v-border-color: var(--v-theme-secondary);
+    }
+    .text-secondary-darken-1 {
+      color: rgb(var(--v-theme-secondary-darken-1)) !important;
+    }
+    .border-secondary-darken-1 {
+      --v-border-color: var(--v-theme-secondary-darken-1);
+    }
+    .text-error {
+      color: rgb(var(--v-theme-error)) !important;
+    }
+    .border-error {
+      --v-border-color: var(--v-theme-error);
+    }
+    .text-info {
+      color: rgb(var(--v-theme-info)) !important;
+    }
+    .border-info {
+      --v-border-color: var(--v-theme-info);
+    }
+    .text-success {
+      color: rgb(var(--v-theme-success)) !important;
+    }
+    .border-success {
+      --v-border-color: var(--v-theme-success);
+    }
+    .text-warning {
+      color: rgb(var(--v-theme-warning)) !important;
+    }
+    .border-warning {
+      --v-border-color: var(--v-theme-warning);
+    }
+    .on-background {
+      color: rgb(var(--v-theme-on-background)) !important;
+    }
+    .on-surface {
+      color: rgb(var(--v-theme-on-surface)) !important;
+    }
+    .on-primary {
+      color: rgb(var(--v-theme-on-primary)) !important;
+    }
+    .on-primary-darken-1 {
+      color: rgb(var(--v-theme-on-primary-darken-1)) !important;
+    }
+    .on-secondary {
+      color: rgb(var(--v-theme-on-secondary)) !important;
+    }
+    .on-secondary-darken-1 {
+      color: rgb(var(--v-theme-on-secondary-darken-1)) !important;
+    }
+    .on-error {
+      color: rgb(var(--v-theme-on-error)) !important;
+    }
+    .on-info {
+      color: rgb(var(--v-theme-on-info)) !important;
+    }
+    .on-success {
+      color: rgb(var(--v-theme-on-success)) !important;
+    }
+    .on-warning {
+      color: rgb(var(--v-theme-on-warning)) !important;
+    }
+</style><link rel="modulepreload" as="script" crossorigin="" href="/_nuxt/entry.2477ef6b.js"><link rel="preload" as="style" href="/_nuxt/entry.fb12f03b.css"><link rel="modulepreload" as="script" crossorigin="" href="/_nuxt/default.26f00c81.js"><link rel="modulepreload" as="script" crossorigin="" href="/_nuxt/nuxt-link.7af2f238.js"><link rel="modulepreload" as="script" crossorigin="" href="/_nuxt/routes.ac62cba0.js"><link rel="modulepreload" as="script" crossorigin="" href="/_nuxt/The-Maadhi-Verb.c56ecc35.js"><link rel="modulepreload" as="script" crossorigin="" href="/_nuxt/Base-Page.vue.4a3f1461.js"><link rel="modulepreload" as="script" crossorigin="" href="/_nuxt/ConjugationTable.73aaec1e.js"><link rel="preload" as="style" href="/_nuxt/ConjugationTable.d4017438.css"><link rel="modulepreload" as="script" crossorigin="" href="/_nuxt/conjugation-table-item.e8a94124.js"><link rel="modulepreload" as="script" crossorigin="" href="/_nuxt/ElicitingQuestion.46037a93.js"><link rel="preload" as="style" href="/_nuxt/ElicitingQuestion.157f1760.css"><link rel="modulepreload" as="script" crossorigin="" href="/_nuxt/BaseAlert.1953ff45.js"><link rel="preload" as="style" href="/_nuxt/BaseAlert.59b5bd66.css"><link rel="modulepreload" as="script" crossorigin="" href="/_nuxt/ImportantNote.vue.6d56824d.js"><link rel="modulepreload" as="script" crossorigin="" href="/_nuxt/LessonSummary.vue.1345633c.js"><link rel="modulepreload" as="script" crossorigin="" href="/_nuxt/Note.vue.f6912688.js"><link rel="prefetch" as="script" crossorigin="" href="/_nuxt/error-component.8d673b16.js"><link rel="stylesheet" href="/_nuxt/entry.fb12f03b.css"><link rel="stylesheet" href="/_nuxt/ConjugationTable.d4017438.css"><link rel="stylesheet" href="/_nuxt/ElicitingQuestion.157f1760.css"><link rel="stylesheet" href="/_nuxt/BaseAlert.59b5bd66.css"><link href=".//www.googletagmanager.com/gtag/js?id=G-S5MM9S6JK9&amp;l=dataLayer/index.html" charset="utf-8"></script><link rel="modulepreload" as="script" crossorigin="" href="/_nuxt/Arabic-Language-Lessons-Overview.ad919b5e.js"><link rel="stylesheet" href="/_nuxt/Arabic-Language-Lessons-Overview.573789ed.css">
+
+</head>
+<body><div id="__nuxt"><div><!--[--><div class="v-application v-theme--light v-layout v-layout--full-height v-locale--is-ltr" style="z-index:1000;"><div class="v-application__wrap"><!--[--><!--[--><nav class="v-navigation-drawer v-navigation-drawer--left v-navigation-drawer--temporary v-theme--light" style="z-index: 1006; transform: translateX(-110%); position: fixed; height: calc(100% + 0px); top: 0px; bottom: 0px; width: 256px; left: 0px;"><!----><!----><div class="v-navigation-drawer__content"><!--[--><div class="v-list v-theme--light bg-transparent v-list--density-default v-list--one-line" style="" role="listbox"><!--[--><!--[--><a class="v-list-item v-list-item--link v-theme--light v-list-item--density-default v-list-item--one-line v-list-item--variant-text" style="" href="./arabic-language-lessons-overview/index.html" tabindex="0" router=""><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><!----><!----><!--[--><div class="v-list-item-title text-wrap" style="">Overview</div><!--]--></div><!----></a><a class="v-list-item v-list-item--link v-theme--light v-list-item--density-default v-list-item--one-line v-list-item--variant-text" style="" href="./english-to-arabic/index.html" tabindex="0" router=""><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><!----><!----><!--[--><div class="v-list-item-title text-wrap" style="">Write Arabic</div><!--]--></div><!----></a><a class="v-list-item v-list-item--link v-theme--light v-list-item--density-default v-list-item--one-line v-list-item--variant-text" style="" href="./contact-us/index.html" tabindex="0" router=""><!--[--><span class="v-list-item__overlay"></span><span class="v-list-item__underlay"></span><!--]--><!----><div class="v-list-item__content" data-no-activator=""><!----><!----><!--[--><div class="v-list-item-title text-wrap" style="">Contact Us</div><!--]--></div><!----></a><!--]--><!--]--></div><!--]--></div><!----></nav><!----><!--]--><header class="v-toolbar v-toolbar--density-default v-theme--light v-app-bar" style="top: 0px; z-index: 1004; transform: translateY(0%); position: fixed; left: 0px; width: calc(100% + 0px);"><!----><!--[--><div class="v-toolbar__content" style="height:64px;"><!----><!----><!--[--><div class="v-col order-last" style=""><div class="v-toolbar-title" style=""><div class="v-toolbar-title__placeholder"><!----><!--[--><a href="./arabic-language-lessons-overview/index.html" class="plain-router-link">Arabic Language Mastery</a><!--]--></div></div></div><!----><!--]--><!----></div><!--]--><!--[--><!----><!--]--></header><main class="v-main" style="--v-layout-left: 0px; --v-layout-right: 0px; --v-layout-top: 64px; --v-layout-bottom: 0px;"><!--[--><div class="v-container" style=""><!--[--><!--[--><!--[--><h1 class="text-h3 text-center">The Maadhi Verb</h1><!--[--><div class="text-center mt-n7 mb-7"><h2>The Perfect (Past) Tense Verb</h2><div><span class="arabic">الْفِعْلُ الْمَاضِي</span></div></div><p>Verbs come in three tenses: past, present, and future.</p><div class="v-table v-theme--light v-table--density-default elevation-1 small-width mx-auto" style=""><!----><div class="v-table__wrapper" style=""><table><!--[--><thead><tr><!--[--><th>Tense</th><th>Example</th><!--]--></tr></thead><tbody><!--[--><tr><td>Past</td><td>I went</td></tr><tr><td>Present</td><td>I am going/I go</td></tr><tr><td>Future</td><td>I will go</td></tr><!--]--></tbody><!--]--></table></div><!----></div><div class="v-alert v-alert--border v-alert--border-start v-alert--prominent v-theme--light bg-teal darken-1 v-alert--density-default v-alert--variant-flat my-5" style="" role="alert" dark="" data-v-efdd348e=""><!--[--><!----><span class="v-alert__underlay"></span><!--]--><div class="v-alert__border" style=""></div><div class="v-alert__prepend"><i class="mdi-information mdi v-icon notranslate v-theme--light" style="font-size:44px;height:44px;width:44px;" aria-hidden="true" density="default"></i></div><div class="v-alert__content"><!----><!----><!--[--><!----><!--[--><!--[--> The present tense can be split into two types: Simple Present and Present Continuous. The Present Continuous is, as it suggests, something that is happening right now, and the action is still ongoing: 'I am saying...', 'I am walking...', 'I am listening....'. The Simple Present is used to refer to a habitual action that isn't necessarily happening at the moment: 'I say....', 'I do......', 'I write...' <!--]--><!--]--><!--]--></div><!----><!----></div><p> Verbs also have a command form. This is when you are speaking and commanding someone else to carry out an action: eat, sleep, sit, etc. </p><div class="v-alert v-alert--border v-alert--border-start v-alert--prominent v-theme--light bg-purple darken-2 v-alert--density-default v-alert--variant-flat my-5" style="" role="alert" dark="" data-v-efdd348e=""><!--[--><!----><span class="v-alert__underlay"></span><!--]--><div class="v-alert__border" style=""></div><div class="v-alert__prepend"><i class="mdi-head-snowflake mdi v-icon notranslate v-theme--light" style="font-size:44px;height:44px;width:44px;" aria-hidden="true" density="default"></i></div><div class="v-alert__content"><!----><!----><!--[--><!----><!--[--><!--[--> In Arabic, there are only three types of verbs. The past tense verb, which is called Maadiy <span class="arabic">مَاضِي</span>, the present and future tense verbs are grouped together and called Mudaari' <span class="arabic">مُضَارِعٌ</span>, and the command verb called Amr <span class="arabic">أَمْرٌ</span>. <!--]--><!--]--><!--]--></div><!----><!----></div><p> In our first Sarf lesson, our aim is to take the most basic verb, <span class="arabic">فَعَلَ</span>, and be able to fully conjugate it in its Maadhi (past tense) form. </p><p> Verbs have a 'Person'. This refers to whether the subject of the verb (the one performing the verb) is absent and being spoken about (Third Person), is present and being spoken to (Second Person), or is present and is the one speaking (First Person). In English, we use pronouns to convey the Person, and in doing so, we can also provide additional information regarding the gender, plurality, and presence of the subject. You will be familiar with the following, which we call a <strong>Verb Conjugation Table</strong>: </p><div class="v-table v-theme--light v-table--density-default elevation-1 small-width mx-auto" style=""><!----><div class="v-table__wrapper" style=""><table><!--[--><thead><tr><!--[--><th>Person</th><th>Example</th><!--]--></tr></thead><tbody><!--[--><tr><td>Third Person Singular Masculine</td><td>He went</td></tr><tr><td>Third Person Singular Feminine</td><td>She went</td></tr><tr><td>Third Person Singular Neutral</td><td>It/One went</td></tr><tr><td>Third Person Plural</td><td>They went</td></tr><tr><td>Second Person</td><td>You went</td></tr><tr><td>First Person Singular</td><td>I went</td></tr><tr><td>First Person Plural</td><td>We went</td></tr><!--]--></tbody><!--]--></table></div><!----></div><div class="v-alert v-alert--border v-alert--border-start v-alert--prominent v-theme--light bg-teal darken-1 v-alert--density-default v-alert--variant-flat my-5" style="" role="alert" dark="" data-v-efdd348e=""><!--[--><!----><span class="v-alert__underlay"></span><!--]--><div class="v-alert__border" style=""></div><div class="v-alert__prepend"><i class="mdi-information mdi v-icon notranslate v-theme--light" style="font-size:44px;height:44px;width:44px;" aria-hidden="true" density="default"></i></div><div class="v-alert__content"><!----><!----><!--[--><!----><!--[--><!--[--> It's a good idea to refer to this table again when the Arabic version is presented further down. Two interesting things to note: <ul><li> We only specify the gender in the case of the Third Person Singular. </li><li> The Second Person has only one entry. We do not differentiate between gender or plurality. </li></ul><!--]--><!--]--><!--]--></div><!----><!----></div><p> Arabic has its own version with three significant differences. First, it introduces the concept of dual. In English, we say 'he/she' for singular and 'they' for two or more, while in Arabic, the equivalent of 'they' is only used if there are three or more. For two, a dual form is used. </p><p> Second, unlike the second person in English, which uses 'you' regardless of gender and number, Arabic takes both gender and number into account. The only direct similarity between the two languages is found in the first person, where neither language expresses the gender, nor do they have a special form for the dual. </p><p> The final difference is that there is no neutrality in Arabic. A pen in English has no gender, so we would say, "It broke." But a pen, and indeed every noun, in Arabic has a gender. It is either masculine or feminine, and in the case of the pen, it is masculine. This means when using pronouns, a pen and a man would be treated exactly the same, and we would say for both, "He broke." When translating back to English, we would of course say, "It broke," in reference to the pen to align with English grammar. </p><div class="v-alert v-alert--border v-alert--border-start v-alert--prominent v-theme--light bg-brown lighten-1 v-alert--density-default v-alert--variant-flat my-5" style="" role="alert" dark="" data-v-d1632c77="" data-v-efdd348e=""><!--[--><!----><span class="v-alert__underlay"></span><!--]--><div class="v-alert__border" style=""></div><div class="v-alert__prepend"><i class="mdi-head-question mdi v-icon notranslate v-theme--light" style="font-size:44px;height:44px;width:44px;" aria-hidden="true" density="default"></i></div><div class="v-alert__content"><!----><!----><!--[--><!----><!--[--><p data-v-d1632c77=""><!--[--> Given the differences between English and Arabic highlighted above, can you figure out how many lines our Arabic Conjugation table will have? <!--]--><button type="button" class="v-btn v-btn--elevated v-theme--light v-btn--density-default v-btn--size-default v-btn--variant-elevated ml-2" style="" x-small="" outlined="" spec-show-answer-btn="" data-v-d1632c77=""><!--[--><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!--]--><!----><span class="v-btn__content" data-no-activator=""><!--[--><!--[-->Show<!--]--><!--]--></span><!----><!----></button></p><!----><!--]--><!--]--></div><!----><!----></div><p> To give you some time to think about the question above, let's discuss another concept regarding verbs which is their 'voice'. Verbs are either Active <span class="arabic">(مَعْلُوْم)</span> or <span class="arabic">(مَجْهُوْل)</span> . The active voice is when the subject of the sentence (remember the subject refers to the one we are talking about) is the one performing the verb, and the passive <span class="arabic">(مَجْهُوْل)</span> voice is when the subject of the sentence is the one receiving the action. Take the sentence, 'I ate the apple'. 'I' is the subject of the sentence and 'ate' is the verb - the action performed. If we instead shifted our focus to the object of the verb, the apple, we could say: 'The apple was eaten', or even, 'The apple was eaten by me,' if we still wished to preserve the information about who was doing the eating. 'The apple' went from being the object of the verb in the first sentence, to being the subject in the second. This can be tricky to wrap your head around at first, and don't worry too much about getting it 100%. You will see plenty of examples in the future which will solidify the active <span class="arabic">(مَعْلُوْم)</span> and passive <span class="arabic">(مَجْهُوْل)</span> voices in your mind. </p><div class="v-alert v-alert--border v-alert--border-start v-alert--prominent v-theme--light bg-purple darken-2 v-alert--density-default v-alert--variant-flat my-5" style="" role="alert" dark="" data-v-efdd348e=""><!--[--><!----><span class="v-alert__underlay"></span><!--]--><div class="v-alert__border" style=""></div><div class="v-alert__prepend"><i class="mdi-head-snowflake mdi v-icon notranslate v-theme--light" style="font-size:44px;height:44px;width:44px;" aria-hidden="true" density="default"></i></div><div class="v-alert__content"><!----><!----><!--[--><!----><!--[--><!--[--><p> The Active Voice <span class="arabic">(مَعْلُوْم)</span> is when the focus is on the one doing the verb. </p><p> The Passive Voice <span class="arabic">(مَجْهُوْل)</span> is when the focus is on the one receiving/experiencing the verb. </p><p>'I saved him' vs 'He was saved'.</p><!--]--><!--]--><!--]--></div><!----><!----></div><p> Now we are ready to see the Arabic conjugation table. The total number of rows will be 14. The third person differentiates between masculine and feminine giving 2. It differentiates between number also, singular, dual, and plural, giving 2x3 = 6 conjugations for the 3rd person. The second person works just like the third giving another 6. We now have 12. And for the 1st person, we have no gender, and no dual, just the singular 'I' and plural 'We' giving us 14. </p><p> The verb <span class="arabic">فَعَلَ</span> literally means 'he did', and it is the word that is used by default to practice Sarf. The idea is if you can conjugate <span class="arabic">فَعَلَ</span>, then you can conjugate any other word that follows the same pattern, such as <span class="arabic">ضَرَبَ</span>. You just substitute the letters and follow the learned pattern. </p><p> We can think of <span class="arabic">فَعَلَ</span> as the token word used to practice our Sarf. Take <span class="arabic">نَصَرَ</span>, it rhymes completely with <span class="arabic">فَعَلَ</span>, as do <span class="arabic">ضَرَبَ ، كَتَبَ ، سَجَدَ ، وَجَدَ</span>. And so whatever applies to <span class="arabic">فَعَلَ</span> from a Sarf perspective will apply to these words as well. </p><div class="v-table v-theme--light v-table--density-default text-center elevation-5" style="" data-v-56e0abbd=""><!----><div class="v-table__wrapper" style=""><table><!--[--><thead data-v-56e0abbd=""><tr data-v-56e0abbd=""><th class="conjugation-table-header" data-v-56e0abbd="">Person</th><th class="conjugation-table-header" data-v-56e0abbd="">Gender</th><th class="conjugation-table-header" data-v-56e0abbd="">Plurality</th><th class="conjugation-table-header" data-v-56e0abbd="">English</th><th class="conjugation-table-header arabic" data-v-56e0abbd=""> مَعْلُوْم </th><th class="conjugation-table-header arabic" data-v-56e0abbd=""> مَجْهُوْل </th><th class="conjugation-table-header" data-v-56e0abbd=""><span class="arabic-sm" data-v-56e0abbd="">صِيْغَة</span><br data-v-56e0abbd=""> Conj # </th></tr></thead><tbody data-v-56e0abbd=""><!--[--><tr class="third-person-masculine" data-v-56e0abbd=""><td data-v-56e0abbd="">3rd</td><td data-v-56e0abbd="">Masculine</td><td data-v-56e0abbd="">Singular</td><td data-v-56e0abbd="">فُعِلَ</td><td class="arabic" data-v-56e0abbd="">فَعَلَ</td><td class="arabic" data-v-56e0abbd="">He</td><td data-v-56e0abbd="">1</td></tr><tr class="third-person-masculine" data-v-56e0abbd=""><td data-v-56e0abbd="">3rd</td><td data-v-56e0abbd="">Masculine</td><td data-v-56e0abbd="">Dual</td><td data-v-56e0abbd="">فُعِلَا</td><td class="arabic" data-v-56e0abbd="">فَعَلَا</td><td class="arabic" data-v-56e0abbd="">They (2 men)</td><td data-v-56e0abbd="">2</td></tr><tr class="third-person-masculine" data-v-56e0abbd=""><td data-v-56e0abbd="">3rd</td><td data-v-56e0abbd="">Masculine</td><td data-v-56e0abbd="">Plural</td><td data-v-56e0abbd="">فُعِلُوْا</td><td class="arabic" data-v-56e0abbd="">فَعَلُوْا</td><td class="arabic" data-v-56e0abbd="">They (3 or more men)</td><td data-v-56e0abbd="">3</td></tr><tr class="third-person-feminine" data-v-56e0abbd=""><td data-v-56e0abbd="">3rd</td><td data-v-56e0abbd="">Feminine</td><td data-v-56e0abbd="">Singular</td><td data-v-56e0abbd="">فُعِلَتْ</td><td class="arabic" data-v-56e0abbd="">فَعَلَتْ</td><td class="arabic" data-v-56e0abbd="">She</td><td data-v-56e0abbd="">4</td></tr><tr class="third-person-feminine" data-v-56e0abbd=""><td data-v-56e0abbd="">3rd</td><td data-v-56e0abbd="">Feminine</td><td data-v-56e0abbd="">Dual</td><td data-v-56e0abbd="">فُعِلَتَا</td><td class="arabic" data-v-56e0abbd="">فَعَلَتَا</td><td class="arabic" data-v-56e0abbd="">They (2 women)</td><td data-v-56e0abbd="">5</td></tr><tr class="third-person-feminine" data-v-56e0abbd=""><td data-v-56e0abbd="">3rd</td><td data-v-56e0abbd="">Feminine</td><td data-v-56e0abbd="">Plural</td><td data-v-56e0abbd="">فُعِلْنَ</td><td class="arabic" data-v-56e0abbd="">فَعَلْنَ</td><td class="arabic" data-v-56e0abbd="">They (3 or more women)</td><td data-v-56e0abbd="">6</td></tr><tr class="second-person-masculine" data-v-56e0abbd=""><td data-v-56e0abbd="">2nd</td><td data-v-56e0abbd="">Masculine</td><td data-v-56e0abbd="">Singular</td><td data-v-56e0abbd="">فُعِلْتَ</td><td class="arabic" data-v-56e0abbd="">فَعَلْتَ</td><td class="arabic" data-v-56e0abbd="">You (man)</td><td data-v-56e0abbd="">7</td></tr><tr class="second-person-masculine" data-v-56e0abbd=""><td data-v-56e0abbd="">2nd</td><td data-v-56e0abbd="">Masculine</td><td data-v-56e0abbd="">Dual</td><td data-v-56e0abbd="">فُعِلْتُمَا</td><td class="arabic" data-v-56e0abbd="">فَعَلْتُمَا</td><td class="arabic" data-v-56e0abbd="">You (2 men)</td><td data-v-56e0abbd="">8</td></tr><tr class="second-person-masculine" data-v-56e0abbd=""><td data-v-56e0abbd="">2nd</td><td data-v-56e0abbd="">Masculine</td><td data-v-56e0abbd="">Plural</td><td data-v-56e0abbd="">فُعِلْتُمْ</td><td class="arabic" data-v-56e0abbd="">فَعَلْتُمْ</td><td class="arabic" data-v-56e0abbd="">You (3 or more men)</td><td data-v-56e0abbd="">9</td></tr><tr class="second-person-feminine" data-v-56e0abbd=""><td data-v-56e0abbd="">2nd</td><td data-v-56e0abbd="">Feminine</td><td data-v-56e0abbd="">Singular</td><td data-v-56e0abbd="">فُعِلْتِ</td><td class="arabic" data-v-56e0abbd="">فَعَلْتِ</td><td class="arabic" data-v-56e0abbd="">You (woman)</td><td data-v-56e0abbd="">10</td></tr><tr class="second-person-feminine" data-v-56e0abbd=""><td data-v-56e0abbd="">2nd</td><td data-v-56e0abbd="">Feminine</td><td data-v-56e0abbd="">Dual</td><td data-v-56e0abbd="">فُعِلْتُمَا</td><td class="arabic" data-v-56e0abbd="">فَعَلْتُمَا</td><td class="arabic" data-v-56e0abbd="">You (2 women)</td><td data-v-56e0abbd="">11</td></tr><tr class="second-person-feminine" data-v-56e0abbd=""><td data-v-56e0abbd="">2nd</td><td data-v-56e0abbd="">Feminine</td><td data-v-56e0abbd="">Plural</td><td data-v-56e0abbd="">فُعِلْتُنَّ</td><td class="arabic" data-v-56e0abbd="">فَعَلْتُنَّ</td><td class="arabic" data-v-56e0abbd="">They (3 or more women)</td><td data-v-56e0abbd="">12</td></tr><tr class="first-person-neutral" data-v-56e0abbd=""><td data-v-56e0abbd="">1st</td><td data-v-56e0abbd="">Masculine/Feminine</td><td data-v-56e0abbd="">Singular</td><td data-v-56e0abbd="">فُعِلْتُ</td><td class="arabic" data-v-56e0abbd="">فَعَلْتُ</td><td class="arabic" data-v-56e0abbd="">I</td><td data-v-56e0abbd="">13</td></tr><tr class="first-person-neutral" data-v-56e0abbd=""><td data-v-56e0abbd="">1st</td><td data-v-56e0abbd="">Masculine/Feminine</td><td data-v-56e0abbd="">Plural</td><td data-v-56e0abbd="">فُعِلْنَا</td><td class="arabic" data-v-56e0abbd="">فَعَلْنَا</td><td class="arabic" data-v-56e0abbd="">We</td><td data-v-56e0abbd="">14</td></tr><!--]--></tbody><!--]--></table></div><!----></div><p> You should learn this table fully and be able to recite it from memory fluently. There is no need to rush and have it perfect before moving on to other lessons, however, so take your time. And if you look carefully, you will notice that the only difference between the active and passive is the beginning. Instead of <span class="arabic">-فَعَ</span> it is <span class="arabic">-فُعِ</span>, with the rest of the word being unchanged. Therefore, don't think of it as having to remember 28 conjugations. Instead, it's just 14, with the beginning changed slightly for the passive. </p><div class="v-alert v-alert--border v-alert--border-start v-alert--prominent v-theme--light bg-teal darken-1 v-alert--density-default v-alert--variant-flat my-5" style="" role="alert" dark="" data-v-efdd348e=""><!--[--><!----><span class="v-alert__underlay"></span><!--]--><div class="v-alert__border" style=""></div><div class="v-alert__prepend"><i class="mdi-information mdi v-icon notranslate v-theme--light" style="font-size:44px;height:44px;width:44px;" aria-hidden="true" density="default"></i></div><div class="v-alert__content"><!----><!----><!--[--><!----><!--[--><!--[--><p class="text-center pa-0 ma-0 arabic"> تَ تُمَا تُمْ تِ تُمَا تُنَّ تُ نَا </p><p> Memorise the above until you can recite it fluently. These are the endings to conjugations numbers 7-14. Because conjugations 7-14 all are the same and only differ in their endings, many people find learning the endings on their own and then applying them to the full table is easier than trying to learn each line. </p><!--]--><!--]--><!--]--></div><!----><!----></div><p> Finally, in order to negate the <span class="arabic">مَاضِي</span> verb we use the Harf <span class="arabic">مَا</span>. So <span class="arabic">ذَهَبَ</span> means 'he went', <span class="arabic">مَا ذَهَبَ</span> means 'he did not go'. </p><div class="v-alert v-alert--border v-alert--border-start v-alert--prominent v-theme--light bg-blue darken-1 v-alert--density-default v-alert--variant-flat my-5" style="" role="alert" dark="" data-v-efdd348e=""><!--[--><!----><span class="v-alert__underlay"></span><!--]--><div class="v-alert__border" style=""></div><div class="v-alert__prepend"><i class="mdi-note-text mdi v-icon notranslate v-theme--light" style="font-size:44px;height:44px;width:44px;" aria-hidden="true" density="default"></i></div><div class="v-alert__content"><!----><!----><!--[--><h2 class="text-h5 mt-n1 pb-2" data-v-efdd348e=""><!--[-->Summary<!--]--></h2><!--[--><!--[--><ul><li> There are 3 kinds of verbs in Arabic: <ol><li> The Past Tense Verb <span class="arabic">مَاضِي</span>: eg. 'He ate'. </li><li> The Present/Future Tense Verb <span class="arabic">مُضَارِع</span>: eg. Present continuous: 'I am eating.' Simple Present: 'I eat,' Future: 'I will eat'. </li><li> The Command Verb <span class="arabic">أَمْر</span>: eg. 'Eat'. </li></ol></li><li> Verbs are either active or passive. Active is where the focus is on the one doing the verb, passive is where the focus is on the one upon whom the action is being done. Eg. 'I ate the apple' vs 'The apple was eaten.' </li><li> In Arabic, you have to account for Gender in addition to Singular, Dual, and Plural with the 2nd and 3rd Person. For the first person, you only have Singular and Plural, no Gender. </li><li> The active and passive conjugations are almost identical, with the only change being at the start where instead of <span class="arabic">-فَعَ</span> it is <span class="arabic">-فُعِ</span>. </li><li> To negate the <span class="arabic">مَاضِي</span> we use the Harf <span class="arabic">مَا</span> e.g. <span class="arabic">مَا فَعَلَ</span> (he did not do). </li></ul><!--]--><!--]--><!--]--></div><!----><!----></div><!--]--><div class="v-row mx-0 my-3" style="" spec-lesson-navigation-buttons=""><a class="v-btn v-btn--elevated v-theme--light bg-secondary v-btn--density-default v-btn--size-default v-btn--variant-elevated" style="" href="./introductory-module/introduction-to-nahw-part-1-grammatical-states/index.html"><!--[--><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!--]--><!----><span class="v-btn__content" data-no-activator=""><!--[--><!--[-->Previous lesson<!--]--><!--]--></span><!----><!----></a><div class="flex-grow-1" style=""></div><a class="v-btn v-btn--elevated v-theme--light bg-primary v-btn--density-default v-btn--size-default v-btn--variant-elevated" style="" href="./introductory-module/the-descriptive-phrase/index.html"><!--[--><span class="v-btn__overlay"></span><span class="v-btn__underlay"></span><!--]--><!----><span class="v-btn__content" data-no-activator=""><!--[--><!--[-->Next lesson<!--]--><!--]--></span><!----><!----></a></div><!--]--><!--]--><!--]--></div><!--]--></main><!--]--></div></div><!--]--></div></div><script>window.__NUXT__={data:{},state:{},_errors:{},serverRendered:true,config:{public:{},app:{baseURL:"\u002F",buildAssetsDir:"\u002F_nuxt\u002F",cdnURL:""}}}</script><script type="module" src="/_nuxt/entry.2477ef6b.js" crossorigin=""></script>
+</body></html>

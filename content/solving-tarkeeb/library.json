@@ -1,0 +1,26 @@
+{
+  "title": "Solving Tarkeeb",
+  "keySets": [
+    {
+      "id": "book-keys",
+      "file": "book-keys.json"
+    },
+    {
+      "id": "generated-solving",
+      "file": "generated-solving.json",
+      "draft": true
+    }
+  ],
+  "passages": [
+    {
+      "id": "solving",
+      "file": "solving.json",
+      "source": "solving.source.txt",
+      "title": "حَلُّ التَّرْكِيبِ",
+      "keys": [
+        "book-keys",
+        "generated-solving"
+      ]
+    }
+  ]
+}

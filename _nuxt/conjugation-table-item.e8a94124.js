@@ -1,0 +1,1 @@
+var o=Object.defineProperty;var c=(t,s,i)=>s in t?o(t,s,{enumerable:!0,configurable:!0,writable:!0,value:i}):t[s]=i;var e=(t,s,i)=>(c(t,typeof s!="symbol"?s+"":s,i),i);class u{constructor(s,i,a,n){e(this,"active");e(this,"conjugationNumber");e(this,"english");e(this,"passive");this.active=i,this.conjugationNumber=s,this.english=n,this.passive=a}}export{u as C};

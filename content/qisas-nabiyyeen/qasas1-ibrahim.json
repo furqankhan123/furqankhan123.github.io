@@ -1,0 +1,2491 @@
+{
+  "id": "qasas1-ibrahim",
+  "label": "Course diagrams",
+  "collection": "qisas-nabiyyeen",
+  "title": "Qasas 1 – Story of Ibrahim (ch 1.1–1.16) – tarkeeb box diagrams",
+  "source": "ShariahProgram/Qasas1_all_box_diagrams_1st_story_chap1-16_pg6-26.pdf",
+  "transcription": "Transcribed by reading the PDF diagrams visually; every sentence is status \"needs-review\" until checked against the PDF.",
+  "sentences": [
+    {
+      "id": "qasas1-ch1.1-01",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.1",
+        "week": "3.3",
+        "line": "3",
+        "page": 6
+      },
+      "arabic": "وَ كَانَ اسْمُ هٰذَا الرَّجُلِ آزَرَ",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "فعل ناقص",
+          "text": "كَانَ"
+        },
+        {
+          "label": "اسم كان",
+          "children": [
+            {
+              "label": "مضاف",
+              "text": "اسْمُ"
+            },
+            {
+              "label": "مضاف إليه",
+              "children": [
+                {
+                  "label": null,
+                  "text": "هٰذَا"
+                },
+                {
+                  "label": null,
+                  "text": "الرَّجُلِ"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "خبر كان",
+          "text": "آزَرَ"
+        }
+      ],
+      "notes": [
+        "The two orange boxes (هٰذَا / الرَّجُلِ) are unlabelled in the source (\"label after week 8.3\"); likely اسم إشارة / مشارٌ إليه."
+      ],
+      "status": "verified",
+      "rules": [
+        "phrases",
+        "kana"
+      ],
+      "level": 4
+    },
+    {
+      "id": "qasas1-ch1.1-02",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.1",
+        "line": "4",
+        "page": 6
+      },
+      "arabic": "وَ كَانَ آزَرُ يَبِيعُ الْأَصْنَامَ",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "فعل ناقص",
+          "text": "كَانَ"
+        },
+        {
+          "label": "اسم كان",
+          "text": "آزَرُ"
+        },
+        {
+          "label": "خبر كان",
+          "children": [
+            {
+              "label": "فعل",
+              "text": "يَبِيعُ"
+            },
+            {
+              "label": "مفعول به",
+              "text": "الْأَصْنَامَ"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Source shows no hidden فاعل box here."
+      ],
+      "status": "verified",
+      "rules": [
+        "verbal",
+        "kana"
+      ],
+      "level": 4
+    },
+    {
+      "id": "qasas1-ch1.2-03",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.2",
+        "week": "3.4",
+        "line": "5",
+        "page": 7
+      },
+      "arabic": "وَ كَانَ إِبْرَاهِيمُ يَعْرِفُ أَنَّ الْأَصْنَامَ حِجَارَةٌ",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "فعل ناقص",
+          "text": "كَانَ"
+        },
+        {
+          "label": "اسم كان",
+          "text": "إِبْرَاهِيمُ"
+        },
+        {
+          "label": "خبر كان",
+          "children": [
+            {
+              "label": "فعل",
+              "text": "يَعْرِفُ"
+            },
+            {
+              "label": "فاعل",
+              "text": "هُوَ",
+              "hidden": true
+            },
+            {
+              "label": "مفعول به",
+              "children": [
+                {
+                  "label": "Inna sister",
+                  "text": "أَنَّ"
+                },
+                {
+                  "label": "اسم أنَّ",
+                  "text": "الْأَصْنَامَ"
+                },
+                {
+                  "label": "خبر أنَّ",
+                  "text": "حِجَارَةٌ"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "verbal",
+        "kana",
+        "inna"
+      ],
+      "level": 5
+    },
+    {
+      "id": "qasas1-ch1.3-04",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.3",
+        "week": "4.2",
+        "line": "5",
+        "page": 8
+      },
+      "arabic": "إِنَّ هٰذِهِ الْأَصْنَامَ لَا تَتَكَلَّمُ وَ لَا تَسْمَعُ",
+      "tree": [
+        {
+          "label": "inna",
+          "text": "إِنَّ"
+        },
+        {
+          "label": "اسم إنَّ",
+          "children": [
+            {
+              "label": null,
+              "text": "هٰذِهِ"
+            },
+            {
+              "label": null,
+              "text": "الْأَصْنَامَ"
+            }
+          ]
+        },
+        {
+          "label": "خبر إنَّ",
+          "children": [
+            {
+              "children": [
+                {
+                  "label": "فعل",
+                  "text": "لَا تَتَكَلَّمُ"
+                },
+                {
+                  "label": "فاعل",
+                  "text": "هِيَ",
+                  "hidden": true
+                }
+              ]
+            },
+            {
+              "text": "وَ"
+            },
+            {
+              "children": [
+                {
+                  "label": "فعل",
+                  "text": "لَا تَسْمَعُ"
+                },
+                {
+                  "label": "فاعل",
+                  "text": "هِيَ",
+                  "hidden": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Purple boxes (هٰذِهِ / الْأَصْنَامَ) are unlabelled in the source (\"label after week 8.3\")."
+      ],
+      "status": "needs-review",
+      "rules": [
+        "verbal",
+        "inna"
+      ],
+      "level": 5
+    },
+    {
+      "id": "qasas1-ch1.4-05",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.4",
+        "week": "4.3",
+        "line": "4",
+        "page": 9
+      },
+      "arabic": "قَالَ إِبْرَاهِيمُ أَنَا سَقِيمٌ",
+      "tree": [
+        {
+          "label": "فعل",
+          "text": "قَالَ"
+        },
+        {
+          "label": "فاعل",
+          "text": "إِبْرَاهِيمُ"
+        },
+        {
+          "label": "مقولة (quote)",
+          "children": [
+            {
+              "label": "مبتدأ",
+              "text": "أَنَا"
+            },
+            {
+              "label": "خبر",
+              "text": "سَقِيمٌ"
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "nominal",
+        "verbal",
+        "qawl"
+      ],
+      "level": 9
+    },
+    {
+      "id": "qasas1-ch1.4-06",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.4",
+        "line": "9",
+        "page": 9
+      },
+      "arabic": "وَ سَكَتَتِ الْأَصْنَامُ لِأَنَّهَا حِجَارَةٌ لَا تَنْطِقُ",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "فعل",
+          "text": "سَكَتَتِ"
+        },
+        {
+          "label": "فاعل",
+          "text": "الْأَصْنَامُ"
+        },
+        {
+          "label": "متعلّق",
+          "children": [
+            {
+              "label": "جار",
+              "text": "لِ"
+            },
+            {
+              "label": "مجرور",
+              "children": [
+                {
+                  "label": "Inna sister",
+                  "text": "أَنَّ",
+                  "join": true
+                },
+                {
+                  "label": "اسم أنَّ",
+                  "text": "هَا",
+                  "join": true
+                },
+                {
+                  "label": "خبر أنَّ",
+                  "children": [
+                    {
+                      "label": "موصوف",
+                      "text": "حِجَارَةٌ"
+                    },
+                    {
+                      "label": "صفة",
+                      "children": [
+                        {
+                          "label": "فعل",
+                          "text": "لَا تَنْطِقُ"
+                        },
+                        {
+                          "label": "فاعل",
+                          "text": "هِيَ",
+                          "hidden": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "The course diagram drew the whole لِأَنَّهَا… clause as مفعول به; corrected to متعلّق (جار + مجرور) on the user's ruling that the Aseel diagram is right."
+      ],
+      "status": "needs-review",
+      "rules": [
+        "phrases",
+        "verbal",
+        "inna",
+        "jarr"
+      ],
+      "level": 6
+    },
+    {
+      "id": "qasas1-ch1.5-07",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.5",
+        "week": "4.4",
+        "line": "2",
+        "page": 10
+      },
+      "arabic": "وَ أَرَادَ النَّاسُ أَنْ يَسْجُدُوا لِلْأَصْنَامِ لِأَنَّهُ يَوْمُ عِيدٍ",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "فعل",
+          "text": "أَرَادَ"
+        },
+        {
+          "label": "فاعل",
+          "text": "النَّاسُ"
+        },
+        {
+          "label": "مفعول به",
+          "children": [
+            {
+              "label": null,
+              "text": "أَنْ"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "label": "فعل",
+                      "text": "يَسْجُدُ"
+                    },
+                    {
+                      "label": "فاعل",
+                      "text": "وا",
+                      "join": true
+                    }
+                  ]
+                },
+                {
+                  "label": "prepositional phrase",
+                  "text": "لِلْأَصْنَامِ"
+                },
+                {
+                  "label": "prepositional phrase",
+                  "text": "لِأَنَّهُ يَوْمُ عِيدٍ"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Source draws the 4 inner green boxes (فعل, فاعل, two prepositional phrases) under one blue box; the أَنْ box is unlabelled (converter)."
+      ],
+      "status": "needs-review",
+      "rules": [
+        "verbal",
+        "jarr"
+      ],
+      "level": 6
+    },
+    {
+      "id": "qasas1-ch1.5-08",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.5",
+        "line": "10",
+        "page": 11
+      },
+      "arabic": "وَ كَانَ النَّاسُ يَعْرِفُونَ أَنَّ الْأَصْنَامَ حِجَارَةٌ",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "فعل ناقص",
+          "text": "كَانَ"
+        },
+        {
+          "label": "اسم كان",
+          "text": "النَّاسُ"
+        },
+        {
+          "label": "خبر كان",
+          "children": [
+            {
+              "label": "فعل",
+              "text": "يَعْرِفُ"
+            },
+            {
+              "label": "فاعل",
+              "text": "و",
+              "join": true
+            },
+            {
+              "text": "نَ",
+              "join": true
+            },
+            {
+              "label": "مفعول به",
+              "children": [
+                {
+                  "label": "Inna sister",
+                  "text": "أَنَّ"
+                },
+                {
+                  "label": "اسم أنَّ",
+                  "text": "الْأَصْنَامَ"
+                },
+                {
+                  "label": "خبر أنَّ",
+                  "text": "حِجَارَةٌ"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Source shows the فاعل box as the wāw (يَعْرِفُـ[و]ن); the final نَ sits outside any box."
+      ],
+      "status": "needs-review",
+      "rules": [
+        "verbal",
+        "kana",
+        "inna"
+      ],
+      "level": 5
+    },
+    {
+      "id": "qasas1-ch1.6-09",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.6",
+        "week": "5.2",
+        "line": "2",
+        "page": 12
+      },
+      "arabic": "وَ إِنَّ إِبْرَاهِيمَ كَسَرَ الْأَصْنَامَ وَ أَهَانَ الْآلِهَةَ",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "inna",
+          "text": "إِنَّ"
+        },
+        {
+          "label": "اسم إنَّ",
+          "text": "إِبْرَاهِيمَ"
+        },
+        {
+          "label": "خبر إنَّ",
+          "children": [
+            {
+              "children": [
+                {
+                  "label": "فعل",
+                  "text": "كَسَرَ"
+                },
+                {
+                  "label": "فاعل",
+                  "text": "هُوَ",
+                  "hidden": true
+                },
+                {
+                  "label": "مفعول به",
+                  "text": "الْأَصْنَامَ"
+                }
+              ]
+            },
+            {
+              "text": "وَ"
+            },
+            {
+              "children": [
+                {
+                  "label": "فعل",
+                  "text": "أَهَانَ"
+                },
+                {
+                  "label": "فاعل",
+                  "text": "هُوَ",
+                  "hidden": true
+                },
+                {
+                  "label": "مفعول به",
+                  "text": "الْآلِهَةَ"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Source draws the two clauses as blue / purple boxes; the joining وَ has no label."
+      ],
+      "status": "needs-review",
+      "rules": [
+        "verbal",
+        "inna"
+      ],
+      "level": 5
+    },
+    {
+      "id": "qasas1-ch1.6-10",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.6",
+        "line": "9",
+        "page": 12
+      },
+      "arabic": "رَأَى النَّاسُ أَنَّ النَّارَ لَا تَضُرُّ إِبْرَاهِيمَ",
+      "tree": [
+        {
+          "label": "فعل",
+          "text": "رَأَى"
+        },
+        {
+          "label": "فاعل",
+          "text": "النَّاسُ"
+        },
+        {
+          "label": "مفعول به",
+          "children": [
+            {
+              "label": "Inna sister",
+              "text": "أَنَّ"
+            },
+            {
+              "label": "اسم أنَّ",
+              "text": "النَّارَ"
+            },
+            {
+              "label": "خبر أنَّ",
+              "children": [
+                {
+                  "label": "فعل",
+                  "text": "لَا تَضُرُّ"
+                },
+                {
+                  "label": "فاعل",
+                  "text": "هِيَ",
+                  "hidden": true
+                },
+                {
+                  "label": "مفعول به",
+                  "text": "إِبْرَاهِيمَ"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "verbal",
+        "inna"
+      ],
+      "level": 5
+    },
+    {
+      "id": "qasas1-ch1.7-11",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.7",
+        "week": "5.3",
+        "line": "1",
+        "page": 13
+      },
+      "arabic": "وَ ذَاتَ لَيْلَةٍ رَأَى إِبْرَاهِيمُ كَوْكَبًا",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "مفعول فيه",
+          "children": [
+            {
+              "label": "مضاف",
+              "text": "ذَاتَ"
+            },
+            {
+              "label": "مضاف إليه",
+              "text": "لَيْلَةٍ"
+            }
+          ]
+        },
+        {
+          "label": "فعل",
+          "text": "رَأَى"
+        },
+        {
+          "label": "فاعل",
+          "text": "إِبْرَاهِيمُ"
+        },
+        {
+          "label": "مفعول به",
+          "text": "كَوْكَبًا"
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "phrases",
+        "verbal",
+        "zarf"
+      ],
+      "level": 13
+    },
+    {
+      "id": "qasas1-ch1.8-12",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.8",
+        "week": "5.4",
+        "line": "1",
+        "page": 14
+      },
+      "arabic": "وَ عَرَفَ إِبْرَاهِيمُ أَنَّ اللّٰهَ رَبُّهُ",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "فعل",
+          "text": "عَرَفَ"
+        },
+        {
+          "label": "فاعل",
+          "text": "إِبْرَاهِيمُ"
+        },
+        {
+          "label": "مفعول به",
+          "children": [
+            {
+              "label": "Inna sister",
+              "text": "أَنَّ"
+            },
+            {
+              "label": "اسم أنَّ",
+              "text": "اللّٰهَ"
+            },
+            {
+              "label": "خبر أنَّ",
+              "children": [
+                {
+                  "label": "مضاف",
+                  "text": "رَبُّ"
+                },
+                {
+                  "label": "مضاف إليه",
+                  "text": "هُ",
+                  "join": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "phrases",
+        "verbal",
+        "inna"
+      ],
+      "level": 5
+    },
+    {
+      "id": "qasas1-ch1.9-13",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.9",
+        "week": "6.1",
+        "line": "1",
+        "page": 15
+      },
+      "arabic": "وَ دَعَا إِبْرَاهِيمُ قَوْمَهُ إِلَى اللّٰهِ وَ مَنَعَهُمْ مِنْ عِبَادَةِ الْأَصْنَامِ",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "فعل",
+          "text": "دَعَا"
+        },
+        {
+          "label": "فاعل",
+          "text": "إِبْرَاهِيمُ"
+        },
+        {
+          "label": "مفعول به",
+          "children": [
+            {
+              "label": "مضاف",
+              "text": "قَوْمَ"
+            },
+            {
+              "label": "مضاف إليه",
+              "text": "هُ",
+              "join": true
+            }
+          ]
+        },
+        {
+          "label": "prepositional phrase",
+          "children": [
+            {
+              "label": "جار",
+              "text": "إِلَى"
+            },
+            {
+              "label": "مجرور",
+              "text": "اللّٰهِ"
+            }
+          ]
+        },
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "فعل",
+          "text": "مَنَعَ"
+        },
+        {
+          "label": "فاعل",
+          "text": "هُوَ",
+          "hidden": true
+        },
+        {
+          "label": "مفعول به",
+          "text": "هُمْ",
+          "join": true
+        },
+        {
+          "label": "prepositional phrase",
+          "children": [
+            {
+              "label": "جار",
+              "text": "مِنْ"
+            },
+            {
+              "label": "مجرور",
+              "children": [
+                {
+                  "label": "مضاف",
+                  "text": "عِبَادَةِ"
+                },
+                {
+                  "label": "مضاف إليه",
+                  "text": "الْأَصْنَامِ"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Two clauses (دَعَا… / مَنَعَ…) split by a thick vertical line in the source."
+      ],
+      "status": "needs-review",
+      "rules": [
+        "phrases",
+        "verbal",
+        "jarr"
+      ],
+      "level": 6
+    },
+    {
+      "id": "qasas1-ch1.9-14",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.9",
+        "line": "15",
+        "page": 16
+      },
+      "arabic": "وَ إِنَّ الْأَصْنَامَ لَا تَخْلُقُ وَ لَا تَهْدِي",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "inna",
+          "text": "إِنَّ"
+        },
+        {
+          "label": "اسم إنَّ",
+          "text": "الْأَصْنَامَ"
+        },
+        {
+          "label": "خبر إنَّ",
+          "text": "لَا تَخْلُقُ وَ لَا تَهْدِي"
+        }
+      ],
+      "notes": [
+        "Source label reads خبر أنَّ (likely a slip for خبر إنَّ); normalised here."
+      ],
+      "status": "needs-review",
+      "rules": [
+        "inna"
+      ],
+      "level": 5
+    },
+    {
+      "id": "qasas1-ch1.10-15",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.10",
+        "week": "6.3",
+        "line": "3",
+        "page": 17
+      },
+      "arabic": "وَ سَمِعَ الْمَلِكُ أَنَّ إِبْرَاهِيمَ يَسْجُدُ لِلَّهِ وَ لَا يَسْجُدُ لِأَحَدٍ",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "فعل",
+          "text": "سَمِعَ"
+        },
+        {
+          "label": "فاعل",
+          "text": "الْمَلِكُ"
+        },
+        {
+          "label": "مفعول به",
+          "children": [
+            {
+              "label": "Inna sister",
+              "text": "أَنَّ"
+            },
+            {
+              "label": "اسم أنَّ",
+              "text": "إِبْرَاهِيمَ"
+            },
+            {
+              "label": "خبر أنَّ",
+              "text": "يَسْجُدُ لِلَّهِ وَ لَا يَسْجُدُ لِأَحَدٍ"
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "verbal",
+        "inna"
+      ],
+      "level": 5
+    },
+    {
+      "id": "qasas1-ch1.10-16",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.10",
+        "line": "5",
+        "page": 17
+      },
+      "arabic": "وَ كَانَ إِبْرَاهِيمُ لَا يَخَافُ أَحَدًا إِلَّا اللّٰهَ",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "فعل ناقص",
+          "text": "كَانَ"
+        },
+        {
+          "label": "اسم كان",
+          "text": "إِبْرَاهِيمُ"
+        },
+        {
+          "label": "خبر كان",
+          "children": [
+            {
+              "label": "فعل",
+              "text": "لَا يَخَافُ"
+            },
+            {
+              "label": "فاعل",
+              "text": "هُوَ",
+              "hidden": true
+            },
+            {
+              "label": "مفعول به",
+              "children": [
+                {
+                  "label": "مستثنى منه (agent of exclusion)",
+                  "text": "أَحَدًا"
+                },
+                {
+                  "label": "حرف الإستثناء",
+                  "text": "إِلَّا"
+                },
+                {
+                  "label": "مستثنى (excluded one)",
+                  "text": "اللّٰهَ"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "verbal",
+        "kana",
+        "istithna"
+      ],
+      "level": 11
+    },
+    {
+      "id": "qasas1-ch1.10-17",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.10",
+        "line": "15",
+        "page": 18
+      },
+      "arabic": "وَ أَرَادَ إِبْرَاهِيمُ أَنْ يَفْهَمَ الْمَلِكُ",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "فعل",
+          "text": "أَرَادَ"
+        },
+        {
+          "label": "فاعل",
+          "text": "إِبْرَاهِيمُ"
+        },
+        {
+          "label": "مفعول به",
+          "children": [
+            {
+              "label": "converter",
+              "text": "أَنْ"
+            },
+            {
+              "label": "converted structure",
+              "children": [
+                {
+                  "label": "فعل",
+                  "text": "يَفْهَمَ"
+                },
+                {
+                  "label": "فاعل",
+                  "text": "الْمَلِكُ"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "verbal",
+        "inna"
+      ],
+      "level": 5
+    },
+    {
+      "id": "qasas1-ch1.11-18",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.11",
+        "week": "7.2",
+        "line": "2",
+        "page": 18
+      },
+      "arabic": "لِمَ تَعْبُدُ مَا لَا يَسْمَعُ وَ لَا يُبْصِرُ",
+      "tree": [
+        {
+          "label": "prepositional phrase (coming 1st)",
+          "text": "لِمَ"
+        },
+        {
+          "label": "فعل",
+          "text": "تَعْبُدُ"
+        },
+        {
+          "label": "فاعل",
+          "text": "أَنْتَ",
+          "hidden": true
+        },
+        {
+          "label": "مفعول به",
+          "children": [
+            {
+              "label": "اسم موصول",
+              "text": "مَا"
+            },
+            {
+              "label": "صلة",
+              "text": "لَا يَسْمَعُ وَ لَا يُبْصِرُ"
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "verbal",
+        "jarr",
+        "mawsul"
+      ],
+      "level": 10
+    },
+    {
+      "id": "qasas1-ch1.11-19",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.11",
+        "line": "10-11",
+        "page": 19
+      },
+      "arabic": "وَ أَرَادَ أَنْ يَذْهَبَ إِلَى بَلَدٍ آخَرَ وَ يَعْبُدَ رَبَّهُ وَ يَدْعُوَ النَّاسَ إِلَى اللّٰهِ",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "فعل",
+          "text": "أَرَادَ"
+        },
+        {
+          "label": "فاعل",
+          "text": "هُوَ",
+          "hidden": true
+        },
+        {
+          "label": "مفعول به",
+          "children": [
+            {
+              "label": "converter",
+              "text": "أَنْ"
+            },
+            {
+              "label": "converted structure",
+              "children": [
+                {
+                  "label": "معطوف عليه",
+                  "children": [
+                    {
+                      "label": "فعل",
+                      "text": "يَذْهَبَ"
+                    },
+                    {
+                      "label": "فاعل",
+                      "text": "هُوَ",
+                      "hidden": true
+                    },
+                    {
+                      "label": "prepositional phrase",
+                      "children": [
+                        {
+                          "label": "جار",
+                          "text": "إِلَى"
+                        },
+                        {
+                          "label": "مجرور",
+                          "children": [
+                            {
+                              "label": "موصوف",
+                              "text": "بَلَدٍ"
+                            },
+                            {
+                              "label": "صفة",
+                              "text": "آخَرَ"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "حرف العطف",
+                  "text": "وَ"
+                },
+                {
+                  "label": "معطوف 1",
+                  "children": [
+                    {
+                      "label": "فعل",
+                      "text": "يَعْبُدَ"
+                    },
+                    {
+                      "label": "فاعل",
+                      "text": "هُوَ",
+                      "hidden": true
+                    },
+                    {
+                      "label": "مفعول به",
+                      "children": [
+                        {
+                          "label": "مضاف",
+                          "text": "رَبَّ"
+                        },
+                        {
+                          "label": "مضاف إليه",
+                          "text": "هُ",
+                          "join": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "حرف العطف",
+                  "text": "وَ"
+                },
+                {
+                  "label": "معطوف 2",
+                  "children": [
+                    {
+                      "label": "فعل",
+                      "text": "يَدْعُوَ"
+                    },
+                    {
+                      "label": "فاعل",
+                      "text": "هُوَ",
+                      "hidden": true
+                    },
+                    {
+                      "label": "مفعول به",
+                      "text": "النَّاسَ"
+                    },
+                    {
+                      "label": "prepositional phrase",
+                      "children": [
+                        {
+                          "label": "جار",
+                          "text": "إِلَى"
+                        },
+                        {
+                          "label": "مجرور",
+                          "text": "اللّٰهِ"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "phrases",
+        "verbal",
+        "inna",
+        "jarr",
+        "atf"
+      ],
+      "level": 7
+    },
+    {
+      "id": "qasas1-ch1.12-20",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.12",
+        "week": "7.3",
+        "line": "7",
+        "page": 20
+      },
+      "arabic": "وَ كَانَتْ مَكَّةُ لَيْسَ فِيهَا عُشْبٌ وَ لَا شَجَرٌ",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "فعل ناقص",
+          "text": "كَانَتْ"
+        },
+        {
+          "label": "اسم كان",
+          "text": "مَكَّةُ"
+        },
+        {
+          "label": "خبر كان",
+          "children": [
+            {
+              "label": "فعل ناقص",
+              "text": "لَيْسَ"
+            },
+            {
+              "label": "خبر ليس",
+              "children": [
+                {
+                  "label": "جار",
+                  "text": "فِي"
+                },
+                {
+                  "label": "مجرور",
+                  "text": "هَا",
+                  "join": true
+                }
+              ]
+            },
+            {
+              "label": "اسم ليس",
+              "children": [
+                {
+                  "label": "معطوف عليه",
+                  "text": "عُشْبٌ"
+                },
+                {
+                  "label": "حرف العطف",
+                  "text": "وَ"
+                },
+                {
+                  "label": "زائدة (extra)",
+                  "text": "لَا"
+                },
+                {
+                  "label": "معطوف",
+                  "text": "شَجَرٌ"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "kana",
+        "jarr",
+        "atf",
+        "other"
+      ],
+      "level": 18
+    },
+    {
+      "id": "qasas1-ch1.12-21",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.12",
+        "line": "11",
+        "page": 20
+      },
+      "arabic": "وَ تَرَكَ إِبْرَاهِيمُ زَوْجَهُ هَاجَرَ وَ وَلَدَهُ إِسْمَاعِيلَ",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "فعل",
+          "text": "تَرَكَ"
+        },
+        {
+          "label": "فاعل",
+          "text": "إِبْرَاهِيمُ"
+        },
+        {
+          "label": "مفعول به",
+          "children": [
+            {
+              "label": "معطوف عليه",
+              "children": [
+                {
+                  "label": "مبدل منه",
+                  "children": [
+                    {
+                      "label": "مضاف",
+                      "text": "زَوْجَ"
+                    },
+                    {
+                      "label": "مضاف إليه",
+                      "text": "هُ",
+                      "join": true
+                    }
+                  ]
+                },
+                {
+                  "label": "بدل",
+                  "text": "هَاجَرَ"
+                }
+              ]
+            },
+            {
+              "label": "حرف العطف",
+              "text": "وَ"
+            },
+            {
+              "label": "معطوف",
+              "children": [
+                {
+                  "label": "مبدل منه",
+                  "children": [
+                    {
+                      "label": "مضاف",
+                      "text": "وَلَدَ"
+                    },
+                    {
+                      "label": "مضاف إليه",
+                      "text": "هُ",
+                      "join": true
+                    }
+                  ]
+                },
+                {
+                  "label": "بدل",
+                  "text": "إِسْمَاعِيلَ"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "phrases",
+        "verbal",
+        "atf",
+        "badal"
+      ],
+      "level": 12
+    },
+    {
+      "id": "qasas1-ch1.13-22",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.13",
+        "week": "7.4",
+        "line": "1",
+        "page": 20
+      },
+      "arabic": "وَ عَطِشَ إِسْمَاعِيلُ مَرَّةً وَ أَرَادَتْ أُمُّهُ أَنْ تَسْقِيَهُ مَاءً",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "فعل",
+          "text": "عَطِشَ"
+        },
+        {
+          "label": "فاعل",
+          "text": "إِسْمَاعِيلُ"
+        },
+        {
+          "label": "مفعول فيه",
+          "text": "مَرَّةً"
+        },
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "فعل",
+          "text": "أَرَادَتْ"
+        },
+        {
+          "label": "فاعل",
+          "children": [
+            {
+              "label": "مضاف",
+              "text": "أُمُّ"
+            },
+            {
+              "label": "مضاف إليه",
+              "text": "هُ",
+              "join": true
+            }
+          ]
+        },
+        {
+          "label": "مفعول به",
+          "children": [
+            {
+              "label": "converter",
+              "text": "أَنْ"
+            },
+            {
+              "label": "converted structure",
+              "children": [
+                {
+                  "label": "فعل",
+                  "text": "تَسْقِيَ"
+                },
+                {
+                  "label": "فاعل",
+                  "text": "هِيَ",
+                  "hidden": true
+                },
+                {
+                  "label": "مفعول به 1",
+                  "text": "هُ",
+                  "join": true
+                },
+                {
+                  "label": "مفعول به 2",
+                  "text": "مَاءً"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Two clauses split by a thick vertical line in the source."
+      ],
+      "status": "needs-review",
+      "rules": [
+        "phrases",
+        "verbal",
+        "inna",
+        "zarf"
+      ],
+      "level": 13
+    },
+    {
+      "id": "qasas1-ch1.13-23",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.13",
+        "line": "9-10",
+        "page": 21
+      },
+      "arabic": "وَ هٰذِهِ هِيَ الْبِئْرُ الَّتِي يَشْرَبُ مِنْهَا النَّاسُ وَ يَأْتُونَ بِمَاءِ زَمْزَمَ إِلَى بَلَدِهِمْ",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "مبتدأ",
+          "text": "هٰذِهِ"
+        },
+        {
+          "label": "خبر",
+          "children": [
+            {
+              "label": "مبتدأ",
+              "text": "هِيَ"
+            },
+            {
+              "label": "خبر",
+              "children": [
+                {
+                  "label": "موصوف",
+                  "text": "الْبِئْرُ"
+                },
+                {
+                  "label": "صفة",
+                  "children": [
+                    {
+                      "label": "اسم موصول",
+                      "text": "الَّتِي"
+                    },
+                    {
+                      "label": "صلة",
+                      "children": [
+                        {
+                          "label": "معطوف عليه",
+                          "children": [
+                            {
+                              "label": "فعل",
+                              "text": "يَشْرَبُ"
+                            },
+                            {
+                              "label": "prepositional phrase",
+                              "children": [
+                                {
+                                  "label": "جار",
+                                  "text": "مِنْ"
+                                },
+                                {
+                                  "label": "مجرور",
+                                  "text": "هَا",
+                                  "join": true
+                                }
+                              ]
+                            },
+                            {
+                              "label": "فاعل",
+                              "text": "النَّاسُ"
+                            }
+                          ]
+                        },
+                        {
+                          "label": "حرف العطف",
+                          "text": "وَ"
+                        },
+                        {
+                          "label": "معطوف",
+                          "children": [
+                            {
+                              "label": "فعل",
+                              "text": "يَأْتُ"
+                            },
+                            {
+                              "label": "فاعل",
+                              "text": "و",
+                              "join": true
+                            },
+                            {
+                              "text": "نَ",
+                              "join": true
+                            },
+                            {
+                              "label": "prepositional phrase 1",
+                              "children": [
+                                {
+                                  "label": "جار",
+                                  "text": "بِ"
+                                },
+                                {
+                                  "label": "مجرور",
+                                  "children": [
+                                    {
+                                      "label": "مضاف",
+                                      "text": "مَاءِ",
+                                      "join": true
+                                    },
+                                    {
+                                      "label": "مضاف إليه",
+                                      "text": "زَمْزَمَ"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "label": "prepositional phrase 2",
+                              "children": [
+                                {
+                                  "label": "جار",
+                                  "text": "إِلَى"
+                                },
+                                {
+                                  "label": "مجرور",
+                                  "children": [
+                                    {
+                                      "label": "مضاف",
+                                      "text": "بَلَدِ"
+                                    },
+                                    {
+                                      "label": "مضاف إليه",
+                                      "text": "هِمْ",
+                                      "join": true
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "nominal",
+        "phrases",
+        "verbal",
+        "jarr",
+        "atf",
+        "mawsul"
+      ],
+      "level": 10
+    },
+    {
+      "id": "qasas1-ch1.14-24",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.14",
+        "week": "8.2",
+        "line": "1",
+        "page": 21
+      },
+      "arabic": "وَ عَادَ إِبْرَاهِيمُ إِلَى مَكَّةَ بَعْدَ مُدَّةٍ",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "فعل",
+          "text": "عَادَ"
+        },
+        {
+          "label": "فاعل",
+          "text": "إِبْرَاهِيمُ"
+        },
+        {
+          "label": "prepositional phrase",
+          "children": [
+            {
+              "label": "جار",
+              "text": "إِلَى"
+            },
+            {
+              "label": "مجرور",
+              "text": "مَكَّةَ"
+            }
+          ]
+        },
+        {
+          "label": "مفعول فيه",
+          "children": [
+            {
+              "label": "مضاف",
+              "text": "بَعْدَ"
+            },
+            {
+              "label": "مضاف إليه",
+              "text": "مُدَّةٍ"
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "phrases",
+        "verbal",
+        "jarr",
+        "zarf"
+      ],
+      "level": 13
+    },
+    {
+      "id": "qasas1-ch1.14-25",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.14",
+        "line": "8-9",
+        "page": 22
+      },
+      "arabic": "فَأَرَادَ أَنْ يَفْعَلَ مَا أَمَرَهُ اللّٰهُ فِي الْمَنَامِ",
+      "tree": [
+        {
+          "text": "فَ"
+        },
+        {
+          "label": "فعل",
+          "text": "أَرَادَ",
+          "join": true
+        },
+        {
+          "label": "فاعل",
+          "text": "هُوَ",
+          "hidden": true
+        },
+        {
+          "label": "مفعول به",
+          "children": [
+            {
+              "label": "converter",
+              "text": "أَنْ"
+            },
+            {
+              "label": "converted structure",
+              "children": [
+                {
+                  "label": "فعل",
+                  "text": "يَفْعَلَ"
+                },
+                {
+                  "label": "فاعل",
+                  "text": "هُوَ",
+                  "hidden": true
+                },
+                {
+                  "label": "مفعول به",
+                  "children": [
+                    {
+                      "label": "اسم موصول",
+                      "text": "مَا"
+                    },
+                    {
+                      "label": "صلة",
+                      "children": [
+                        {
+                          "label": "فعل",
+                          "text": "أَمَرَ"
+                        },
+                        {
+                          "label": "مفعول به",
+                          "text": "هُ",
+                          "join": true
+                        },
+                        {
+                          "label": "فاعل",
+                          "text": "اللّٰهُ"
+                        },
+                        {
+                          "label": "prepositional phrase",
+                          "children": [
+                            {
+                              "label": "جار",
+                              "text": "فِي"
+                            },
+                            {
+                              "label": "مجرور",
+                              "text": "الْمَنَامِ"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "verbal",
+        "inna",
+        "jarr",
+        "mawsul"
+      ],
+      "level": 10
+    },
+    {
+      "id": "qasas1-ch1.15-26",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.15",
+        "week": "8.3",
+        "line": "1-2",
+        "page": 23
+      },
+      "arabic": "وَ ذَهَبَ إِبْرَاهِيمُ وَ عَادَ بَعْدَ ذٰلِكَ وَ أَرَادَ أَنْ يَبْنِيَ بَيْتًا لِلّٰهِ",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "فعل",
+          "text": "ذَهَبَ"
+        },
+        {
+          "label": "فاعل",
+          "text": "إِبْرَاهِيمُ"
+        },
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "فعل",
+          "text": "عَادَ"
+        },
+        {
+          "label": "فاعل",
+          "text": "هُوَ",
+          "hidden": true
+        },
+        {
+          "label": "مفعول فيه",
+          "children": [
+            {
+              "label": "مضاف",
+              "text": "بَعْدَ"
+            },
+            {
+              "label": "مضاف إليه",
+              "text": "ذٰلِكَ"
+            }
+          ]
+        },
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "فعل",
+          "text": "أَرَادَ"
+        },
+        {
+          "label": "فاعل",
+          "text": "هُوَ",
+          "hidden": true
+        },
+        {
+          "label": "مفعول به",
+          "children": [
+            {
+              "label": "converter",
+              "text": "أَنْ"
+            },
+            {
+              "label": "converted structure",
+              "children": [
+                {
+                  "label": "فعل",
+                  "text": "يَبْنِيَ"
+                },
+                {
+                  "label": "فاعل",
+                  "text": "هُوَ",
+                  "hidden": true
+                },
+                {
+                  "label": "مفعول به",
+                  "text": "بَيْتًا"
+                },
+                {
+                  "label": "متعلّق",
+                  "children": [
+                    {
+                      "label": "جار",
+                      "text": "لِ"
+                    },
+                    {
+                      "label": "مجرور",
+                      "text": "لّٰهِ",
+                      "join": true
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Three clauses separated by thick vertical lines in the source."
+      ],
+      "status": "needs-review",
+      "rules": [
+        "phrases",
+        "verbal",
+        "inna",
+        "jarr",
+        "zarf"
+      ],
+      "level": 13
+    },
+    {
+      "id": "qasas1-ch1.15-27",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.15",
+        "line": "2-3",
+        "page": 23
+      },
+      "arabic": "وَ مَا كَانَ بَيْتٌ لِلّٰهِ يَعْبُدُونَ فِيهِ اللّٰهَ",
+      "tree": [
+        {
+          "text": "وَ مَا"
+        },
+        {
+          "label": "فعل",
+          "text": "كَانَ"
+        },
+        {
+          "label": "فاعل",
+          "children": [
+            {
+              "label": "موصوف",
+              "text": "بَيْتٌ"
+            },
+            {
+              "label": "صفة 1",
+              "children": [
+                {
+                  "label": "جار",
+                  "text": "لِ"
+                },
+                {
+                  "label": "مجرور",
+                  "text": "لّٰهِ",
+                  "join": true
+                }
+              ]
+            },
+            {
+              "label": "صفة 2",
+              "children": [
+                {
+                  "label": "فعل",
+                  "text": "يَعْبُدُ"
+                },
+                {
+                  "label": "فاعل",
+                  "text": "و",
+                  "join": true
+                },
+                {
+                  "text": "نَ",
+                  "join": true
+                },
+                {
+                  "label": "متعلّق",
+                  "children": [
+                    {
+                      "label": "جار",
+                      "text": "فِي"
+                    },
+                    {
+                      "label": "مجرور",
+                      "text": "هِ",
+                      "join": true
+                    }
+                  ]
+                },
+                {
+                  "label": "مفعول به",
+                  "text": "اللّٰهَ"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "كَانَ is labelled plain فعل here (complete كان, \"there was no house…\")."
+      ],
+      "status": "needs-review",
+      "rules": [
+        "phrases",
+        "verbal",
+        "jarr"
+      ],
+      "level": 6
+    },
+    {
+      "id": "qasas1-ch1.15-28",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.15",
+        "line": "6",
+        "page": 24
+      },
+      "arabic": "وَ كَانَ إِبْرَاهِيمُ يَبْنِي الْكَعْبَةَ بِيَدِهِ",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "فعل ناقص",
+          "text": "كَانَ"
+        },
+        {
+          "label": "اسم كان",
+          "text": "إِبْرَاهِيمُ"
+        },
+        {
+          "label": "خبر كان",
+          "children": [
+            {
+              "label": "فعل",
+              "text": "يَبْنِي"
+            },
+            {
+              "label": "فاعل",
+              "text": "هُوَ",
+              "hidden": true
+            },
+            {
+              "label": "مفعول به",
+              "text": "الْكَعْبَةَ"
+            },
+            {
+              "label": "متعلّق",
+              "children": [
+                {
+                  "label": "جار",
+                  "text": "بِ"
+                },
+                {
+                  "label": "مجرور",
+                  "children": [
+                    {
+                      "label": "مضاف",
+                      "text": "يَدِ",
+                      "join": true
+                    },
+                    {
+                      "label": "مضاف إليه",
+                      "text": "هِ",
+                      "join": true
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "phrases",
+        "verbal",
+        "kana",
+        "jarr"
+      ],
+      "level": 6
+    },
+    {
+      "id": "qasas1-ch1.16-29",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.16",
+        "week": "8.4",
+        "line": "1",
+        "page": 25
+      },
+      "arabic": "وَ كَانَ لِإِبْرَاهِيمَ زَوْجٌ أُخْرَى اسْمُهَا سَارَةُ",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "فعل ناقص",
+          "text": "كَانَ"
+        },
+        {
+          "label": "خبر كان",
+          "children": [
+            {
+              "label": "جار",
+              "text": "لِ"
+            },
+            {
+              "label": "مجرور",
+              "text": "إِبْرَاهِيمَ",
+              "join": true
+            }
+          ]
+        },
+        {
+          "label": "اسم كان",
+          "children": [
+            {
+              "label": "موصوف",
+              "text": "زَوْجٌ"
+            },
+            {
+              "label": "صفة 1",
+              "text": "أُخْرَى"
+            },
+            {
+              "label": "صفة 2",
+              "children": [
+                {
+                  "label": "مبتدأ",
+                  "children": [
+                    {
+                      "label": "مضاف",
+                      "text": "اسْمُ"
+                    },
+                    {
+                      "label": "مضاف إليه",
+                      "text": "هَا",
+                      "join": true
+                    }
+                  ]
+                },
+                {
+                  "label": "خبر",
+                  "text": "سَارَةُ"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "nominal",
+        "phrases",
+        "kana",
+        "jarr"
+      ],
+      "level": 6
+    },
+    {
+      "id": "qasas1-ch1.16-30",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.16",
+        "line": "2",
+        "page": 25
+      },
+      "arabic": "وَ كَانَ لِإِبْرَاهِيمَ وَلَدٌ آخَرُ مِنْ سَارَةَ اسْمُهُ إِسْحَاقُ",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "فعل ناقص",
+          "text": "كَانَ"
+        },
+        {
+          "label": "خبر كان",
+          "children": [
+            {
+              "label": "جار",
+              "text": "لِ"
+            },
+            {
+              "label": "مجرور",
+              "text": "إِبْرَاهِيمَ",
+              "join": true
+            }
+          ]
+        },
+        {
+          "label": "اسم كان",
+          "children": [
+            {
+              "label": "موصوف",
+              "text": "وَلَدٌ"
+            },
+            {
+              "label": "صفة 1",
+              "text": "آخَرُ"
+            },
+            {
+              "label": "صفة 2",
+              "children": [
+                {
+                  "label": "جار",
+                  "text": "مِنْ"
+                },
+                {
+                  "label": "مجرور",
+                  "text": "سَارَةَ"
+                }
+              ]
+            },
+            {
+              "label": "صفة 3",
+              "children": [
+                {
+                  "label": "مبتدأ",
+                  "children": [
+                    {
+                      "label": "مضاف",
+                      "text": "اسْمُ"
+                    },
+                    {
+                      "label": "مضاف إليه",
+                      "text": "هُ",
+                      "join": true
+                    }
+                  ]
+                },
+                {
+                  "label": "خبر",
+                  "text": "إِسْحَاقُ"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "nominal",
+        "phrases",
+        "kana",
+        "jarr"
+      ],
+      "level": 6
+    },
+    {
+      "id": "qasas1-ch1.16-31",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.16",
+        "line": "6-7",
+        "page": 25
+      },
+      "arabic": "وَ هٰذَا الْمَسْجِدُ الَّذِي بَنَاهُ إِسْحَاقُ فِي الشَّامِ هُوَ بَيْتُ الْمَقْدِسِ",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "مبتدأ",
+          "children": [
+            {
+              "label": "اسم إشارة",
+              "text": "هٰذَا"
+            },
+            {
+              "label": "مشارٌ إليه",
+              "children": [
+                {
+                  "label": "موصوف",
+                  "text": "الْمَسْجِدُ"
+                },
+                {
+                  "label": "صفة",
+                  "children": [
+                    {
+                      "label": "اسم موصول",
+                      "text": "الَّذِي"
+                    },
+                    {
+                      "label": "صلة",
+                      "children": [
+                        {
+                          "label": "فعل",
+                          "text": "بَنَا"
+                        },
+                        {
+                          "label": "مفعول به",
+                          "text": "هُ",
+                          "join": true
+                        },
+                        {
+                          "label": "فاعل",
+                          "text": "إِسْحَاقُ"
+                        },
+                        {
+                          "label": "متعلّق",
+                          "children": [
+                            {
+                              "label": "جار",
+                              "text": "فِي"
+                            },
+                            {
+                              "label": "مجرور",
+                              "text": "الشَّامِ"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "خبر",
+          "children": [
+            {
+              "label": "مبتدأ",
+              "text": "هُوَ"
+            },
+            {
+              "label": "خبر",
+              "children": [
+                {
+                  "label": "مضاف",
+                  "text": "بَيْتُ"
+                },
+                {
+                  "label": "مضاف إليه",
+                  "text": "الْمَقْدِسِ"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "nominal",
+        "phrases",
+        "verbal",
+        "jarr",
+        "mawsul"
+      ],
+      "level": 10
+    },
+    {
+      "id": "qasas1-ch1.16-32",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.16",
+        "line": "8",
+        "page": 25
+      },
+      "arabic": "وَ هُوَ الْمَسْجِدُ الْأَقْصَى الَّذِي بَارَكَ اللّٰهُ حَوْلَهُ",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "مبتدأ",
+          "text": "هُوَ"
+        },
+        {
+          "label": "خبر",
+          "children": [
+            {
+              "label": "موصوف",
+              "text": "الْمَسْجِدُ"
+            },
+            {
+              "label": "صفة 1",
+              "text": "الْأَقْصَى"
+            },
+            {
+              "label": "صفة 2",
+              "children": [
+                {
+                  "label": "اسم موصول",
+                  "text": "الَّذِي"
+                },
+                {
+                  "label": "صلة",
+                  "children": [
+                    {
+                      "label": "فعل",
+                      "text": "بَارَكَ"
+                    },
+                    {
+                      "label": "فاعل",
+                      "text": "اللّٰهُ"
+                    },
+                    {
+                      "label": "مفعول فيه",
+                      "children": [
+                        {
+                          "label": "مضاف",
+                          "text": "حَوْلَ"
+                        },
+                        {
+                          "label": "مضاف إليه",
+                          "text": "هُ",
+                          "join": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "nominal",
+        "phrases",
+        "verbal",
+        "mawsul",
+        "zarf"
+      ],
+      "level": 13
+    },
+    {
+      "id": "qasas1-ch1.16-33",
+      "ref": {
+        "work": "Qasas 1",
+        "chapter": "1.16",
+        "line": "11",
+        "page": 25
+      },
+      "arabic": "وَ كَانَ لِإِسْحَاقَ وَلَدٌ اسْمُهُ يَعْقُوبُ",
+      "tree": [
+        {
+          "text": "وَ"
+        },
+        {
+          "label": "فعل ناقص",
+          "text": "كَانَ"
+        },
+        {
+          "label": "خبر كان",
+          "children": [
+            {
+              "label": "جار",
+              "text": "لِ"
+            },
+            {
+              "label": "مجرور",
+              "text": "إِسْحَاقَ",
+              "join": true
+            }
+          ]
+        },
+        {
+          "label": "اسم كان",
+          "children": [
+            {
+              "label": "موصوف",
+              "text": "وَلَدٌ"
+            },
+            {
+              "label": "صفة",
+              "children": [
+                {
+                  "label": "مبتدأ",
+                  "children": [
+                    {
+                      "label": "مضاف",
+                      "text": "اسْمُ"
+                    },
+                    {
+                      "label": "مضاف إليه",
+                      "text": "هُ",
+                      "join": true
+                    }
+                  ]
+                },
+                {
+                  "label": "خبر",
+                  "text": "يَعْقُوبُ"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "needs-review",
+      "rules": [
+        "nominal",
+        "phrases",
+        "kana",
+        "jarr"
+      ],
+      "level": 6
+    }
+  ]
+}

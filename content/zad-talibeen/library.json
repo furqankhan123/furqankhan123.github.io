@@ -1,0 +1,30 @@
+{
+  "title": "Zad ut-Talibeen",
+  "keySets": [
+    {
+      "id": "rozat",
+      "file": "rozat-keys.json"
+    },
+    {
+      "id": "zad-decks",
+      "file": "zad-decks.json"
+    },
+    {
+      "id": "derived",
+      "file": "derived-keys.json",
+      "derived": true
+    }
+  ],
+  "passages": [
+    {
+      "id": "zad",
+      "file": "zad.json",
+      "source": "zad.source.txt",
+      "title": "زاد الطالبين",
+      "keys": [
+        "rozat",
+        "zad-decks"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "pairs": [
+    {
+      "collection": "solving-tarkeeb",
+      "candidate": "generated-solving",
+      "reference": "book-keys",
+      "draft": true,
+      "sentences": 162,
+      "textDiffers": 0,
+      "candidateBoxes": 3309,
+      "referenceBoxes": 3348,
+      "matched": 2908,
+      "precision": 87.9,
+      "recall": 86.9
+    }
+  ],
+  "rules": {
+    "nominal": {
+      "examples": 504,
+      "agreed": 450,
+      "pct": 89.3
+    },
+    "phrases": {
+      "examples": 549,
+      "agreed": 503,
+      "pct": 91.6
+    },
+    "verbal": {
+      "examples": 759,
+      "agreed": 672,
+      "pct": 88.5
+    },
+    "kana": {
+      "examples": 45,
+      "agreed": 35,
+      "pct": 77.8
+    },
+    "inna": {
+      "examples": 29,
+      "agreed": 26,
+      "pct": 89.7
+    },
+    "jarr": {
+      "examples": 614,
+      "agreed": 556,
+      "pct": 90.6
+    },
+    "atf": {
+      "examples": 269,
+      "agreed": 210,
+      "pct": 78.1
+    },
+    "insha": {
+      "examples": 111,
+      "agreed": 85,
+      "pct": 76.6
+    },
+    "qawl": {
+      "examples": 11,
+      "agreed": 11,
+      "pct": 100
+    },
+    "mawsul": {
+      "examples": 133,
+      "agreed": 129,
+      "pct": 97
+    },
+    "istithna": {
+      "examples": 7,
+      "agreed": 7,
+      "pct": 100
+    },
+    "zarf": {
+      "examples": 31,
+      "agreed": 19,
+      "pct": 61.3
+    },
+    "hal": {
+      "examples": 29,
+      "agreed": 13,
+      "pct": 44.8
+    },
+    "shibh-fil": {
+      "examples": 23,
+      "agreed": 11,
+      "pct": 47.8
+    },
+    "shart": {
+      "examples": 183,
+      "agreed": 172,
+      "pct": 94
+    },
+    "la-jins": {
+      "examples": 12,
+      "agreed": 1,
+      "pct": 8.3
+    },
+    "other": {
+      "examples": 39,
+      "agreed": 8,
+      "pct": 20.5
+    }
+  }
+}

@@ -1,0 +1,3524 @@
+{
+  "id": "qisas-nabiyyeen/ibrahim",
+  "collection": "qisas-nabiyyeen",
+  "title": "قصّة سيّدنا إبراهيم – من كسر الأصنام",
+  "source": "Qisas Story 1 Sayyiduna Ibrahim (AS).pdf",
+  "keyFiles": [
+    "qasas1-ibrahim.json",
+    "aseel-ibrahim.json",
+    "generated-ibrahim.json",
+    "lectures.json"
+  ],
+  "sections": [
+    {
+      "chapter": "1.1",
+      "title": "بائع الأصنام",
+      "sentences": [
+        {
+          "text": "قبل أيام كثيرة جدّا.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.1-01",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.1-01",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.1-01",
+          "display": "قَبْلَ أَيَّامٍ كَثِيرَةٍ جِدًّا."
+        },
+        {
+          "text": "كان في قرية رجل مشهور جدّا.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.1-02",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.1-02",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.1-02",
+          "display": "كَانَ فِي قَرْيَةٍ رَجُلٌ مَشْهُورٌ جِدًّا."
+        },
+        {
+          "text": "وكان اسم هذا الرجل آزر.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.1-03",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.1-03",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.1-01",
+              "set": "qasas1-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "aseel-ibrahim-04",
+              "set": "aseel-ibrahim",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.1-03",
+          "display": "وَكَانَ اسْمُ هَذَا الرَّجُلِ آزَرَ."
+        },
+        {
+          "text": "وكان آزر يبيع الأصنام.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.1-04",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.1-04",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.1-02",
+              "set": "qasas1-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "aseel-ibrahim-01",
+              "set": "aseel-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "aseel-ibrahim-05",
+              "set": "aseel-ibrahim",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.1-04",
+          "display": "وَكَانَ آزَرُ يَبِيعُ الْأَصْنَامَ."
+        },
+        {
+          "text": "وكان في هذه القرية بيت كبير جدّا.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.1-05",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.1-05",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "aseel-ibrahim-06",
+              "set": "aseel-ibrahim",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.1-05",
+          "display": "وَكَانَ فِي هَذِهِ الْقَرْيَةِ بَيْتٌ كَبِيرٌ جِدًّا."
+        },
+        {
+          "text": "وكان في هذا البيت أصنام كثيرة جدّا.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.1-06",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.1-06",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.1-06",
+          "display": "وَكَانَ فِي هَذَا الْبَيْتِ أَصْنَامٌ كَثِيرَةٌ جِدًّا."
+        },
+        {
+          "text": "وكان النّاس يسجدون لهذه الأصنام.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.1-07",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.1-07",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "aseel-ibrahim-07",
+              "set": "aseel-ibrahim",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.1-07",
+          "display": "وَكَانَ النَّاسُ يَسْجُدُونَ لِهَذِهِ الْأَصْنَامِ."
+        },
+        {
+          "text": "وكان آزر يسجد لهذه الأصنام.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.1-08",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.1-08",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "aseel-ibrahim-08",
+              "set": "aseel-ibrahim",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.1-08",
+          "display": "وَكَانَ آزَرُ يَسْجُدُ لِهَذِهِ الْأَصْنَامِ."
+        },
+        {
+          "text": "وكان آزر يعبد هذه الأصنام.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.1-09",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.1-09",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "aseel-ibrahim-09",
+              "set": "aseel-ibrahim",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.1-09",
+          "display": "وَكَانَ آزَرُ يَعْبُدُ هَذِهِ الْأَصْنَامَ."
+        }
+      ]
+    },
+    {
+      "chapter": "1.2",
+      "title": "ولد آزر",
+      "sentences": [
+        {
+          "text": "وكان آزر له ولد رشيد جدّا.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.2-01",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.2-01",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.2-01",
+          "display": "وَكَانَ آزَرُ لَهُ وَلَدٌ رَشِيدٌ جِدًّا."
+        },
+        {
+          "text": "وكان اسم هذا الولد إبراهيم.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.2-02",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.2-02",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "aseel-ibrahim-10",
+              "set": "aseel-ibrahim",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.2-02",
+          "display": "وَكَانَ اسْمُ هَذَا الْوَلَدِ إِبْرَاهِيمَ."
+        },
+        {
+          "text": "وكان إبراهيم يرى النّاس يسجدون للأصنام ويرى النّاس يعبدون الأصنام.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.2-03",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.2-03",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "aseel-ibrahim-11",
+              "set": "aseel-ibrahim",
+              "match": "clause"
+            }
+          ],
+          "id": "ibrahim-1.2-03",
+          "display": "وَكَانَ إِبْرَاهِيمُ يَرَى النَّاسَ يَسْجُدُونَ لِلْأَصْنَامِ وَيَرَى النَّاسَ يَعْبُدُونَ الْأَصْنَامَ."
+        },
+        {
+          "text": "وكان إبراهيم يعرف أنّ الأصنام حجارة.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.2-04",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.2-04",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.2-03",
+              "set": "qasas1-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "aseel-ibrahim-12",
+              "set": "aseel-ibrahim",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.2-04",
+          "display": "وَكَانَ إِبْرَاهِيمُ يَعْرِفُ أَنَّ الْأَصْنَامَ حِجَارَةٌ."
+        },
+        {
+          "text": "وكان يعرف أنّ الأصنام لا تتكلّم ولا تسمع.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.2-05",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.2-05",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "aseel-ibrahim-13",
+              "set": "aseel-ibrahim",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.2-05",
+          "display": "وَكَانَ يَعْرِفُ أَنَّ الْأَصْنَامَ لَا تَتَكَلَّمُ وَلَا تَسْمَعُ."
+        },
+        {
+          "text": "وكان يعرف أنّ الأصنام لا تضرّ ولا تنفع.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.2-06",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.2-06",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.2-06",
+          "display": "وَكَانَ يَعْرِفُ أَنَّ الْأَصْنَامَ لَا تَضُرُّ وَلَا تَنْفَعُ."
+        },
+        {
+          "text": "وكان يرى أنّ الذّباب يجلس على الأصنام فلا تدفع.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.2-07",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.2-07",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.2-07",
+          "display": "وَكَانَ يَرَى أَنَّ الذُّبَابَ يَجْلِسُ عَلَى الْأَصْنَامِ فَلَا تَدْفَعُ."
+        },
+        {
+          "text": "وكان يرى الفأر يأكل طعام الأصنام فلا تمنع.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.2-08",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.2-08",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.2-08",
+          "display": "وَكَانَ يَرَى الْفَأْرَ يَأْكُلُ طَعَامَ الْأَصْنَامِ فَلَا تَمْنَعُ."
+        },
+        {
+          "text": "وكان إبراهيم يقول في نفسه: لماذا يسجد النّاس للأصنام.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.2-09",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.2-09",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.2-09",
+          "display": "وَكَانَ إِبْرَاهِيمُ يَقُولُ فِي نَفْسِهِ: لِمَاذَا يَسْجُدُ النَّاسُ لِلْأَصْنَامِ."
+        },
+        {
+          "text": "وكان إبراهيم يسأل نفسه: لماذا يسأل النّاس الأصنام.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.2-10",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.2-10",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.2-10",
+          "display": "وَكَانَ إِبْرَاهِيمُ يَسْأَلُ نَفْسَهُ: لِمَاذَا يَسْأَلُ النَّاسُ الْأَصْنَامَ."
+        }
+      ]
+    },
+    {
+      "chapter": "1.3",
+      "title": "نصيحة إبراهيم",
+      "sentences": [
+        {
+          "text": "وكان إبراهيم يقول لوالده:",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.3-01",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.3-01",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.3-01",
+          "display": "وَكَانَ إِبْرَاهِيمُ يَقُولُ لِوَالِدِهِ:"
+        },
+        {
+          "text": "يا أبي لماذا تعبد هذه الأصنام؟",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.3-02",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.3-02",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.3-02",
+          "display": "يَا أَبِي لِمَاذَا تَعْبُدُ هَذِهِ الْأَصْنَامَ؟"
+        },
+        {
+          "text": "ويا أبي لماذا تسجد لهذه الأصنام؟",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.3-03",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.3-03",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.3-03",
+          "display": "وَيَا أَبِي لِمَاذَا تَسْجُدُ لِهَذِهِ الْأَصْنَامِ؟"
+        },
+        {
+          "text": "ويا أبي لماذا تسأل هذه الأصنام؟",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.3-04",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.3-04",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.3-04",
+          "display": "وَيَا أَبِي لِمَاذَا تَسْأَلُ هَذِهِ الْأَصْنَامَ؟"
+        },
+        {
+          "text": "إنّ هذه الأصنام لا تتكلم ولا تسمع!",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.3-05",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.3-05",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.3-04",
+              "set": "qasas1-ibrahim",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.3-05",
+          "display": "إِنَّ هَذِهِ الْأَصْنَامَ لَا تَتَكَلَّمُ وَلَا تَسْمَعُ!"
+        },
+        {
+          "text": "وإنّ هذه الأصنام لا تضر ولا تنفع.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.3-06",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.3-06",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.3-06",
+          "display": "وَإِنَّ هَذِهِ الْأَصْنَامَ لَا تَضُرُّ وَلَا تَنْفَعُ."
+        },
+        {
+          "text": "ولأيّ شيء تضع لها الطّعام والشّراب.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.3-07",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.3-07",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.3-07",
+          "display": "وَلِأَيِّ شَيْءٍ تَضَعُ لَهَا الطَّعَامَ وَالشَّرَابَ."
+        },
+        {
+          "text": "وإنّ هذه الأصنام يا أبي لا تأكل ولا تشرب.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.3-08",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.3-08",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.3-08",
+          "display": "وَإِنَّ هَذِهِ الْأَصْنَامَ يَا أَبِي لَا تَأْكُلُ وَلَا تَشْرَبُ."
+        },
+        {
+          "text": "وكان آزر يغضب ولا يفهم.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.3-09",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.3-09",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.3-09",
+          "display": "وَكَانَ آزَرُ يَغْضَبُ وَلَا يَفْهَمُ."
+        },
+        {
+          "text": "وكان إبراهيم ينصح لقومه وكان النّاس يغضبون ولا يفهمون.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.3-10",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.3-10",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.3-10",
+          "display": "وَكَانَ إِبْرَاهِيمُ يَنْصَحُ لِقَوْمِهِ وَكَانَ النَّاسُ يَغْضَبُونَ وَلَا يَفْهَمُونَ."
+        },
+        {
+          "text": "قال إبراهيم أنا أكسر الأصنام إذا ذهب النّاس وحينئذٍ يفهم النّاس.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.3-11",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.3-11",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "aseel-ibrahim-14",
+              "set": "aseel-ibrahim",
+              "match": "clause"
+            }
+          ],
+          "id": "ibrahim-1.3-11",
+          "display": "قَالَ إِبْرَاهِيمُ أَنَا أَكْسِرُ الْأَصْنَامَ إِذَا ذَهَبَ النَّاسُ وَحِينَئِذٍ يَفْهَمُ النَّاسُ."
+        }
+      ]
+    },
+    {
+      "chapter": "1.4",
+      "title": "إبراهيم يكسر الأصنام",
+      "sentences": [
+        {
+          "text": "وجاء يوم عيد ففرح النّاس.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.4-01",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.4-01",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.4-01",
+          "display": "وَجَاءَ يَوْمُ عِيدٍ فَفَرِحَ النَّاسُ."
+        },
+        {
+          "text": "وخرج النّاس للعيد وخرج الأطفال.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.4-02",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.4-02",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.4-02",
+          "display": "وَخَرَجَ النَّاسُ لِلْعِيدِ وَخَرَجَ الْأَطْفَالُ."
+        },
+        {
+          "text": "وخرج والد إبراهيم وقال لإبراهيم: إلّا تخرج معنا؟",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.4-03",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.4-03",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.4-03",
+          "display": "وَخَرَجَ وَالِدُ إِبْرَاهِيمَ وَقَالَ لِإِبْرَاهِيمَ: إِلَّا تَخْرُجُ مَعَنَا؟"
+        },
+        {
+          "text": "قال إبراهيم: أنا سقيم.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.4-04",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.4-04",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.4-05",
+              "set": "qasas1-ibrahim",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.4-04",
+          "display": "قَالَ إِبْرَاهِيمُ: أَنَا سَقِيمٌ."
+        },
+        {
+          "text": "وذهب النّاس وبقي إبراهيم في البيت.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.4-05",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.4-05",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.4-05",
+          "display": "وَذَهَبَ النَّاسُ وَبَقِيَ إِبْرَاهِيمُ فِي الْبَيْتِ."
+        },
+        {
+          "text": "وجاء إبراهيم إلى الأصنام وقال للأصنام: إلّا تتكلمون؟",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.4-06",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.4-06",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.4-06",
+          "display": "وَجَاءَ إِبْرَاهِيمُ إِلَى الْأَصْنَامِ وَقَالَ لِلْأَصْنَامِ: إِلَّا تَتَكَلَّمُونَ؟"
+        },
+        {
+          "text": "إلّا تسمعون؟",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.4-07",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.4-07",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.4-07",
+          "display": "إِلَّا تَسْمَعُونَ؟"
+        },
+        {
+          "text": "هذا طعام وشراب!",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.4-08",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.4-08",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.4-08",
+          "display": "هَذَا طَعَامٌ وَشَرَابٌ!"
+        },
+        {
+          "text": "إلّا تأكلون؟",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.4-09",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.4-09",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.4-09",
+          "display": "إِلَّا تَأْكُلُونَ؟"
+        },
+        {
+          "text": "إلّا تشربون؟",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.4-10",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.4-10",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.4-10",
+          "display": "إِلَّا تَشْرَبُونَ؟"
+        },
+        {
+          "text": "وسكتت الأصنام لأنّها حجارة لا تنطق.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.4-11",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.4-11",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.4-06",
+              "set": "qasas1-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "aseel-ibrahim-16",
+              "set": "aseel-ibrahim",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.4-11",
+          "display": "وَسَكَتَتِ الْأَصْنَامُ لِأَنَّهَا حِجَارَةٌ لَا تَنْطِقُ."
+        },
+        {
+          "text": "قال إبراهيم: ﴿مَا لَكُمْ لَا تَنْطِقُونَ﴾",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.4-12",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.4-12",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "aseel-ibrahim-15",
+              "set": "aseel-ibrahim",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.4-12",
+          "display": "قَالَ إِبْرَاهِيمُ: ﴿مَا لَكُمْ لَا تَنْطِقُونَ﴾"
+        },
+        {
+          "text": "وسكتت الأصنام وما نطقت.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.4-13",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.4-13",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.4-13",
+          "display": "وَسَكَتَتِ الْأَصْنَامُ وَمَا نَطَقَتْ."
+        },
+        {
+          "text": "حينئذ غضب إبراهيم وأخذ الفأس.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.4-14",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.4-14",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.4-14",
+          "display": "حِينَئِذٍ غَضِبَ إِبْرَاهِيمُ وَأَخَذَ الْفَأْسَ."
+        },
+        {
+          "text": "وضرب إبراهيم الأصنام وكسر الأصنام.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.4-15",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.4-15",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.4-15",
+          "display": "وَضَرَبَ إِبْرَاهِيمُ الْأَصْنَامَ وَكَسَرَ الْأَصْنَامَ."
+        },
+        {
+          "text": "وترك إبراهيم الصّنم الأكبر وعلّق الفأس في عنقه.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.4-16",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.4-16",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.4-16",
+          "display": "وَتَرَكَ إِبْرَاهِيمُ الصَّنَمَ الْأَكْبَرَ وَعَلَّقَ الْفَأْسَ فِي عُنُقِهِ."
+        }
+      ]
+    },
+    {
+      "chapter": "1.5",
+      "title": "من فعل هذا؟",
+      "sentences": [
+        {
+          "text": "ورجع النّاس ودخلوا في بيت الأصنام.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.5-01",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.5-01",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.5-01",
+          "display": "وَرَجَعَ النَّاسُ وَدَخَلُوا فِي بَيْتِ الْأَصْنَامِ."
+        },
+        {
+          "text": "وأراد النّاس أن يسجدوا للأصنام لأنّه يوم عيد.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.5-02",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.5-02",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.5-07",
+              "set": "qasas1-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "aseel-ibrahim-17",
+              "set": "aseel-ibrahim",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.5-02",
+          "display": "وَأَرَادَ النَّاسُ أَنْ يَسْجُدُوا لِلْأَصْنَامِ لِأَنَّهُ يَوْمُ عِيدٍ."
+        },
+        {
+          "text": "ولكن تعجّب النّاس ودُهشوا.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.5-03",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.5-03",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.5-03",
+          "display": "وَلَكِنْ تَعَجَّبَ النَّاسُ وَدَهِشُوا."
+        },
+        {
+          "text": "وتأسّف النّاس وغضبوا.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.5-04",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.5-04",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.5-04",
+          "display": "وَتَأَسَّفَ النَّاسُ وَغَضِبُوا."
+        },
+        {
+          "text": "﴿قَالُوا مَنْ فَعَلَ هَذَا بِآلِهَتِنَا﴾",
+          "quran": "الأنبياء:59",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.5-05",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.5-05",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.5-05"
+        },
+        {
+          "text": "﴿قَالُوا سَمِعْنَا فَتًى يَذْكُرُهُمْ يُقَالُ لَهُ إِبْرَاهِيمُ﴾",
+          "quran": "الأنبياء:60",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.5-06",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.5-06",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "aseel-ibrahim-18",
+              "set": "aseel-ibrahim",
+              "match": "clause"
+            }
+          ],
+          "id": "ibrahim-1.5-06"
+        },
+        {
+          "text": "﴿قَالُوا أَأَنْتَ فَعَلْتَ هَذَا بِآلِهَتِنَا يَا إِبْرَاهِيمُ﴾",
+          "quran": "الأنبياء:62",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.5-07",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.5-07",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.5-07"
+        },
+        {
+          "text": "﴿قَالَ بَلْ فَعَلَهُ كَبِيرُهُمْ هَذَا فَاسْأَلُوهُمْ إِنْ كَانُوا يَنْطِقُونَ﴾",
+          "quran": "الأنبياء:63",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.5-08",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.5-08",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "aseel-ibrahim-19",
+              "set": "aseel-ibrahim",
+              "match": "clause"
+            }
+          ],
+          "id": "ibrahim-1.5-08"
+        },
+        {
+          "text": "وكان النّاس يعرفون أنّ الأصنام حجارة.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.5-09",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.5-09",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.5-08",
+              "set": "qasas1-ibrahim",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.5-09",
+          "display": "وَكَانَ النَّاسُ يَعْرِفُونَ أَنَّ الْأَصْنَامَ حِجَارَةٌ."
+        },
+        {
+          "text": "وكانوا يعرفون أنّ الحجارة لا تسمع ولا تنطق.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.5-10",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.5-10",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.5-10",
+          "display": "وَكَانُوا يَعْرِفُونَ أَنَّ الْحِجَارَةَ لَا تَسْمَعُ وَلَا تَنْطِقُ."
+        },
+        {
+          "text": "وكانوا يعرفون أن الصّنم الأكبر أيضا حجر وأنّ الصّنم الأكبر لا يقدر أن يمشي ويتحرّك وأنّ الصّنم الأكبر لا يقدر أن يكسر الأصنام.",
+          "keys": [
+            {
+              "id": "aseel-ibrahim-20",
+              "set": "aseel-ibrahim",
+              "match": "variant"
+            },
+            {
+              "id": "gen-ibrahim-1.5-11",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.5-11",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.5-11",
+          "display": "وَكَانُوا يَعْرِفُونَ أَنَّ الصَّنَمَ الْأَكْبَرَ أَيْضًا حَجَرٌ وَأَنَّ الصَّنَمَ الْأَكْبَرَ لَا يَقْدِرُ أَنْ يَمْشِيَ وَيَتَحَرَّكَ وَأَنَّ الصَّنَمَ الْأَكْبَرَ لَا يَقْدِرُ أَنْ يَكْسِرَ الْأَصْنَامَ."
+        },
+        {
+          "text": "فقالوا لإبراهيم: أنت تعلم أنّ الأصنام لا تنطق.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.5-12",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.5-12",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.5-12",
+          "display": "فَقَالُوا لِإِبْرَاهِيمَ: أَنْتَ تَعْلَمُ أَنَّ الْأَصْنَامَ لَا تَنْطِقُ."
+        },
+        {
+          "text": "قال إبراهيم: فكيف تعبدون الأصنام وإنّها لا تضرّ ولا تنفع؟",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.5-13",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.5-13",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.5-13",
+          "display": "قَالَ إِبْرَاهِيمُ: فَكَيْفَ تَعْبُدُونَ الْأَصْنَامَ وَإِنَّهَا لَا تَضُرُّ وَلَا تَنْفَعُ؟"
+        },
+        {
+          "text": "وكيف تسألون الأصنام وإنّها لا تنطق ولا تسمع؟",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.5-14",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.5-14",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.5-14",
+          "display": "وَكَيْفَ تَسْأَلُونَ الْأَصْنَامَ وَإِنَّهَا لَا تَنْطِقُ وَلَا تَسْمَعُ؟"
+        },
+        {
+          "text": "إلّا تفهمون شيئًا؟",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.5-15",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.5-15",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.5-15",
+          "display": "أَلَّا تَفْهَمُونَ شَيْئًا؟"
+        },
+        {
+          "text": "أفلا تعقلون؟",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.5-16",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.5-16",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.5-16",
+          "display": "أَفَلَا تَعْقِلُونَ؟"
+        },
+        {
+          "text": "وسكت النّاس وخجلوا.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.5-17",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.5-17",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.5-17",
+          "display": "وَسَكَتَ النَّاسُ وَخَجِلُوا."
+        }
+      ]
+    },
+    {
+      "chapter": "1.6",
+      "title": "نار باردة",
+      "sentences": [
+        {
+          "text": "اجتمع النّاس وقالوا: ماذا نفعل؟",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.6-01",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.6-01",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "aseel-ibrahim-22",
+              "set": "aseel-ibrahim",
+              "match": "clause"
+            }
+          ],
+          "id": "ibrahim-1.6-01",
+          "display": "اجْتَمَعَ النَّاسُ وَقَالُوا: مَاذَا نَفْعَلُ؟"
+        },
+        {
+          "text": "إنّ إبراهيم كسر الأصنام وأهان الآلهة!",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.6-02",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.6-02",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.6-09",
+              "set": "qasas1-ibrahim",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.6-02",
+          "display": "إِنَّ إِبْرَاهِيمَ كَسَرَ الْأَصْنَامَ وَأَهَانَ الْآلِهَةَ!"
+        },
+        {
+          "text": "وسأل النّاس: ما عقاب إبراهيم؟ ما جزاء إبراهيم؟",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.6-03",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.6-03",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "aseel-ibrahim-21",
+              "set": "aseel-ibrahim",
+              "match": "clause"
+            }
+          ],
+          "id": "ibrahim-1.6-03",
+          "display": "وَسَأَلَ النَّاسُ: مَا عِقَابُ إِبْرَاهِيمَ؟ مَا جَزَاءُ إِبْرَاهِيمَ؟"
+        },
+        {
+          "text": "كان الجواب ﴿قَالُوا حَرِّقُوهُ وَانْصُرُوا آلِهَتَكُمْ﴾",
+          "quran": "الأنبياء:68",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.6-04",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.6-04",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.6-04",
+          "display": "كَانَ الْجَوَابُ ﴿قَالُوا حَرِّقُوهُ وَاُنْصُرُوا آلِهَتَكُمْ﴾"
+        },
+        {
+          "text": "وهكذا كان: أوقدوا نارا وألقوا فيها إبراهيم.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.6-05",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.6-05",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.6-05",
+          "display": "وَهَكَذَا كَانَ: أَوْقَدُوا نَارًا وَأَلْقَوْا فِيهَا إِبْرَاهِيمَ."
+        },
+        {
+          "text": "ولكنّ الله نصر إبراهيم وقال للنّار: ﴿يَا نَارُ كُونِي بَرْدًا وَسَلَامًا عَلَى إِبْرَاهِيمَ﴾",
+          "quran": "الأنبياء:69",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.6-06",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.6-06",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.6-06",
+          "display": "وَلَكِنَّ اللَّهَ نَصَرَ إِبْرَاهِيمَ وَقَالَ لِلنَّارِ: ﴿يَا نَارُ كُونِي بَرْدًا وَسَلَامًا عَلَى إِبْرَاهِيمَ﴾"
+        },
+        {
+          "text": "وهكذا كان، كانت النّار بردا وسلاما على إبراهيم ورأى النّاس أنّ النّار لا تضر إبراهيم.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.6-07",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.6-07",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.6-10",
+              "set": "qasas1-ibrahim",
+              "match": "clause"
+            }
+          ],
+          "id": "ibrahim-1.6-07",
+          "display": "وَهَكَذَا كَانَ، كَانَتِ النَّارُ بَرْدًا وَسَلَامًا عَلَى إِبْرَاهِيمَ وَرَأَى النَّاسُ أَنَّ النَّارَ لَا تَضُرُّ إِبْرَاهِيمَ."
+        },
+        {
+          "text": "ورأى النّاس أنّ إبراهيم مسرور وأنّ إبراهيم سالم ودُهش النّاس وتحيّروا.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.6-08",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.6-08",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.6-08",
+          "display": "وَرَأَى النَّاسُ أَنَّ إِبْرَاهِيمَ مَسْرُورٌ وَأَنَّ إِبْرَاهِيمَ سَالِمٌ وَدَهِشَ النَّاسُ وَتَحَيَّرُوا."
+        }
+      ]
+    },
+    {
+      "chapter": "1.7",
+      "title": "من ربّي",
+      "sentences": [
+        {
+          "text": "وذات ليلة رأى كوكبا فقال: هذا ربّي.",
+          "keys": [
+            {
+              "id": "qasas1-ch1.7-11",
+              "set": "qasas1-ibrahim",
+              "match": "variant"
+            },
+            {
+              "id": "aseel-ibrahim-23",
+              "set": "aseel-ibrahim",
+              "match": "variant"
+            },
+            {
+              "id": "gen-ibrahim-1.7-01",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.7-01",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.7-01",
+          "display": "وَذَاتَ لَيْلَةٍ رَأَى كَوْكَبًا فَقَالَ: هَذَا رَبِّي."
+        },
+        {
+          "text": "ولمّا غاب الكوكب قال إبراهيم: لا! هذا ليس بربّي.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.7-02",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.7-02",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.7-02",
+          "display": "وَلَمَّا غَابَ الْكَوْكَبُ قَالَ إِبْرَاهِيمُ: لَا! هَذَا لَيْسَ بِرَبِّي."
+        },
+        {
+          "text": "ورأى إبراهيم القمر فقال: هذا ربّي.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.7-03",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.7-03",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.7-03",
+          "display": "وَرَأَى إِبْرَاهِيمُ الْقَمَرَ فَقَالَ: هَذَا رَبِّي."
+        },
+        {
+          "text": "ولمّا غاب القمر قال إبراهيم: لا! هذا ليس ربّي.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.7-04",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.7-04",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.7-04",
+          "display": "وَلَمَّا غَابَ الْقَمَرُ قَالَ إِبْرَاهِيمُ: لَا! هَذَا لَيْسَ رَبِّي."
+        },
+        {
+          "text": "وطلعت الشّمس فقال إبراهيم: ﴿هَذَا رَبِّي هَذَا أَكْبَرُ﴾",
+          "quran": "الأنعام:78",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.7-05",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.7-05",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.7-05",
+          "display": "وَطَلَعَتِ الشَّمْسُ فَقَالَ إِبْرَاهِيمُ: ﴿هَذَا رَبِّي هَذَا أَكْبَرُ﴾"
+        },
+        {
+          "text": "ولمّا غابت الشّمس في اللّيل قال إبراهيم: لا! هذا ليس ربّي.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.7-06",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.7-06",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.7-06",
+          "display": "وَلَمَّا غَابَتِ الشَّمْسُ فِي اللَّيْلِ قَالَ إِبْرَاهِيمُ: لَا! هَذَا لَيْسَ رَبِّي."
+        },
+        {
+          "text": "إنّ الله حيّ لا يموت.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.7-07",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.7-07",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.7-07",
+          "display": "إِنَّ اللَّهَ حَيٌّ لَا يَمُوتُ."
+        },
+        {
+          "text": "إنّ الله باق لا يغيب.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.7-08",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.7-08",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.7-08",
+          "display": "إِنَّ اللَّهَ بَاقٍ لَا يَغِيبُ."
+        },
+        {
+          "text": "إنّ الله قويّ لا يغلبه شيء.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.7-09",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.7-09",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.7-09",
+          "display": "إِنَّ اللَّهَ قَوِيٌّ لَا يَغْلِبُهُ شَيْءٌ."
+        },
+        {
+          "text": "والكوكب ضعيف يغلبه الصّبح.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.7-10",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.7-10",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.7-10",
+          "display": "وَالْكَوْكَبُ ضَعِيفٌ يَغْلِبُهُ الصُّبْحُ."
+        },
+        {
+          "text": "والقمر ضعيف تغلبه الشّمس.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.7-11",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.7-11",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.7-11",
+          "display": "وَالْقَمَرُ ضَعِيفٌ تَغْلِبُهُ الشَّمْسُ."
+        },
+        {
+          "text": "والشّمس ضعيفة يغلبها اللّيل ويغلبها الغيم.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.7-12",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.7-12",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.7-12",
+          "display": "وَالشَّمْسُ ضَعِيفَةٌ يَغْلِبُهَا اللَّيْلُ وَيَغْلِبُهَا الْغَيْمُ."
+        },
+        {
+          "text": "ولا ينصرني الكوكب لأنّه ضعيف.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.7-13",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.7-13",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.7-13",
+          "display": "وَلَا يَنْصُرُنِي الْكَوْكَبُ لِأَنَّهُ ضَعِيفٌ."
+        },
+        {
+          "text": "ولا تنصرني الشّمس لأنّها ضعيفة.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.7-14",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.7-14",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.7-14",
+          "display": "وَلَا تَنْصُرُنِي الشَّمْسُ لِأَنَّهَا ضَعِيفَةٌ."
+        },
+        {
+          "text": "وينصرني الله لأنّ الله حيّ لا يموت وباق لا يغيب وقويّ لا يغلبه شيء.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.7-15",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.7-15",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.7-15",
+          "display": "وَيَنْصُرُنِي اللَّهُ لِأَنَّ اللَّهَ حَيٌّ لَا يَمُوتُ وَبَاقٍ لَا يَغِيبُ وَقَوِيٌّ لَا يَغْلِبُهُ شَيْءٌ."
+        }
+      ]
+    },
+    {
+      "chapter": "1.8",
+      "title": "ربّي الله",
+      "sentences": [
+        {
+          "text": "وعرف إبراهيم أنّ الله ربّه لأنّ الله حيّ لا يموت، وأنّ الله باق لا يغيب، وأنّ الله قويّ لا يغلبه شيء.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.8-01",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.8-01",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.8-12",
+              "set": "qasas1-ibrahim",
+              "match": "clause"
+            }
+          ],
+          "id": "ibrahim-1.8-01",
+          "display": "وَعَرَفَ إِبْرَاهِيمُ أَنَّ اللَّهَ رَبُّهُ لِأَنَّ اللَّهَ حَيٌّ لَا يَمُوتُ، وَأَنَّ اللَّهَ بَاقٍ لَا يَغِيبُ، وَأَنَّ اللَّهَ قَوِيٌّ لَا يَغْلِبُهُ شَيْءٌ."
+        },
+        {
+          "text": "وعرف إبراهيم أنّ الله ربّ الكوكب، وأنّ الله رب القمر، وأنّ الله رب الشمس، وأنّ الله ربّ العالمين.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.8-02",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.8-02",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.8-02",
+          "display": "وَعَرَفَ إِبْرَاهِيمُ أَنَّ اللَّهَ رَبُّ الْكَوْكَبِ، وَأَنَّ اللَّهَ رَبُّ الْقَمَرِ، وَأَنَّ اللَّهَ رَبُّ الشَّمْسِ، وَأَنَّ اللَّهَ رَبُّ الْعَالَمِينَ."
+        },
+        {
+          "text": "وهدى الله إبراهيم وجعله نبيّا وخليلا.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.8-03",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.8-03",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.8-03",
+          "display": "وَهَدَى اللَّهُ إِبْرَاهِيمَ وَجَعَلَهُ نَبِيًّا وَخَلِيلًا."
+        },
+        {
+          "text": "وأمر الله إبراهيم أن يدعو قومه ويمنعهم من عبادة الأصنام.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.8-04",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.8-04",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.8-04",
+          "display": "وَأَمَرَ اللَّهُ إِبْرَاهِيمَ أَنْ يَدْعُوَ قَوْمَهُ وَيَمْنَعَهُمْ مِنْ عِبَادَةِ الْأَصْنَامِ."
+        }
+      ]
+    },
+    {
+      "chapter": "1.9",
+      "title": "دعوة إبراهيم",
+      "sentences": [
+        {
+          "text": "ودعا إبراهيم قومه إلى الله ومنعهم من عبادة الأصنام.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.9-01",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.9-01",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.9-13",
+              "set": "qasas1-ibrahim",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.9-01",
+          "display": "وَدَعَا إِبْرَاهِيمُ قَوْمَهُ إِلَى اللَّهِ وَمَنَعَهُمْ مِنْ عِبَادَةِ الْأَصْنَامِ."
+        },
+        {
+          "text": "قال إبراهيم لقومه: ما تعبدون؟",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.9-02",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.9-02",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.9-02",
+          "display": "قَالَ إِبْرَاهِيمُ لِقَوْمِهِ: مَا تَعْبُدُونَ؟"
+        },
+        {
+          "text": "﴿قَالُوا نَعْبُدُ أَصْنَامًا﴾",
+          "quran": "الشعراء:71",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.9-03",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.9-03",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.9-03"
+        },
+        {
+          "text": "قال إبراهيم: ﴿هَلْ يَسْمَعُونَكُمْ إِذْ تَدْعُونَ أَوْ يَنْفَعُونَكُمْ أَوْ يَضُرُّونَ قَالُوا بَلْ وَجَدْنَا آبَاءَنَا كَذَلِكَ يَفْعَلُونَ﴾",
+          "quran": "الشعراء:72-74",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.9-04",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.9-04",
+              "set": "lectures",
+              "match": "clause"
+            }
+          ],
+          "id": "ibrahim-1.9-04",
+          "display": "قَالَ إِبْرَاهِيمُ: ﴿هَلْ يَسْمَعُونَكُمْ إِذْ تَدْعُونَ أَوْ يَنْفَعُونَكُمْ أَوْ يَضُرُّونَ قَالُوا بَلْ وَجَدْنَا آبَاءَنَا كَذَٰلِكَ يَفْعَلُونَ﴾"
+        },
+        {
+          "text": "قال إبراهيم: فأنا لا أعبد هذه الأصنام، بل أنا عدوّ لهذه الأصنام.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.9-05",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.9-05",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.9-05",
+          "display": "قَالَ إِبْرَاهِيمُ: فَأَنَا لَا أَعْبُدُ هَٰذِهِ الْأَصْنَامَ، بَلْ أَنَا عَدُوٌّ لِهَٰذِهِ الْأَصْنَامِ."
+        },
+        {
+          "text": "أنا أعبد ربّ العالمين ﴿الَّذِي خَلَقَنِي فَهُوَ يَهْدِينِ وَالَّذِي هُوَ يُطْعِمُنِي وَيَسْقِينِ وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ وَالَّذِي يُمِيتُنِي ثُمَّ يُحْيِينِ﴾",
+          "quran": "الشعراء:78-81",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.9-06",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.9-06",
+              "set": "lectures",
+              "match": "clause"
+            },
+            {
+              "id": "lec-ibrahim-1.9-06-b",
+              "set": "lectures",
+              "match": "clause"
+            }
+          ],
+          "id": "ibrahim-1.9-06",
+          "display": "أَنَا أَعْبُدُ رَبَّ الْعَالَمِينَ ﴿الَّذِي خَلَقَنِي فَهُوَ يَهْدِينِ وَالَّذِي هُوَ يُطْعِمُنِي وَيَسْقِينِ وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ وَالَّذِي يُمِيتُنِي ثُمَّ يُحْيِينِ﴾"
+        },
+        {
+          "text": "وإنّ الأصنام لا تخلق ولا تهدي، وإنّها لا تُطعم أحدا ولا تسقي.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.9-07",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.9-07",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.9-14",
+              "set": "qasas1-ibrahim",
+              "match": "clause"
+            }
+          ],
+          "id": "ibrahim-1.9-07",
+          "display": "وَإِنَّ الْأَصْنَامَ لَا تَخْلُقُ وَلَا تَهْدِي، وَإِنَّهَا لَا تُطْعِمُ أَحَدًا وَلَا تَسْقِي."
+        },
+        {
+          "text": "وإذا مرض أحد فهي لا تشفي، وإنّها لا تُميت أحدا ولا تُحيي.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.9-08",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.9-08",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.9-08",
+          "display": "وَإِذَا مَرِضَ أَحَدٌ فَهِيَ لَا تَشْفِي، وَإِنَّهَا لَا تُمِيتُ أَحَدًا وَلَا تُحْيِي."
+        }
+      ]
+    },
+    {
+      "chapter": "1.10",
+      "title": "أمام الملك",
+      "sentences": [
+        {
+          "text": "كان في المدينة ملك كبير جدّا، وظالم جدّا.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.10-01",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.10-01",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.10-01",
+          "display": "كَانَ فِي الْمَدِينَةِ مَلِكٌ كَبِيرٌ جِدًّا، وَظَالِمٌ جِدًّا."
+        },
+        {
+          "text": "وكان النّاس يسجدون للملك.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.10-02",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.10-02",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.10-02",
+          "display": "وَكَانَ النَّاسُ يَسْجُدُونَ لِلْمَلِكِ."
+        },
+        {
+          "text": "وسمع الملك أنّ إبراهيم يسجد لله ولا يسجد لأحد.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.10-03",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.10-03",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.10-15",
+              "set": "qasas1-ibrahim",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.10-03",
+          "display": "وَسَمِعَ الْمَلِكُ أَنَّ إِبْرَاهِيمَ يَسْجُدُ لِلَّهِ وَلَا يَسْجُدُ لِأَحَدٍ."
+        },
+        {
+          "text": "فغضب الملك وطلب إبراهيم وجاء إبراهيم وكان إبراهيم لا يخاف أحدا إلّا الله.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.10-04",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.10-04",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.10-16",
+              "set": "qasas1-ibrahim",
+              "match": "clause"
+            }
+          ],
+          "id": "ibrahim-1.10-04",
+          "display": "فَغَضِبَ الْمَلِكُ وَطَلَبَ إِبْرَاهِيمَ وَجَاءَ إِبْرَاهِيمُ وَكَانَ إِبْرَاهِيمُ لَا يَخَافُ أَحَدًا إِلَّا اللَّهَ."
+        },
+        {
+          "text": "قال الملك: من ربّك يا إبراهيم؟",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.10-05",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.10-05",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.10-05",
+          "display": "قَالَ الْمَلِكُ: مَنْ رَبُّكَ يَا إِبْرَاهِيمُ؟"
+        },
+        {
+          "text": "قال إبراهيم: ربّي الله.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.10-06",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.10-06",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.10-06",
+          "display": "قَالَ إِبْرَاهِيمُ: رَبِّيَ اللَّهُ."
+        },
+        {
+          "text": "قال الملك: من الله يا إبراهيم؟",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.10-07",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.10-07",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.10-07",
+          "display": "قَالَ الْمَلِكُ: مَنِ اللَّهُ يَا إِبْرَاهِيمُ؟"
+        },
+        {
+          "text": "قال إبراهيم: ﴿الَّذِي يُحْيِي وَيُمِيتُ﴾",
+          "quran": "البقرة:258",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.10-08",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.10-08",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.10-08",
+          "display": "قَالَ إِبْرَاهِيمُ: ﴿الَّذِي يُحْيِي وَيُمِيتُ﴾"
+        },
+        {
+          "text": "قال الملك: ﴿قَالَ أَنَا أُحْيِي وَأُمِيتُ﴾",
+          "quran": "البقرة:258",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.10-09",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.10-09",
+              "set": "lectures",
+              "match": "clause"
+            }
+          ],
+          "id": "ibrahim-1.10-09",
+          "display": "قَالَ الْمَلِكُ: ﴿قَالَ أَنَا أُحْيِي وَأُمِيتُ﴾"
+        },
+        {
+          "text": "ودعا الملك رجلا وقتله ودعا رجلا آخر وتركه.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.10-10",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.10-10",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.10-10",
+          "display": "وَدَعَا الْمَلِكُ رَجُلًا وَقَتَلَهُ وَدَعَا رَجُلًا آخَرَ وَتَرَكَهُ."
+        },
+        {
+          "text": "وقال: أنا أحيي وأميت، قتلت رجلا وتركت رجلا.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.10-11",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.10-11",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.10-11",
+          "display": "وَقَالَ: أَنَا أُحْيِي وَأُمِيتُ، قَتَلْتُ رَجُلًا وَتَرَكْتُ رَجُلًا."
+        },
+        {
+          "text": "وكان الملك بليدا جدّا، وكذلك كلّ مشرك.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.10-12",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.10-12",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.10-12",
+          "display": "وَكَانَ الْمَلِكُ بَلِيدًا جِدًّا، وَكَذَلِكَ كُلُّ مُشْرِكٍ."
+        },
+        {
+          "text": "وأراد إبراهيم أن يفهم الملك ويفهم قومه، فقال إبراهيم للملك: ﴿فَإِنَّ اللَّهَ يَأْتِي بِالشَّمْسِ مِنَ الْمَشْرِقِ فَأْتِ بِهَا مِنَ الْمَغْرِبِ﴾",
+          "quran": "البقرة:258",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.10-13",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.10-13",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.10-17",
+              "set": "qasas1-ibrahim",
+              "match": "clause"
+            }
+          ],
+          "id": "ibrahim-1.10-13",
+          "display": "وَأَرَادَ إِبْرَاهِيمُ أَنْ يُفْهِمَ الْمَلِكَ وَيُفْهِمَ قَوْمَهُ، فَقَالَ إِبْرَاهِيمُ لِلْمَلِكِ: ﴿فَإِنَّ اللَّهَ يَأْتِي بِالشَّمْسِ مِنَ الْمَشْرِقِ فَأْتِ بِهَا مِنَ الْمَغْرِبِ﴾"
+        },
+        {
+          "text": "فتحيّر الملك وسكت.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.10-14",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.10-14",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.10-14",
+          "display": "فَتَحَيَّرَ الْمَلِكُ وَسَكَتَ."
+        },
+        {
+          "text": "وخجل الملك وما وجد جوابا.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.10-15",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.10-15",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.10-15",
+          "display": "وَخَجِلَ الْمَلِكُ وَمَا وَجَدَ جَوَابًا."
+        }
+      ]
+    },
+    {
+      "chapter": "1.11",
+      "title": "دعوة الوالد",
+      "sentences": [
+        {
+          "text": "وأراد إبراهيم أن يدعو والده أيضا، فقال له: ﴿يَا أَبَتِ لِمَ تَعْبُدُ مَا لَا يَسْمَعُ وَلَا يُبْصِرُ وَلَا يُغْنِي عَنْكَ شَيْئًا﴾",
+          "quran": "مريم:42",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.11-01",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.11-01",
+              "set": "lectures",
+              "match": "clause"
+            },
+            {
+              "id": "lec-ibrahim-1.11-01-b",
+              "set": "lectures",
+              "match": "clause"
+            },
+            {
+              "id": "qasas1-ch1.11-18",
+              "set": "qasas1-ibrahim",
+              "match": "clause"
+            }
+          ],
+          "id": "ibrahim-1.11-01",
+          "display": "وَأَرَادَ إِبْرَاهِيمُ أَنْ يَدْعُوَ وَالِدَهُ أَيْضًا، فَقَالَ لَهُ: ﴿يَا أَبَتِ لِمَ تَعْبُدُ مَا لَا يَسْمَعُ وَلَا يُبْصِرُ وَلَا يُغْنِي عَنْكَ شَيْئًا﴾"
+        },
+        {
+          "text": "ولِمَ تعبد ما لا ينفع ولا يضر.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.11-02",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.11-02",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.11-02",
+          "display": "وَلِمَ تَعْبُدُ مَا لَا يَنْفَعُ وَلَا يَضُرُّ."
+        },
+        {
+          "text": "﴿يَا أَبَتِ لَا تَعْبُدِ الشَّيْطَانَ﴾",
+          "quran": "مريم:44",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.11-03",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.11-03",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.11-03"
+        },
+        {
+          "text": "يا أبت! اعبد الرّحمن.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.11-04",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.11-04",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.11-04",
+          "display": "يَا أَبَتِ! اُعْبُدِ الرَّحْمَنَ."
+        },
+        {
+          "text": "وغضب والد إبراهيم وقال أنا أضربك، فاتركني ولا تقل شيئا.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.11-05",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.11-05",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.11-05",
+          "display": "وَغَضِبَ وَالِدُ إِبْرَاهِيمَ وَقَالَ أَنَا أَضْرِبُكَ، فَاتْرُكْنِي وَلَا تَقُلْ شَيْئًا."
+        },
+        {
+          "text": "وكان إبراهيم حليما، فقال لوالده: ﴿سَلَامٌ عَلَيْكَ﴾",
+          "quran": "مريم:47",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.11-06",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.11-06",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.11-06",
+          "display": "وَكَانَ إِبْرَاهِيمُ حَلِيمًا، فَقَالَ لِوَالِدِهِ: ﴿سَلَامٌ عَلَيْكَ﴾"
+        },
+        {
+          "text": "وقال له: أنا أذهب من هنا وأدعو ربّي.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.11-07",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.11-07",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.11-07",
+          "display": "وَقَالَ لَهُ: أَنَا أَذْهَبُ مِنْ هُنَا وَأَدْعُو رَبِّي."
+        },
+        {
+          "text": "وتأسّف إبراهيم جدّا وأراد أن يذهب إلى بلد آخر ويعبد ربّه ويدعو النّاس إلى الله.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.11-08",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.11-08",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.11-19",
+              "set": "qasas1-ibrahim",
+              "match": "clause"
+            }
+          ],
+          "id": "ibrahim-1.11-08",
+          "display": "وَتَأَسَّفَ إِبْرَاهِيمُ جِدًّا وَأَرَادَ أَنْ يَذْهَبَ إِلَى بَلَدٍ آخَرَ وَيَعْبُدَ رَبَّهُ وَيَدْعُوَ النَّاسَ إِلَى اللَّهِ."
+        }
+      ]
+    },
+    {
+      "chapter": "1.12",
+      "title": "إلى مكة",
+      "sentences": [
+        {
+          "text": "وغضب قوم إبراهيم وغضب الملك وغضب والد إبراهيم.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.12-01",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.12-01",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.12-01",
+          "display": "وَغَضِبَ قَوْمُ إِبْرَاهِيمَ وَغَضِبَ الْمَلِكُ وَغَضِبَ وَالِدُ إِبْرَاهِيمَ."
+        },
+        {
+          "text": "وأراد إبراهيم أن يسافر إلى بلد آخر ويعبد فيه الله ويدعو النّاس إلى الله.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.12-02",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.12-02",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.12-02",
+          "display": "وَأَرَادَ إِبْرَاهِيمُ أَنْ يُسَافِرَ إِلَى بَلَدٍ آخَرَ وَيَعْبُدَ فِيهِ اللَّهَ وَيَدْعُوَ النَّاسَ إِلَى اللَّهِ."
+        },
+        {
+          "text": "وخرج إبراهيم من بلده وودّع والده.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.12-03",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.12-03",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.12-03",
+          "display": "وَخَرَجَ إِبْرَاهِيمُ مِنْ بَلَدِهِ وَوَدَّعَ وَالِدَهُ."
+        },
+        {
+          "text": "وقصد إبراهيم مكّة ومعه زوجه هاجر.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.12-04",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.12-04",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.12-04",
+          "display": "وَقَصَدَ إِبْرَاهِيمُ مَكَّةَ وَمَعَهُ زَوْجُهُ هَاجَرُ."
+        },
+        {
+          "text": "وكانت مكّة ليس فيها عشب ولا شجر،",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.12-05",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.12-05",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.12-20",
+              "set": "qasas1-ibrahim",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.12-05",
+          "display": "وَكَانَتْ مَكَّةُ لَيْسَ فِيهَا عُشْبٌ وَلَا شَجَرٌ،"
+        },
+        {
+          "text": "وكانت مكّة ليس فيها بئر ولا نهر.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.12-06",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.12-06",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.12-06",
+          "display": "وَكَانَتْ مَكَّةُ لَيْسَ فِيهَا بِئْرٌ وَلَا نَهْرٌ."
+        },
+        {
+          "text": "وكانت مكّة ليس فيها حيوان ولا بشر.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.12-07",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.12-07",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.12-07",
+          "display": "وَكَانَتْ مَكَّةُ لَيْسَ فِيهَا حَيَوَانٌ وَلَا بَشَرٌ."
+        },
+        {
+          "text": "ووصل إبراهيم إلى مكّة ونزل فيه.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.12-08",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.12-08",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.12-08",
+          "display": "وَوَصَلَ إِبْرَاهِيمُ إِلَى مَكَّةَ وَنَزَلَ فِيهِ."
+        },
+        {
+          "text": "وترك إبراهيم زوجه هاجر وولده إسماعيل.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.12-09",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.12-09",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.12-21",
+              "set": "qasas1-ibrahim",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.12-09",
+          "display": "وَتَرَكَ إِبْرَاهِيمُ زَوْجَهُ هَاجَرَ وَوَلَدَهُ إِسْمَاعِيلَ."
+        },
+        {
+          "text": "ولمّا أراد إبراهيم أن يذهب قالت زوجه هاجر: إلى أين يا سيّدي؟",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.12-10",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.12-10",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.12-10",
+          "display": "وَلَمَّا أَرَادَ إِبْرَاهِيمُ أَنْ يَذْهَبَ قَالَتْ زَوْجُهُ هَاجَرُ: إِلَى أَيْنَ يَا سَيِّدِي؟"
+        },
+        {
+          "text": "أتتركني هنا؟",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.12-11",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.12-11",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.12-11",
+          "display": "أَتَتْرُكُنِي هُنَا؟"
+        },
+        {
+          "text": "أتتركني وليس هنا ماء ولا طعام؟",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.12-12",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.12-12",
+          "display": "أَتَتْرُكُنِي وَلَيْسَ هُنَا مَاءٌ وَلَا طَعَامٌ؟"
+        },
+        {
+          "text": "هل أمرك الله بهذا؟",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.12-13",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.12-13",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.12-13",
+          "display": "هَلْ أَمَرَكَ اللَّهُ بِهَذَا؟"
+        },
+        {
+          "text": "قال إبراهيم: نعم.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.12-14",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.12-14",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.12-14",
+          "display": "قَالَ إِبْرَاهِيمُ: نَعَمْ."
+        },
+        {
+          "text": "قالت هاجر: إذًا لا يضيّعنا.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.12-15",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.12-15",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.12-15",
+          "display": "قَالَتْ هَاجَرُ: إِذًا لَا يُضَيِّعُنَا."
+        }
+      ]
+    },
+    {
+      "chapter": "1.13",
+      "title": "بئر زمزم",
+      "sentences": [
+        {
+          "text": "وعطش إسماعيل مرّة وأرادت أمّه أن تسقيه ماء، ولكن أين الماء ومكّة ليس فيها بئر، ومكّة ليس فيها نهر.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.13-01",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.13-01",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.13-22",
+              "set": "qasas1-ibrahim",
+              "match": "clause"
+            }
+          ],
+          "id": "ibrahim-1.13-01",
+          "display": "وَعَطِشَ إِسْمَاعِيلُ مَرَّةً وَأَرَادَتْ أُمُّهُ أَنْ تَسْقِيَهُ مَاءً، وَلَكِنْ أَيْنَ الْمَاءُ وَمَكَّةُ لَيْسَ فِيهَا بِئْرٌ، وَمَكَّةُ لَيْسَ فِيهَا نَهْرٌ."
+        },
+        {
+          "text": "وكانت هاجر تطلب الماء وتجري من الصّفا إلى المروة ومن المروة إلى الصّفا.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.13-02",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.13-02",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.13-02",
+          "display": "وَكَانَتْ هَاجَرُ تَطْلُبُ الْمَاءَ وَتَجْرِي مِنَ الصَّفَا إِلَى الْمَرْوَةِ وَمِنَ الْمَرْوَةِ إِلَى الصَّفَا."
+        },
+        {
+          "text": "ونصر الله هاجر ونصر إسماعيل فخلق لهما ماء وخرج الماء من الأرض وشرب إسماعيل وشربت هاجر وبقي الماء، فكان بئر زمزم.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.13-03",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.13-03",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.13-03",
+          "display": "وَنَصَرَ اللَّهُ هَاجَرَ وَنَصَرَ إِسْمَاعِيلَ فَخَلَقَ لَهُمَا مَاءً وَخَرَجَ الْمَاءُ مِنَ الْأَرْضِ وَشَرِبَ إِسْمَاعِيلُ وَشَرِبَتْ هَاجَرُ وَبَقِيَ الْمَاءُ، فَكَانَ بِئْرَ زَمْزَمَ."
+        },
+        {
+          "text": "فبارك الله في زمزم وهذه هي البئر الّتي يشرب منها النّاس في الحجّ ويأتون بماء زمزم إلى بلدهم.",
+          "keys": [
+            {
+              "id": "qasas1-ch1.13-23",
+              "set": "qasas1-ibrahim",
+              "match": "variant"
+            },
+            {
+              "id": "gen-ibrahim-1.13-04",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.13-04",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.13-04",
+          "display": "فَبَارَكَ اللَّهُ فِي زَمْزَمَ وَهَذِهِ هِيَ الْبِئْرُ الَّتِي يَشْرَبُ مِنْهَا النَّاسُ فِي الْحَجِّ وَيَأْتُونَ بِمَاءِ زَمْزَمَ إِلَى بَلَدِهِمْ."
+        },
+        {
+          "text": "هل شربت ماء زمزم؟",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.13-05",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.13-05",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.13-05",
+          "display": "هَلْ شَرِبْتَ مَاءَ زَمْزَمَ؟"
+        }
+      ]
+    },
+    {
+      "chapter": "1.14",
+      "title": "رؤيا إبراهيم",
+      "sentences": [
+        {
+          "text": "وعاد إبراهيم إلى مكّة بعد مدّة.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.14-01",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.14-01",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.14-24",
+              "set": "qasas1-ibrahim",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.14-01",
+          "display": "وَعَادَ إِبْرَاهِيمُ إِلَى مَكَّةَ بَعْدَ مُدَّةٍ."
+        },
+        {
+          "text": "ولقي إسماعيل ولقي هاجر وفرح إبراهيم بولده إسماعيل.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.14-02",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.14-02",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.14-02",
+          "display": "وَلَقِيَ إِسْمَاعِيلَ وَلَقِيَ هَاجَرَ وَفَرِحَ إِبْرَاهِيمُ بِوَلَدِهِ إِسْمَاعِيلَ."
+        },
+        {
+          "text": "وكان إسماعيل ولدا صغيرا، يجري ويلعب ويخرج مع والده.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.14-03",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.14-03",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.14-03",
+          "display": "وَكَانَ إِسْمَاعِيلُ وَلَدًا صَغِيرًا، يَجْرِي وَيَلْعَبُ وَيَخْرُجُ مَعَ وَالِدِهِ."
+        },
+        {
+          "text": "وكان إبراهيم يحبّ إسماعيل جدّا.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.14-04",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.14-04",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.14-04",
+          "display": "وَكَانَ إِبْرَاهِيمُ يُحِبُّ إِسْمَاعِيلَ جِدًّا."
+        },
+        {
+          "text": "وذات ليلة رأى إبراهيم في المنام أنّه يذبح إسماعيل.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.14-05",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.14-05",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.14-05",
+          "display": "وَذَاتَ لَيْلَةٍ رَأَى إِبْرَاهِيمُ فِي الْمَنَامِ أَنَّهُ يَذْبَحُ إِسْمَاعِيلَ."
+        },
+        {
+          "text": "وكان إبراهيم نبيّا صادقا، وكان منامه مناما صادقا وكان إبراهيم خليل الله، فأراد أن يفعل ما أمره الله في المنام.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.14-06",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.14-06",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.14-25",
+              "set": "qasas1-ibrahim",
+              "match": "clause"
+            }
+          ],
+          "id": "ibrahim-1.14-06",
+          "display": "وَكَانَ إِبْرَاهِيمُ نَبِيًّا صَادِقًا، وَكَانَ مَنَامُهُ مَنَامًا صَادِقًا وَكَانَ إِبْرَاهِيمُ خَلِيلَ اللَّهِ، فَأَرَادَ أَنْ يَفْعَلَ مَا أَمَرَهُ اللَّهُ فِي الْمَنَامِ."
+        },
+        {
+          "text": "وقال إبراهيم لإسماعيل ﴿إِنِّي أَرَى فِي الْمَنَامِ أَنِّي أَذْبَحُكَ فَانْظُرْ مَاذَا تَرَى قَالَ يَا أَبَتِ افْعَلْ مَا تُؤْمَرُ سَتَجِدُنِي إِنْ شَاءَ اللَّهُ مِنَ الصَّابِرِينَ﴾",
+          "quran": "الصافات:102",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.14-07",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.14-07",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.14-07",
+          "display": "وَقَالَ إِبْرَاهِيمُ لِإِسْمَاعِيلَ ﴿إِنِّي أَرَى فِي الْمَنَامِ أَنِّي أَذْبَحُكَ فَانْظُرْ مَاذَا تَرَى قَالَ يَا أَبَتِ افْعَلْ مَا تُؤْمَرُ سَتَجِدُنِي إِنْ شَاءَ اللَّهُ مِنَ الصَّابِرِينَ﴾"
+        },
+        {
+          "text": "وأخذ إبراهيم إسماعيل معه وأخذ سكّينا.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.14-08",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.14-08",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.14-08",
+          "display": "وَأَخَذَ إِبْرَاهِيمُ إِسْمَاعِيلَ مَعَهُ وَأَخَذَ سِكِّينًا."
+        },
+        {
+          "text": "ولمّا بلغ إبراهيم منًى أراد أن يذبح إسماعيل.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.14-09",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.14-09",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.14-09",
+          "display": "وَلَمَّا بَلَغَ إِبْرَاهِيمُ مِنًى أَرَادَ أَنْ يَذْبَحَ إِسْمَاعِيلَ."
+        },
+        {
+          "text": "واضطجع إسماعيل على الأرض.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.14-10",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.14-10",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.14-10",
+          "display": "وَاضْطَجَعَ إِسْمَاعِيلُ عَلَى الْأَرْضِ."
+        },
+        {
+          "text": "وأراد إبراهيم أن يذبح فوضع السّكّين على حلقوم إسماعيل.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.14-11",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.14-11",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.14-11",
+          "display": "وَأَرَادَ إِبْرَاهِيمُ أَنْ يَذْبَحَ فَوَضَعَ السِّكِّينَ عَلَى حَلْقُومِ إِسْمَاعِيلَ."
+        },
+        {
+          "text": "ولكنّ الله يحبّ أن يرى هل يفعل خليله ما يأمره، وهل يحبّ الله أكثر أو يحبّ ابنه أكثر.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.14-12",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.14-12",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.14-12",
+          "display": "وَلَكِنَّ اللَّهَ يُحِبُّ أَنْ يَرَى هَلْ يَفْعَلُ خَلِيلُهُ مَا يَأْمُرُهُ، وَهَلْ يُحِبُّ اللَّهَ أَكْثَرَ أَوْ يُحِبُّ ابْنَهُ أَكْثَرَ."
+        },
+        {
+          "text": "ونجح إبراهيم في الامتحان.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.14-13",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.14-13",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.14-13",
+          "display": "وَنَجَحَ إِبْرَاهِيمُ فِي الِامْتِحَانِ."
+        },
+        {
+          "text": "فأرسل الله جبرئيل بكبش من الجنّة، وقال: اذبح هذا ولا تذبح إسماعيل.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.14-14",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.14-14",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.14-14",
+          "display": "فَأَرْسَلَ اللَّهُ جِبْرَئِيلَ بِكَبْشٍ مِنَ الْجَنَّةِ، وَقَالَ: اذْبَحْ هَذَا وَلَا تَذْبَحْ إِسْمَاعِيلَ."
+        },
+        {
+          "text": "وأحبّ الله عمل إبراهيم فأمر المسلمين بالذّبح في عيد الأضحى.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.14-15",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.14-15",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.14-15",
+          "display": "وَأَحَبَّ اللَّهُ عَمَلَ إِبْرَاهِيمَ فَأَمَرَ الْمُسْلِمِينَ بِالذَّبْحِ فِي عِيدِ الْأَضْحَى."
+        },
+        {
+          "text": "صلّى الله على إبراهيم الخليل وسلّم.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.14-16",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.14-16",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.14-16",
+          "display": "صَلَّى اللَّهُ عَلَى إِبْرَاهِيمَ الْخَلِيلِ وَسَلَّمَ."
+        },
+        {
+          "text": "وصلّى الله على ابنه إسماعيل وسلّم.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.14-17",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.14-17",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.14-17",
+          "display": "وَصَلَّى اللَّهُ عَلَى ابْنِهِ إِسْمَاعِيلَ وَسَلَّمَ."
+        }
+      ]
+    },
+    {
+      "chapter": "1.15",
+      "title": "الكعبة",
+      "sentences": [
+        {
+          "text": "وذهب إبراهيم وعاد بعد ذلك وأراد أن يبني بيتا لله.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.15-01",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.15-01",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.15-26",
+              "set": "qasas1-ibrahim",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.15-01",
+          "display": "وَذَهَبَ إِبْرَاهِيمُ وَعَادَ بَعْدَ ذَلِكَ وَأَرَادَ أَنْ يَبْنِيَ بَيْتًا لِلَّهِ."
+        },
+        {
+          "text": "وكانت البيوت كثيرة، وما كان بيت لله يعبدون فيه الله.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.15-02",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.15-02",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.15-27",
+              "set": "qasas1-ibrahim",
+              "match": "clause"
+            }
+          ],
+          "id": "ibrahim-1.15-02",
+          "display": "وَكَانَتْ الْبُيُوتُ كَثِيرَةً، وَمَا كَانَ بَيْتٌ لِلَّهِ يَعْبُدُونَ فِيهِ اللَّهَ."
+        },
+        {
+          "text": "وأراد إسماعيل أن يبني بيتا لله مع والده.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.15-03",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.15-03",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.15-03",
+          "display": "وَأَرَادَ إِسْمَاعِيلُ أَنْ يَبْنِيَ بَيْتًا لِلَّهِ مَعَ وَالِدِهِ."
+        },
+        {
+          "text": "ونقل إبراهيم وإسماعيل الحجارة من الجبال.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.15-04",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.15-04",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.15-04",
+          "display": "وَنَقَلَ إِبْرَاهِيمُ وَإِسْمَاعِيلُ الْحِجَارَةَ مِنَ الْجِبَالِ."
+        },
+        {
+          "text": "وكان إبراهيم يبني الكعبة بيده، وكان إسماعيل يبني الكعبة بيده.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.15-05",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.15-05",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.15-28",
+              "set": "qasas1-ibrahim",
+              "match": "clause"
+            }
+          ],
+          "id": "ibrahim-1.15-05",
+          "display": "وَكَانَ إِبْرَاهِيمُ يَبْنِي الْكَعْبَةَ بِيَدِهِ، وَكَانَ إِسْمَاعِيلُ يَبْنِي الْكَعْبَةَ بِيَدِهِ."
+        },
+        {
+          "text": "وكان إبراهيم يذكر الله ويدعو.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.15-06",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.15-06",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.15-06",
+          "display": "وَكَانَ إِبْرَاهِيمُ يَذْكُرُ اللَّهَ وَيَدْعُو."
+        },
+        {
+          "text": "وكان إسماعيل يذكر الله ويدعو.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.15-07",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.15-07",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.15-07",
+          "display": "وَكَانَ إِسْمَاعِيلُ يَذْكُرُ اللَّهَ وَيَدْعُو."
+        },
+        {
+          "text": "﴿رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ﴾",
+          "quran": "البقرة:127",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.15-08",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.15-08",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.15-08"
+        },
+        {
+          "text": "وتقبّل الله من إبراهيم وإسماعيل وبارك في الكعبة.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.15-09",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.15-09",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.15-09",
+          "display": "وَتَقَبَّلَ اللَّهُ مِنْ إِبْرَاهِيمَ وَإِسْمَاعِيلَ وَبَارَكَ فِي الْكَعْبَةِ."
+        },
+        {
+          "text": "نحن نتوجّه إلى الكعبة في كلّ صلاة.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.15-10",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.15-10",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.15-10",
+          "display": "نَحْنُ نَتَوَجَّهُ إِلَى الْكَعْبَةِ فِي كُلِّ صَلَاةٍ."
+        },
+        {
+          "text": "ويسافر المسلمون إلى الكعبة في أيّام الحجّ ويطوفون بالكعبة ويصلّون عندها.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.15-11",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.15-11",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.15-11",
+          "display": "وَيُسَافِرُ الْمُسْلِمُونَ إِلَى الْكَعْبَةِ فِي أَيَّامِ الْحَجِّ وَيَطُوفُونَ بِالْكَعْبَةِ وَيُصَلُّونَ عِنْدَهَا."
+        },
+        {
+          "text": "بارك الله في الكعبة وتقبّل من إبراهيم وإسماعيل.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.15-12",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.15-12",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.15-12",
+          "display": "بَارَكَ اللَّهُ فِي الْكَعْبَةِ وَتَقَبَّلَ مِنْ إِبْرَاهِيمَ وَإِسْمَاعِيلَ."
+        },
+        {
+          "text": "صلّى الله على إبراهيم وسلّم.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.15-13",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.15-13",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.15-13",
+          "display": "صَلَّى اللَّهُ عَلَى إِبْرَاهِيمَ وَسَلَّمَ."
+        },
+        {
+          "text": "وصلّى الله على إسماعيل وسلّم.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.15-14",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.15-14",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.15-14",
+          "display": "وَصَلَّى اللَّهُ عَلَى إِسْمَاعِيلَ وَسَلَّمَ."
+        },
+        {
+          "text": "وصلّى الله على محمد وسلّم.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.15-15",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.15-15",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.15-15",
+          "display": "وَصَلَّى اللَّهُ عَلَى مُحَمَّدٍ وَسَلَّمَ."
+        }
+      ]
+    },
+    {
+      "chapter": "1.16",
+      "title": "بيت المقدس",
+      "sentences": [
+        {
+          "text": "وكان لإبراهيم زوج أخرى اسمها سارة.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.16-01",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.16-01",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.16-29",
+              "set": "qasas1-ibrahim",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.16-01",
+          "display": "وَكَانَ لِإِبْرَاهِيمَ زَوْجٌ أُخْرَى اسْمُهَا سَارَةُ."
+        },
+        {
+          "text": "وكان لإبراهيم ولد آخر من سارة، اسمه إسحاق.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.16-02",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.16-02",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.16-30",
+              "set": "qasas1-ibrahim",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.16-02",
+          "display": "وَكَانَ لِإِبْرَاهِيمَ وَلَدٌ آخَرُ مِنْ سَارَةَ، اسْمُهُ إِسْحَاقُ."
+        },
+        {
+          "text": "وسكن إبراهيم في الشّام وسكن إسحاق.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.16-03",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.16-03",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.16-03",
+          "display": "وَسَكَنَ إِبْرَاهِيمُ فِي الشَّامِ وَسَكَنَ إِسْحَاقُ."
+        },
+        {
+          "text": "وبنى إسحاق بيتا لله في الشّام كما بنى أبوه وأخوه بيتا لله في مكة.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.16-04",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.16-04",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.16-04",
+          "display": "وَبَنَى إِسْحَاقُ بَيْتًا لِلَّهِ فِي الشَّامِ كَمَا بَنَى أَبُوهُ وَأَخُوهُ بَيْتًا لِلَّهِ فِي مَكَّةَ."
+        },
+        {
+          "text": "وهذا المسجد الّذي بناه إسحاق في الشّام هو بيت المقدس.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.16-05",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.16-05",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.16-31",
+              "set": "qasas1-ibrahim",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.16-05",
+          "display": "وَهَذَا الْمَسْجِدُ الَّذِي بَنَاهُ إِسْحَاقُ فِي الشَّامِ هُوَ بَيْتُ الْمَقْدِسِ."
+        },
+        {
+          "text": "وهو المسجد الأقصى الّذي بارك الله حوله وبارك الله في أولاد إسحاق كما بارك في أولاد إسماعيل.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.16-06",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.16-06",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.16-32",
+              "set": "qasas1-ibrahim",
+              "match": "clause"
+            }
+          ],
+          "id": "ibrahim-1.16-06",
+          "display": "وَهُوَ الْمَسْجِدُ الْأَقْصَى الَّذِي بَارَكَ اللَّهُ حَوْلَهُ وَبَارَكَ اللَّهُ فِي أَوْلَادِ إِسْحَاقَ كَمَا بَارَكَ فِي أَوْلَادِ إِسْمَاعِيلَ."
+        },
+        {
+          "text": "وكان فيهم أنبياء وملوك.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.16-07",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.16-07",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.16-07",
+          "display": "وَكَانَ فِيهِمْ أَنْبِيَاءُ وَمُلُوكٌ."
+        },
+        {
+          "text": "وكان لإسحاق ولد اسمه يعقوب وكان نبيّا.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.16-08",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.16-08",
+              "set": "lectures",
+              "match": "exact"
+            },
+            {
+              "id": "qasas1-ch1.16-33",
+              "set": "qasas1-ibrahim",
+              "match": "clause"
+            }
+          ],
+          "id": "ibrahim-1.16-08",
+          "display": "وَكَانَ لِإِسْحَاقَ وَلَدٌ اسْمُهُ يَعْقُوبُ وَكَانَ نَبِيًّا."
+        },
+        {
+          "text": "وكان يعقوب له اثنا عشر ولدا، منهم يوسف بن يعقوب.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.16-09",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.16-09",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.16-09",
+          "display": "وَكَانَ يَعْقُوبُ لَهُ اثْنَا عَشَرَ وَلَدًا، مِنْهُمْ يُوسُفُ بْنُ يَعْقُوبَ."
+        },
+        {
+          "text": "ويوسف له قصّة عجيبة في القرآن.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.16-10",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.16-10",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.16-10",
+          "display": "وَيُوسُفُ لَهُ قِصَّةٌ عَجِيبَةٌ فِي الْقُرْآنِ."
+        },
+        {
+          "text": "وإليك هذه القصّة.",
+          "keys": [
+            {
+              "id": "gen-ibrahim-1.16-11",
+              "set": "generated-ibrahim",
+              "match": "exact"
+            },
+            {
+              "id": "lec-ibrahim-1.16-11",
+              "set": "lectures",
+              "match": "exact"
+            }
+          ],
+          "id": "ibrahim-1.16-11",
+          "display": "وَإِلَيْكَ هَذِهِ الْقِصَّةَ."
+        }
+      ]
+    }
+  ]
+}
