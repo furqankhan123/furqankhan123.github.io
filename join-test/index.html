@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Arabic join test 2</title>
+<title>Arabic join test 3</title>
 <style>
 body{font-family:system-ui,sans-serif;margin:16px;max-width:640px}
 h1{font-size:1.2rem}
@@ -12,30 +12,29 @@ p{color:#444;font-size:.95rem}
 .row{border-bottom:1px solid #ddd;padding:6px 0}
 .l{font-size:.85rem;color:#333}
 .ar{font-family:Scheherazade,serif;font-size:2.5em;line-height:1.25em;direction:rtl;text-align:center}
-fieldset{display:inline;border:1px solid #bbb;padding:0 2px;margin:0}
-legend{font-size:.6rem}
+.ol{text-rendering:optimizeLegibility}
+.gp{text-rendering:geometricPrecision}
+.sm{-webkit-font-smoothing:antialiased}
+.hl{text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;line-height:1.5}
 </style>
 </head>
 <body>
-<h1>Arabic join test 2</h1>
-<p>The app wraps every letter in its own span, with the vowel marks left outside. Each row below is the word with a different markup. Tell me which rows show ya wrongly joined to the letter before it.</p>
+<h1>Arabic join test 3</h1>
+<p>Same word, app-style markup (one span per letter), with the page-wide settings the real app uses. Tell me which rows show ya wrongly joined.</p>
 
-<div class="row"><div class="l">A. plain text, no spans</div>
-<div class="ar" id="a">&#x627;&#x644;&#x631;&#x64F;&#x651;&#x624;&#x652;&#x64A;&#x64E;&#x627;</div></div>
-
-<div class="row"><div class="l">B. app markup: one span per letter, marks outside</div>
+<div class="row"><div class="l">A. baseline (same as last time's row B)</div>
 <div class="ar"><span>&#x627;</span><span>&#x644;</span><span>&#x631;</span>&#x64F;&#x651;<span>&#x624;</span>&#x652;<span>&#x64A;</span>&#x64E;<span>&#x627;</span></div></div>
 
-<div class="row"><div class="l">C. B plus ZWNJ after the sukun (outside spans)</div>
-<div class="ar"><span>&#x627;</span><span>&#x644;</span><span>&#x631;</span>&#x64F;&#x651;<span>&#x624;</span>&#x652;&#x200C;<span>&#x64A;</span>&#x64E;<span>&#x627;</span></div></div>
+<div class="row"><div class="l">B. text-rendering: optimizeLegibility (the app sets this on the whole page)</div>
+<div class="ar ol"><span>&#x627;</span><span>&#x644;</span><span>&#x631;</span>&#x64F;&#x651;<span>&#x624;</span>&#x652;<span>&#x64A;</span>&#x64E;<span>&#x627;</span></div></div>
 
-<div class="row"><div class="l">D. marks moved inside their letter's span (no invisible chars)</div>
-<div class="ar"><span>&#x627;</span><span>&#x644;</span><span>&#x631;&#x64F;&#x651;</span><span>&#x624;&#x652;</span><span>&#x64A;&#x64E;</span><span>&#x627;</span></div></div>
+<div class="row"><div class="l">C. text-rendering: geometricPrecision</div>
+<div class="ar gp"><span>&#x627;</span><span>&#x644;</span><span>&#x631;</span>&#x64F;&#x651;<span>&#x624;</span>&#x652;<span>&#x64A;</span>&#x64E;<span>&#x627;</span></div></div>
 
-<div class="row"><div class="l">E. app markup inside fieldset/legend boxes like the exercise</div>
-<div class="ar"><fieldset><legend>x</legend><span>&#x627;</span><span>&#x644;</span><span>&#x631;</span>&#x64F;&#x651;<span>&#x624;</span>&#x652;<span>&#x64A;</span>&#x64E;<span>&#x627;</span></fieldset></div></div>
+<div class="row"><div class="l">D. -webkit-font-smoothing: antialiased</div>
+<div class="ar sm"><span>&#x627;</span><span>&#x644;</span><span>&#x631;</span>&#x64F;&#x651;<span>&#x624;</span>&#x652;<span>&#x64A;</span>&#x64E;<span>&#x627;</span></div></div>
 
-<div class="row"><div class="l">F. D inside fieldset/legend boxes</div>
-<div class="ar"><fieldset><legend>x</legend><span>&#x627;</span><span>&#x644;</span><span>&#x631;&#x64F;&#x651;</span><span>&#x624;&#x652;</span><span>&#x64A;&#x64E;</span><span>&#x627;</span></fieldset></div></div>
+<div class="row"><div class="l">E. all of the app's page settings together</div>
+<div class="ar hl"><span>&#x627;</span><span>&#x644;</span><span>&#x631;</span>&#x64F;&#x651;<span>&#x624;</span>&#x652;<span>&#x64A;</span>&#x64E;<span>&#x627;</span></div></div>
 </body>
 </html>
